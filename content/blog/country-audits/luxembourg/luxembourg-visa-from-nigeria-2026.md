@@ -28,6 +28,11 @@ supersededBy: ""
 Luxembourg is a small, wealthy country at the heart of the EU with a highly international workforce. It has two publishable pathways for Nigerian applicants: a student stay authorisation and a salaried worker authorisation. Both are administered via the Guichet.lu portal.
 
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/2ZXsbJkRqgk" title="Luxembourg Work Permit" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Student stay authorisation
 
 **Requirements:** Enrolment or admission offer at a recognised Luxembourg educational institution, valid passport, proof of sufficient financial means, health insurance.

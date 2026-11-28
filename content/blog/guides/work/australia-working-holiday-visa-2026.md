@@ -32,6 +32,11 @@ An earlier version of this article stated that Nigerian nationals are eligible f
 <strong>Do not rely on this article for an eligibility decision.</strong> Check the official participating-country list directly before making any plans. This article will be updated once the review is complete.
 </div>
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/MymHxm5J4pM" title="Australia Working Holiday Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## What to check directly
 
 Australia's subclass 462 Work and Holiday visa is a real programme. Whether Nigerian nationals are eligible depends on the official participating-country list maintained by the Department of Home Affairs.

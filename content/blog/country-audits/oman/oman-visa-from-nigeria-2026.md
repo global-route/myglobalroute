@@ -34,6 +34,11 @@ supersededBy: ""
 
 Oman is a Gulf state with a significant African workforce, particularly in construction, healthcare, domestic services and trades. The agent market is active — some claims are accurate, many are not. This audit covers what the Ministry of Labour officially confirms.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/5AxriiQ8M3c" title="Oman Work Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Standard work visa — employer-sponsored
 
 Oman's standard work visa requires employer sponsorship. Your employer must have available Omanisation quota before they can sponsor you.

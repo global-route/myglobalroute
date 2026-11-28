@@ -36,6 +36,11 @@ Primary source: Department of Immigration Kenya (immigration.go.ke)
 
 Kenya is East Africa's largest economy and the regional hub for technology, financial services and professional services. Nigerian nationals can enter Kenya without a visa - but working legally requires a work permit. Here is what official sources confirm.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/1M8bd2C-KkA" title="Kenya Work Permit" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Entry - visa-free for Nigerians
 
 Nigerian nationals can enter Kenya without a visa for up to 90 days. You receive an entry stamp on arrival at Jomo Kenyatta International Airport or other ports of entry.

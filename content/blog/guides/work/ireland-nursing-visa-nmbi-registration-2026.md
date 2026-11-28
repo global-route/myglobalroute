@@ -26,6 +26,11 @@ Ireland has a documented and ongoing shortage of nurses. The Health Service Exec
 
 The process has two stages: NMBI registration, then employment permit. Here is the exact sequence.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/QPV9dO4JAJI" title="Ireland Nursing Visa NMBI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Stage 1 — NMBI registration
 
 The Nursing and Midwifery Board of Ireland (NMBI) is the regulatory body for nurses and midwives in Ireland. You cannot work as a nurse in Ireland without NMBI registration.

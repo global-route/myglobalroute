@@ -36,6 +36,11 @@ Primary source: Ghana Immigration Service (gis.gov.gh)
 
 Ghana is West Africa's most stable democracy and a growing destination for African professionals and investors. Nigerian nationals can enter without a visa. The Right of Abode provides a unique long-term residence option for the diaspora. Here is what official sources confirm.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/engqoFQPv9M" title="Ghana Work Permit" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Entry - visa-free for Nigerians
 
 Nigerian nationals can enter Ghana without a visa under the ECOWAS free movement protocol. You can stay for up to 90 days.

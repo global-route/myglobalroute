@@ -37,6 +37,11 @@ Primary source: Rwanda Development Board (rdb.rw)
 
 Rwanda is the most business-friendly country in Africa by regulatory metrics. Business registration takes 1-2 days. The government actively courts foreign talent and investment. Here is what official sources confirm.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/rn1xhyFC660" title="Rwanda Work Permit" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Entry - visa-free for all African nationals
 
 Rwanda offers visa-free entry to all African Union passport holders. Nigerian nationals receive a 30-day entry stamp on arrival, extendable to 90 days.

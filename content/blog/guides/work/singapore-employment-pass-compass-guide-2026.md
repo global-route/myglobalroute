@@ -28,6 +28,11 @@ Singapore is one of Asia's leading technology hubs. The Employment Pass (EP) is 
 
 Here is what COMPASS actually measures and what African tech workers need to know.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/poOlhwY-594" title="Singapore Employment Pass Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## The Employment Pass basics
 
 The Singapore Employment Pass is for foreign professionals, managers and executives. It is employer-sponsored — the employer applies on behalf of the candidate.

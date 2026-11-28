@@ -37,6 +37,11 @@ Primary source: Schengen Visa Code (EU Regulation 810/2009)
 
 A Schengen visa refusal is not the end. Most refusals are for specific, documented reasons that can be addressed. The key is understanding exactly why you were refused - and fixing that specific issue before reapplying.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/43SZ_A0G1_o" title="Schengen Visa Rejection Recovery" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Step 1 - Read your refusal letter carefully
 
 Every Schengen visa refusal must be in writing and must state the reason. The refusal letter will tick one or more boxes from a standard list. Here are the most common reasons and what they actually mean:

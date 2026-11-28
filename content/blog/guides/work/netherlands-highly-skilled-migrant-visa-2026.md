@@ -24,6 +24,11 @@ faqs:
 
 The Netherlands Highly Skilled Migrant (kennismigrant) permit is one of the most accessible skilled work routes in Europe for African tech professionals. No points system, no language requirement, fast processing, and a clear path to permanent residence.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/r37Z217WhIg" title="Netherlands Highly Skilled Migrant Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## What the permit is
 
 The Highly Skilled Migrant permit is a residence and work permit for highly skilled workers earning above a salary threshold. It is employer-sponsored — the employer applies on behalf of the worker through the IND (Immigration and Naturalisation Service).

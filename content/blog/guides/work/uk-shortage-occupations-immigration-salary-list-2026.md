@@ -25,6 +25,11 @@ faqs:
 
 # UK Shortage Occupation List 2026: What Changed
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/gV5w2wyYYSI" title="UK Shortage Occupations List" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## The old system vs. the new system
 
 Until April 2024, the UK had a Shortage Occupation List (SOL). Occupations on the SOL benefited from:

@@ -28,6 +28,11 @@ supersededBy: ""
 Malta is an English-speaking EU island nation in the Mediterranean. It has two publishable pathways for Nigerian applicants: a study residence permit and a Single Permit for work. Both are issued by Identità Malta.
 
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/040IPafpNZU" title="Malta Work Permit" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Study residence permit
 
 **Requirements:** Acceptance letter from a recognised Maltese educational institution, valid passport, proof of sufficient financial means, health insurance.

@@ -98,6 +98,18 @@ The Golden Visa is a 10-year renewable residence permit for high-value individua
 
 **Primary source:** `https://u.ae/en/information-and-services/visa-and-emirates-id/types-of-visa/golden-visa`
 
+---
+
+## Watch: UAE Golden Visa & Employment Visa Overview
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/EDx812GQHo8" title="UAE Golden Visa ICP Official How to Apply" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+*Official overview of UAE Golden Visa and work visa requirements from ICP (Investment Corporation of Pakistan) and UAE authorities.*
+
+---
+
 ## What to verify before accepting any UAE job offer
 
 > Before paying any agent fees or signing any contract, verify: the employer's trade licence number (searchable on the Dubai Department of Economic Development website), the employment contract terms in writing, and who is responsible for visa fees.

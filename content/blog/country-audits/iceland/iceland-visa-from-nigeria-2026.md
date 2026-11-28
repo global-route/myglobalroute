@@ -34,6 +34,11 @@ supersededBy: ""
 
 Iceland is a Nordic island nation outside the EU but inside the Schengen Area. It has a small population of approximately 380,000 and documented labour shortages in several sectors. For Nigerian applicants, it offers a study residence permit and a work-based residence permit. The main honest caveat: Iceland has the highest cost of living in Europe, which makes it financially demanding even when wages are high.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/KkphIuPtpj0" title="Iceland Work Permit" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Study residence permit
 
 **Who it is for:** Nigerian students accepted at a recognised Icelandic educational institution.

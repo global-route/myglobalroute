@@ -32,6 +32,11 @@ The EUR 38,000 salary threshold is the number most people focus on. Here is what
 
 Primary source: [enterprise.gov.ie — Critical Skills Employment Permit](https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/)
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/7Y_tcs2_pf8" title="Ireland Critical Skills Software Engineers" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## What the permit is
 
 The Critical Skills Employment Permit is an Irish work permit for occupations on the government's Critical Skills Occupations List. Software engineers, data scientists, cybersecurity professionals, cloud architects, and most IT roles are on this list.

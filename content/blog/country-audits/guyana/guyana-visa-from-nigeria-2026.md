@@ -28,6 +28,11 @@ Guyana is one of the least-discussed but most genuinely interesting work destina
 
 It is English-speaking. It is in the Caribbean. It has a 2-year freelance work permit. And almost no Nigerian agent is talking about it.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/8PNV4w4c1Sc" title="Guyana Work Permit" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Why Guyana matters now
 
 Guyana's GDP growth rate has been among the highest in the world since oil production began. The International Monetary Fund has projected continued high growth through the late 2020s. This growth is creating demand not just in oil services but in construction, hospitality, professional services, and logistics.

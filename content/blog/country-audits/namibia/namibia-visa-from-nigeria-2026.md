@@ -38,6 +38,11 @@ Primary source: Ministry of Home Affairs (mhaiss.gov.na)
 
 Namibia is one of Africa's most politically stable countries. It borders South Africa, Botswana, Zambia and Angola, and has a well-developed infrastructure by regional standards. For African remote workers who want a Southern African base, Namibia is the most accessible option with a formal digital nomad visa route.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/9OPjL-5TAGA" title="Namibia Digital Nomad Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Entry - visa required for Nigerians
 
 Nigerian nationals require a visa to enter Namibia. Apply at the Namibia High Commission in Abuja before travel, or check current on-arrival availability at Hosea Kutako International Airport.

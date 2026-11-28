@@ -26,6 +26,11 @@ In a Nigerian travel agent Telegram group with over 1,600 members, agents were p
 
 If agents cannot trust each other, users certainly cannot trust agents blindly. Here is how to verify any agent before paying anything.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/qiZ2pw-1Wv4" title="How to Spot Fake Travel Agent" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## The 10-point checklist
 
 Work through this list before paying any fee or handing over any document.

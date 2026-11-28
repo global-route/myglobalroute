@@ -28,6 +28,11 @@ supersededBy: ""
 
 # Singapore Visa from Nigeria 2026
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/aeTVJ0r42L0" title="Singapore Employment Pass" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Overview
 
 Singapore is one of Asia's most active professional hubs, with strong demand in finance, technology, engineering, healthcare and logistics. It does not have a points-based independent skilled migration route — all work visas require employer sponsorship.

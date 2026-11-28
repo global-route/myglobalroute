@@ -34,6 +34,10 @@ supersededBy: ""
 
 Saudi Arabia is the largest economy in the Gulf and a major employer of African professionals across healthcare, construction, engineering, IT and domestic services. Vision 2030 — the kingdom's economic diversification programme — has created new sectors and new demand. This audit covers what official sources confirm.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/sCGAIu-QT8Y" title="Saudi Arabia Work Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 ## Standard work visa — Kafala and Nitaqat
 
 Saudi Arabia's standard work visa operates through the Kafala (sponsorship) system. Your employer applies for a work permit before you can apply for a visa.

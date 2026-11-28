@@ -34,6 +34,11 @@ supersededBy: ""
 
 Poland is an EU and Schengen member state with one of the lowest costs of living in the bloc. For Nigerian applicants, it has two publishable pathways: a study residence permit and the Employee Card work permit. Both are issued by the Office for Foreigners (UDSC).
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/6uRWGmlvMOk" title="Poland Work Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Study residence permit
 
 **Who it is for:** Nigerian students accepted at a recognised Polish higher education institution.

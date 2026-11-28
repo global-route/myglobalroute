@@ -30,6 +30,11 @@ This post covers what the official process looks like, what the job-on-arrival p
 
 Primary source: Antigua and Barbuda Immigration Department, immigration.gov.ag; Department of Labour, labour.gov.ag
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/4czSMgJyuks" title="Antigua Barbuda Citizenship by Investment" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## The official work permit process
 
 Antigua and Barbuda requires foreign nationals to hold a valid work permit before beginning employment. The process works as follows:

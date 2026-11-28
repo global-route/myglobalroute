@@ -37,6 +37,11 @@ Primary source: VFS Global + individual embassy portals
 
 Insufficient financial proof is the single most common reason Schengen visa applications from Nigeria are refused. Not because applicants do not have money - but because they do not present it in the format consulates expect. This guide covers exactly what is required.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/RwDxC_K9QVQ" title="Schengen Visa Financial Proof" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## What consulates are actually assessing
 
 When a Schengen consulate reviews your financial documents, they are answering three questions:
