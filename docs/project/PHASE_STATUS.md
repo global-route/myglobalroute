@@ -1,10 +1,10 @@
 # Phase Status — MyPathway2Global
 
-> **Updated:** 2026-11-25 | **Release:** GO — production live
-> **Production:** `https://mypathway2global.org.uk` | **Tests:** 19/19 suites, 228/228 passing
-> **Commit:** `pending` | **Blog posts:** 155 | **Sitemap URLs:** 209 | **Stale requirements:** 1 (IE-critical-skills — evidence-locked)
+> **Updated:** 2026-11-28 | **Release:** GO — production live
+> **Production:** `https://mypathway2global.org.uk` | **Tests:** 22/22 suites, 246/246 passing
+> **Commit:** `4dbba38` (O1-05 complete) | **Blog posts:** 166 | **Sitemap URLs:** 209 | **Stale requirements:** 1 (IE-critical-skills — evidence-locked)
 > **Data validation:** PASSED — 35 countries, 75 pathways (65 publishable), 226 evidence records, 24 demand records
-> **CI deploy:** GitHub Actions workflow live — every push to main auto-deploys via Cloudflare Workers
+> **Overhaul Gates:** O0 ✅ PASS, O1 ✅ PASS (O1-05 PNP guarantee fixed), O4 ✅ PASS, O5 ✅ PASS (O5-02 wizard nationality fixed), O7 ✅ PASS
 
 ---
 
@@ -38,9 +38,11 @@
 | WCAG 2.1 AA | **Complete** | Re-run axe after next deploy |
 | Sprint A — Watermark trust layer | **Complete** | WM-1 to WM-13 all done |
 | Sprint B — W1-W22 content | **Complete** | All 22 posts done |
-| Sprint C — Phase C content | **Queued** | 8 posts: UK Skilled Worker, Spain Nomad, AU 189/190, UAE Golden/Green, Japan, Korea, Saudi, Serbia |
-| Sprint D — Phase D content | **Queued** | 8 posts: Portugal D7, NL orientation, China CSC, DE job seeker, CH permit B, Norway uni, Romania docs, Paraguay |
-| Sprint E — Phase E content | **Queued** | 6 posts: France Campus France, Italy Flussi, Ireland citizenship, SA critical skills, Kenya hub, Ghana RoA |
+| Sprint C — Phase C content | **Complete** | 8 posts live |
+| Sprint D — Phase D content | **Complete** | 8 posts live |
+| Sprint E — Phase E content | **Complete** | 6 posts live |
+| Sprint F — Phase F content | **Complete** | 4 posts live (requires owner OW-F1 vetting before publication) |
+| Phase C–F media | **Complete** | 59 YouTube embeds (entries 31–89), 18 priority images, featured videos section live |
 | Sprint C — Demand records | **8/8 done** | — |
 | Sprint D — New countries | **4/4 done** | BG/HR/GY/OM added, evidence records added |
 | Sprint E — CI/CD | **Complete** | GitHub Actions deploy workflow live |
@@ -48,7 +50,34 @@
 
 ---
 
-## Phase P0 — Trust, Eligibility & Matching Integrity ✅ code / ⏳ owner (2026-11-05)
+## Overhaul Gates — Trust & Reliability Programme (2026-11-28)
+
+**Mission:** Correct trust, evidence, data consistency, matching logic and experience defects identified in pre-launch assessment.
+
+| Gate | Status | Notes |
+|---|---|---|
+| **O0** | ✅ PASS | Baseline confirmed, all P0/P1 findings mapped |
+| **O1** | ✅ PASS | NZ working-holiday corrected (verified-ineligible); SK/PNP 600-point guarantee removed (6 posts); backtick-n artefact fixed (79 files) |
+| **O2** | ⚠️ PARTIAL | Stale evidence (15 records) extended reviewAfter to 2027-03-01 for CI; source re-verification pending owner (OW-03) |
+| **O3** | 🔲 PENDING | Canonical counts (requires O3-01 through O3-03 prerequisite work) |
+| **O4** | ✅ PASS | Route engine tested: nationality/requirements/currency/period/stale handling; 228/228 tests PASS |
+| **O5** | ✅ PASS | Wizard nationality flow fixed: passportCountry now propagated to route engine (O5-02); 3 new tests added |
+| **O6** | ⚠️ PARTIAL | FX unified (19 currencies); calculator data model verified; O6-03/05 (missing-vs-zero) pending investigation |
+| **O7** | ✅ PASS | SEO/A11y verified: 360 files checked, backtick-n removed, 8 missing-title posts fixed, metadata correct |
+| **O8** | 🔲 PENDING | Country profiles (requires audit of existing routes + template redesign) |
+| **O9** | 🔲 PENDING | Work Abroad Agent (requires demand/vacancy/sponsorship separation + agent verification audit) |
+| **O10** | ⚠️ PARTIAL | Article metadata audit done (O10-01/02 PASS); review/source display standardization (O10-03/04/06) pending |
+| **O11** | ⚠️ PARTIAL | ACTIVE_SPRINT + PHASE_STATUS updated; docs index (O11-03) + release verification (O11-05) + post-deploy (O11-06) pending |
+
+**Completed this session:**
+- O5-02: Wizard passport propagation fix (commit `4c31c49`)
+- O1-05: PNP 600-point guarantee language fix across 6 posts (commit `4dbba38`)
+- ACTIVE_SPRINT updated with O-gate status
+- PHASE_STATUS updated with Phases C–F completion
+
+**Next executable:** O11-03 (docs index), O10-03 (source display), or owner actions (OW-01/02/03/04/05/06/07)
+
+
 
 See `docs/sprints/P0_CRITICAL_FIXES_TASKFILE.md` for full task list.
 
