@@ -1,6 +1,6 @@
 # ACTIVE SPRINT TASKFILE — MyPathway2Global
-**Updated:** 2026-11-27 | **Commit:** pending D-8 Paraguay | **Tests:** 22/22, 243/243
-**Posts:** 156 | **Countries:** 35 | **Pathways:** 75 | **Demand records:** 24 | **Evidence records:** 226
+**Updated:** 2026-11-27 | **Commit:** pending Phase E | **Tests:** 22/22, 243/243 PASS
+**Posts:** 162 | **Countries:** 35 | **Pathways:** 75 | **Demand records:** 24 | **Evidence records:** 226
 **Data validation:** PASSED | **CI:** Quality Gate ✅ | Browser Smoke ✅ | Lint ✅ | Deploy ✅
 **Overhaul:** Gates 0–3 PASS, Gate 4 PARTIAL — see `docs/project/OVERHAUL_TASKFILE.md`
 
@@ -39,24 +39,41 @@ Full task register: `docs/project/OVERHAUL_TASKFILE.md`
 
 ---
 
-## PRIORITY 2 — Next content sprint: Phase E (6 posts)
+## PRIORITY 2 — Next content sprint: Phase E (6 posts) — ✅ COMPLETE
 
 ### E — Sprint E (6 posts, Tier 3: supporting depth, not urgent)
 
-| ID | Post | Type | Slug | Dimension |
-|---|---|---|---|---|
-| E-1 | France Campus France Application Process 2026 | Guide — Study | `guides/study/france-campus-france-application-2026.md` | Study |
-| E-2 | Italy Decreto Flussi Work Quota 2026 — How to Apply | Guide — Work | `guides/work/italy-decreto-flussi-work-quota-2026.md` | Work |
-| E-3 | Ireland Stamp 4 to Irish Citizenship — The Full 5-Year Path | Guide — Mobility | `guides/mobility/ireland-stamp4-to-citizenship-2026.md` | Mobility |
-| E-4 | South Africa Critical Skills Visa — Occupation List Deep Dive 2026 | Guide — Work | `guides/work/south-africa-critical-skills-occupation-list-2026.md` | Work |
-| E-5 | Kenya Special Pass & East Africa Business Hub Strategy 2026 | Guide — Business | `guides/business/kenya-east-africa-business-hub-2026.md` | Business |
-| E-6 | Ghana Right of Abode 2026 — Who Qualifies and How to Apply | Guide — Mobility | `guides/mobility/ghana-right-of-abode-2026.md` | Mobility |
+| ID | Post | Type | Slug | Dimension | Status |
+|---|---|---|---|---|---|
+| E-1 | France Campus France Application Process 2026 | Guide — Study | `guides/study/france-campus-france-application-2026.md` | Study | ✅ DONE |
+| E-2 | Italy Decreto Flussi Work Quota 2026 — How to Apply | Guide — Work | `guides/work/italy-decreto-flussi-work-quota-2026.md` | Work | ✅ DONE |
+| E-3 | Ireland Stamp 4 to Irish Citizenship — The Full 5-Year Path | Guide — Mobility | `guides/mobility/ireland-stamp4-to-citizenship-2026.md` | Mobility | ✅ DONE |
+| E-4 | South Africa Critical Skills Visa — Occupation List Deep Dive 2026 | Guide — Work | `guides/work/south-africa-critical-skills-occupation-list-2026.md` | Work | ✅ DONE |
+| E-5 | Kenya Special Pass & East Africa Business Hub Strategy 2026 | Guide — Business | `guides/business/kenya-east-africa-business-hub-2026.md` | Business | ✅ DONE |
+| E-6 | Ghana Right of Abode 2026 — Who Qualifies and How to Apply | Guide — Mobility | `guides/mobility/ghana-right-of-abode-2026.md` | Mobility | ✅ DONE |
 
 ---
 
-## PRIORITY 2 — Overhaul gates pending (next executable)
+## PRIORITY 2 — Next content sprint: Phase F (4 posts) — START HERE
 
-### O5 — Visa Wizard nationality trace
+### F — Sprint F (4 posts, EU Passport Pathways cluster)
+
+**Angle:** EU citizenship/second passport routes with no language exam, no relocation, no passport surrender. Covers passport benefits, dual nationality rules, vetted eligibility assessment orgs.
+
+| ID | Post | Type | Slug | Dimension | Status |
+|---|---|---|---|---|---|
+| F-1 | EU Passport Without Relocation 2026 — Croatia, Slovakia & Slovenia Compared | Guide — Mobility | `guides/mobility/eu-passport-without-relocation-croatia-slovakia-slovenia-2026.md` | Mobility | QUEUED |
+| F-2 | Croatia EU Citizenship by Ancestry & Naturalisation 2026 — No Language Exam Routes | Guide — Mobility | `guides/mobility/croatia-eu-citizenship-no-language-exam-2026.md` | Mobility | QUEUED |
+| F-3 | Slovakia EU Citizenship 2026 — Ancestry, Dual Passport Rules & Free Eligibility Assessment | Country Audit | `country-audits/slovakia/slovakia-visa-from-nigeria-2026.md` | Mobility | QUEUED |
+| F-4 | Slovenia EU Citizenship 2026 — Naturalisation, Ancestry & Passport Benefits for Africans | Country Audit | `country-audits/slovenia/slovenia-visa-from-nigeria-2026.md` | Mobility | QUEUED |
+
+**Requirement:** All posts must include passport benefits table, no-language-exam routes (cited), no-relocation routes (cited), dual nationality rules (per law), and vetted eligibility assessment org table (flag upfront fees).
+
+**Blocker:** OW-F1 — Owner must vet eligibility assessment orgs before posts go live.
+
+---
+
+## PRIORITY 3 — Overhaul gates pending (next executable)
 | ID | Task | Acceptance criteria | Status |
 |---|---|---|---|
 | O5-01 | Trace passport/nationality through wizard state end-to-end | Data flow documented; no missing transition | PENDING |
@@ -82,7 +99,7 @@ Full task register: `docs/project/OVERHAUL_TASKFILE.md`
 
 ---
 
-## PRIORITY 3 — Quality gates (run before every deploy)
+## PRIORITY 4 — Quality gates (run before every deploy)
 
 | Gate | Command | Status |
 |---|---|---|
@@ -96,7 +113,7 @@ Full task register: `docs/project/OVERHAUL_TASKFILE.md`
 
 ---
 
-## PRIORITY 4 — Next content sprint
+## PRIORITY 5 — Completed sprints & archived tasks
 
 See `docs/project/CONTENT_PIPELINE.md` for full queue and coverage map. C1–C12 all done. Phases C, D, E now planned.
 
@@ -113,18 +130,18 @@ See `docs/project/CONTENT_PIPELINE.md` for full queue and coverage map. C1–C12
 | C-7 | Saudi Arabia Work Visa 2026 — Honest Guide | Guide — Work | Work | ✅ DONE |
 | C-8 | Serbia Country Audit 2026 | Country Audit | Work | ✅ DONE |
 
-### Phase D — Sprint D (8 posts, after Phase C)
+### Phase D — Sprint D (8 posts, after Phase C) ✅ COMPLETE
 
 | ID | Post | Type | Dimension | Status |
 |---|---|---|---|---|
-| D-1 | Portugal D7 Passive Income Visa & NHR Tax Regime 2026 | Professional Playbook | Nomad/Business | QUEUED |
-| D-2 | Netherlands Orientation Year Visa & Startup Visa 2026 | Guide — Work | Work | QUEUED |
-| D-3 | China CSC Scholarship 2026 — Full Application Guide | Student Playbook | Study | QUEUED |
-| D-4 | Germany Job Seeker Visa vs Chancenkarte 2026 | Guide — Work | Work | QUEUED |
-| D-5 | Switzerland Work Permit 2026 — Permit B & Priority Check | Guide — Work | Work | QUEUED |
-| D-6 | Norway Free University 2026 — How to Actually Apply | Student Playbook | Study | QUEUED |
-| D-7 | Romania EU Citizenship Repatriation — Document Checklist | Guide — Applications | Mobility | QUEUED |
-| D-8 | Paraguay Country Audit 2026 | Country Audit | Business/Nomad | QUEUED |
+| D-1 | Portugal D7 Passive Income Visa & NHR Tax Regime 2026 | Professional Playbook | Nomad/Business | ✅ DONE |
+| D-2 | Netherlands Orientation Year Visa & Startup Visa 2026 | Guide — Work | Work | ✅ DONE |
+| D-3 | China CSC Scholarship 2026 — Full Application Guide | Student Playbook | Study | ✅ DONE |
+| D-4 | Germany Job Seeker Visa vs Chancenkarte 2026 | Guide — Work | Work | ✅ DONE |
+| D-5 | Switzerland Work Permit 2026 — Permit B & Priority Check | Guide — Work | Work | ✅ DONE |
+| D-6 | Norway Free University 2026 — How to Actually Apply | Student Playbook | Study | ✅ DONE |
+| D-7 | Romania EU Citizenship Repatriation — Document Checklist | Guide — Applications | Mobility | ✅ DONE |
+| D-8 | Paraguay Country Audit 2026 | Country Audit | Business/Nomad | ✅ DONE |
 
 ### Phase E — Sprint E (6 posts, after Phase D)
 
