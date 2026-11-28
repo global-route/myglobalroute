@@ -8,7 +8,7 @@ category: "Policy Updates"
 country: "United Kingdom"
 keywords: "UK skilled worker salary threshold, UK visa salary requirement 2024, UK immigration salary increase"
 featured: false
-image: "/public/blog/images/uk-salary-threshold-2026.jpg"
+image: "/assets/blog/uk-salary-threshold-2026.jpg"
 readTime: "7 min"
 excerpt: "The UK raised the Skilled Worker general salary threshold from GBP 26,200 to GBP 38,700 in April 2024. Here is what changed, who is affected, and what the current requirements are."
 faqs:

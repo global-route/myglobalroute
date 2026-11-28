@@ -8,7 +8,7 @@ category: "Professional Playbooks"
 country: "France"
 keywords: "France Talent Passport, French work visa, France skilled worker visa, Passeport Talent France"
 featured: false
-image: "/public/blog/images/france-talent-passport-2026.jpg"
+image: "/assets/blog/france-talent-passport-2026.jpg"
 readTime: "11 min"
 excerpt: "The France Talent Passport covers 10 subcategories from EU Blue Card to researchers to startup founders. Each has different salary thresholds and requirements. Here is the full breakdown for African professionals."
 faqs:

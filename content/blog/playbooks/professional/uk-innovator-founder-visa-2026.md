@@ -8,7 +8,7 @@ category: "Professional Playbooks"
 country: "United Kingdom"
 keywords: "UK Innovator Founder visa, UK business visa, UK startup visa, British residency business route"
 featured: false
-image: "/public/blog/images/uk-innovator-founder-2026.jpg"
+image: "/assets/blog/uk-innovator-founder-2026.jpg"
 readTime: "10 min"
 excerpt: "The UK Innovator Founder visa replaced the old Innovator and Start-up visas in April 2023. No minimum investment required. Endorsement from an approved body is the gate. Here is what African founders need to know."
 faqs:

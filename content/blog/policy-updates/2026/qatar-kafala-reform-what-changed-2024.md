@@ -8,7 +8,7 @@ category: "Policy Updates"
 country: "Qatar"
 keywords: "Qatar Kafala reform, Qatar worker rights, Qatar exit permit abolished, Qatar labour law 2024"
 featured: false
-image: "/public/blog/images/qatar-kafala-reform-2026.jpg"
+image: "/assets/blog/qatar-kafala-reform-2026.jpg"
 readTime: "8 min"
 excerpt: "Qatar announced Kafala reforms in 2020 and has implemented several changes since. Here is an honest account of what has changed on paper, what has changed in practice, and what risks remain for African workers."
 faqs:
