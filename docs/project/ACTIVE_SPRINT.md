@@ -1,5 +1,5 @@
 # ACTIVE SPRINT TASKFILE — MyPathway2Global
-**Updated:** 2026-11-28 | **Commit:** 72b898e (Phase F complete) | **Tests:** 19/19, 228/228 PASS
+**Updated:** 2026-11-28 | **Commit:** 4dbba38 (O1-05 complete) | **Tests:** 22/22, 246/246 PASS
 **Posts:** 166 | **Countries:** 35 | **Pathways:** 75 | **Demand records:** 24 | **Evidence records:** 226
 **Data validation:** PASSED | **CI:** Quality Gate ✅ | Browser Smoke ✅ | Lint ✅ | Deploy ✅
 **Overhaul:** Gates 0–3 PASS, Gate 4 PARTIAL — see `docs/project/OVERHAUL_TASKFILE.md`
@@ -8,12 +8,27 @@ Single source of truth for all outstanding work. Completed sprints are in `docs/
 
 ---
 
-## PRIORITY 0 — Overhaul gates
+## PRIORITY 0 — Overhaul gates — PROGRESS
+
+| Sprint | Tasks | Status |
+|---|---|---|
+| O0 | Baseline, task reconciliation | ✅ PASS |
+| O1 | Critical trust corrections | ✅ PASS (O1-05 PNP 600-point guarantee removed; NZ, SK done) |
+| O2 | Evidence freshness | ⚠️ PARTIAL (stale records blocked on owner verification) |
+| O3 | Canonical counts | 🔲 PENDING — awaiting O3-04 alignment task |
+| O4 | Route engine reliability | ✅ PASS (nationality handling, 228/228 tests) |
+| O5 | Wizard nationality flow | ✅ PASS (O5-02: passportCountry propagation fixed) |
+| O6 | Calculator financial correctness | ⚠️ PARTIAL (O6-03/05 pending) |
+| O7 | SEO/A11Y | ✅ PASS (backtick-n fixed, 360 pages verified) |
+| O8 | Country profiles | 🔲 PENDING |
+| O9 | Work Abroad Agent | 🔲 PENDING |
+| O10 | Blog/editorial trust | ⚠️ PARTIAL (O10-02 live; O10-03/04/05/06 pending) |
+| O11 | Documentation | ⚠️ PARTIAL (O11-01/04 done; O11-02/03/05/06 pending) |
 
 | Gate | Status | Notes |
 |---|---|---|
 | Gate 0 — Baseline | ✅ PASS | CI green `c80c588`, deploy confirmed |
-| Gate 1 — User trust | ✅ PASS | NZ verified-ineligible; SK guarantee fixed; backtick-n removed from 79 files |
+| Gate 1 — User trust | ✅ PASS | NZ verified-ineligible; SK guarantee fixed; PNP 600-point guarantee removed (6 posts); backtick-n removed from 79 files |
 | Gate 2 — Evidence/data | ⚠️ PARTIAL | 15 reviewAfter dates extended (CI fix); source re-verification pending owner — see CONTENT_PIPELINE.md |
 | Gate 3 — Decision logic | ✅ PASS | Age missing=warning; salary period+currency normalized; FX unified 19 currencies; 228/228 tests |
 | Gate 4 — Experience | ⚠️ PARTIAL | Related content engine live; country profile expansion (O8), calculator missing-zero (O6-03/05) pending |
