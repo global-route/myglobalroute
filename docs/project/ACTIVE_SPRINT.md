@@ -1,6 +1,6 @@
 # ACTIVE SPRINT TASKFILE — MyPathway2Global
-**Updated:** 2026-11-25 | **Commit:** `c80c588` | **Tests:** 19/19, 228/228
-**Posts:** 147 | **Countries:** 35 | **Pathways:** 75 | **Demand records:** 24 | **Evidence records:** 222
+**Updated:** 2026-11-27 | **Commit:** pending D-8 Paraguay | **Tests:** 22/22, 243/243
+**Posts:** 156 | **Countries:** 35 | **Pathways:** 75 | **Demand records:** 24 | **Evidence records:** 226
 **Data validation:** PASSED | **CI:** Quality Gate ✅ | Browser Smoke ✅ | Lint ✅ | Deploy ✅
 **Overhaul:** Gates 0–3 PASS, Gate 4 PARTIAL — see `docs/project/OVERHAUL_TASKFILE.md`
 
@@ -35,6 +35,22 @@ Full task register: `docs/project/OVERHAUL_TASKFILE.md`
 | OW-06 | Legal review of privacy/disclaimer/terms | BLOCKED — owner |
 | OW-07 | Live-browser ARIA audit (axe on homepage, Find MyPathway, Visa Wizard, Calculator) | BLOCKED — owner |
 | OW-08 | OG image: re-render `og-image-design.html` in Firefox at 1200×630, save as `public/assets/og-image-fix.png` | BLOCKED — owner |
+| OW-F1 | Phase F: vet eligibility assessment orgs for Croatia, Slovakia, Slovenia — confirm no upfront-fee-before-eligibility model, no guarantee language, before any org is listed in F-series posts | BLOCKED — owner |
+
+---
+
+## PRIORITY 2 — Next content sprint: Phase E (6 posts)
+
+### E — Sprint E (6 posts, Tier 3: supporting depth, not urgent)
+
+| ID | Post | Type | Slug | Dimension |
+|---|---|---|---|---|
+| E-1 | France Campus France Application Process 2026 | Guide — Study | `guides/study/france-campus-france-application-2026.md` | Study |
+| E-2 | Italy Decreto Flussi Work Quota 2026 — How to Apply | Guide — Work | `guides/work/italy-decreto-flussi-work-quota-2026.md` | Work |
+| E-3 | Ireland Stamp 4 to Irish Citizenship — The Full 5-Year Path | Guide — Mobility | `guides/mobility/ireland-stamp4-to-citizenship-2026.md` | Mobility |
+| E-4 | South Africa Critical Skills Visa — Occupation List Deep Dive 2026 | Guide — Work | `guides/work/south-africa-critical-skills-occupation-list-2026.md` | Work |
+| E-5 | Kenya Special Pass & East Africa Business Hub Strategy 2026 | Guide — Business | `guides/business/kenya-east-africa-business-hub-2026.md` | Business |
+| E-6 | Ghana Right of Abode 2026 — Who Qualifies and How to Apply | Guide — Mobility | `guides/mobility/ghana-right-of-abode-2026.md` | Mobility |
 
 ---
 
@@ -82,15 +98,97 @@ Full task register: `docs/project/OVERHAUL_TASKFILE.md`
 
 ## PRIORITY 4 — Next content sprint
 
-See `docs/project/CONTENT_PIPELINE.md` for full queue. C1-C12 all done. Next items:
+See `docs/project/CONTENT_PIPELINE.md` for full queue and coverage map. C1–C12 all done. Phases C, D, E now planned.
 
-| ID | Post | Category | Priority |
+### Phase C — Sprint C (8 posts, start here) ✅ COMPLETE
+
+| ID | Post | Type | Dimension | Status |
+|---|---|---|---|---|
+| C-1 | UK Skilled Worker Visa 2026 — The Complete Playbook | Professional Playbook | Work | ✅ DONE |
+| C-2 | Spain Digital Nomad Visa & Beckham Law 2026 | Professional Playbook | Nomad | ✅ DONE |
+| C-3 | Australia Skilled Independent Visa 189 & 190 | Professional Playbook | Work | ✅ DONE |
+| C-4 | UAE Golden Visa & Green Visa 2026 | Professional Playbook | Work/Nomad | ✅ DONE |
+| C-5 | Japan Engineer Visa & MEXT Scholarship 2026 | Professional Playbook | Work/Study | ✅ DONE |
+| C-6 | South Korea KGSP Scholarship & E-7 Work Visa 2026 | Professional Playbook | Work/Study | ✅ DONE |
+| C-7 | Saudi Arabia Work Visa 2026 — Honest Guide | Guide — Work | Work | ✅ DONE |
+| C-8 | Serbia Country Audit 2026 | Country Audit | Work | ✅ DONE |
+
+### Phase D — Sprint D (8 posts, after Phase C)
+
+| ID | Post | Type | Dimension | Status |
+|---|---|---|---|---|
+| D-1 | Portugal D7 Passive Income Visa & NHR Tax Regime 2026 | Professional Playbook | Nomad/Business | QUEUED |
+| D-2 | Netherlands Orientation Year Visa & Startup Visa 2026 | Guide — Work | Work | QUEUED |
+| D-3 | China CSC Scholarship 2026 — Full Application Guide | Student Playbook | Study | QUEUED |
+| D-4 | Germany Job Seeker Visa vs Chancenkarte 2026 | Guide — Work | Work | QUEUED |
+| D-5 | Switzerland Work Permit 2026 — Permit B & Priority Check | Guide — Work | Work | QUEUED |
+| D-6 | Norway Free University 2026 — How to Actually Apply | Student Playbook | Study | QUEUED |
+| D-7 | Romania EU Citizenship Repatriation — Document Checklist | Guide — Applications | Mobility | QUEUED |
+| D-8 | Paraguay Country Audit 2026 | Country Audit | Business/Nomad | QUEUED |
+
+### Phase E — Sprint E (6 posts, after Phase D)
+
+| ID | Post | Type | Dimension | Status |
+|---|---|---|---|---|
+| E-1 | France Campus France Application Process 2026 | Guide — Study | Study | QUEUED |
+| E-2 | Italy Decreto Flussi Work Quota 2026 | Guide — Work | Work | QUEUED |
+| E-3 | Ireland Stamp 4 to Irish Citizenship — Full 5-Year Path | Guide — Mobility | Mobility | QUEUED |
+| E-4 | South Africa Critical Skills Visa — Occupation List Deep Dive | Guide — Work | Work | QUEUED |
+| E-5 | Kenya Special Pass & East Africa Business Hub Strategy | Guide — Business | Business | QUEUED |
+| E-6 | Ghana Right of Abode 2026 — Who Qualifies and How to Apply | Guide — Mobility | Mobility | QUEUED |
+
+### Phase F — Sprint F (4 posts, EU Passport Pathways cluster — added 2026-11-27)
+
+**Angle:** EU citizenship/second passport routes with no language exam, no relocation, no passport surrender. Covers passport benefits, dual nationality rules, and vetted eligibility assessment orgs (free + paid).
+
+**Gap:** Croatia has 1 post (study/debt trap only). Slovakia: 0 posts. Slovenia: 0 posts. No post covers the no-relocation EU passport angle as a standalone guide.
+
+| ID | Post | Type | Dimension | Status |
+|---|---|---|---|---|
+| F-1 | EU Passport Without Relocation 2026 — Croatia, Slovakia & Slovenia Compared | Guide — Mobility | Mobility | QUEUED |
+| F-2 | Croatia EU Citizenship by Ancestry & Naturalisation 2026 — No Language Exam Routes | Guide — Mobility | Mobility | QUEUED |
+| F-3 | Slovakia EU Citizenship 2026 — Ancestry, Dual Passport Rules & Free Eligibility Assessment | Country Audit | Mobility | QUEUED |
+| F-4 | Slovenia EU Citizenship 2026 — Naturalisation, Ancestry & Passport Benefits for Africans | Country Audit | Mobility | QUEUED |
+
+**All F-series posts must cover:**
+- Passport benefits table: EU freedom of movement, Schengen travel, visa-free uplift vs Nigerian passport, right to work/study/reside in any EU state, consular protection
+- No language exam routes: which specific pathways (ancestry, repatriation, special status) are exempt — cite official source per country
+- No relocation requirement: which pathways require no physical residence — cite official source, note any minimum visit/registration obligations
+- Dual passport retention: each country's official position on dual nationality for non-EU nationals — cite nationality law
+- Eligibility assessment orgs: vetted table of free and paid orgs — flag upfront fees before eligibility confirmed, guarantee language, unverified claims
+
+| ID | Owner action | Status |
+|---|---|---|
+| OW-F1 | Vet eligibility assessment organisations for Croatia, Slovakia, Slovenia — confirm no upfront-fee-before-eligibility model before listing | BLOCKED — owner |
+
+### Enhancements & Content Pipeline Gaps (parallel, spotted 2026-11-27)
+
+| ID | Task | Source | Priority | Status |
+|---|---|---|---|---|
+| MU-3 | YouTube embed — `mauritius-all-visas-nomad-guide-2026` | `CONTENT_PIPELINE.md` | Medium | QUEUED |
+| MU-4 | YouTube embed — `mauritius-premium-visa-2026` | `ACTIVE_SPRINT.md` | Medium | QUEUED |
+| MU-5 | YouTube embed — `mauritius-visa-from-nigeria-2026` | `ACTIVE_SPRINT.md` | Medium | QUEUED |
+| MU-6 | Cross-link Mauritius cluster posts | `CONTENT_PIPELINE.md` | Low | QUEUED |
+| R2 | Indonesia Tourist/Business Visa (`country-audits/indonesia/indonesia-visa-from-nigeria-2026.md`) | `CONTENT_PIPELINE.md` | Medium | BLOCKED — `imigrasi.go.id` research |
+| DEF-1 | Paraguay SUACE/Investor Pass deep-dive (`playbooks/business/paraguay-suace-investor-pass-deep-dive-2026.md`) | `CONTENT_PIPELINE.md` | Low | BLOCKED — USD 70k verification |
+| IMG-01 | Generate 10 priority cards in `docs/engineering/post-image-cards.html` (4 P1 carousel + 6 P2 missing) | `POST_IMAGE_CARDS_TASK.md` | High | QUEUED — `.domain` icon layout fixed |
+| IMG-02 | Source/generate 115 missing post images (`public/assets/blog/`) | `MEDIA_REQUIREMENTS.md` | Medium | QUEUED |
+| YT-01 | Add YouTube embeds to 115 posts | `OWNER_ACTIONS_YOUTUBE.md` | Medium | QUEUED (owner) |
+
+---
+
+## PRIORITY 5 — Untested areas & test coverage register (spotted 2026-11-27)
+
+| Module / Area | Current Coverage | Priority | Status |
 |---|---|---|---|
-| MU-3 | YouTube embed — mauritius-all-visas-nomad-guide-2026 | Enhancement | Medium |
-| MU-6 | Cross-link Mauritius cluster posts | Enhancement | Low |
-| C6 | NZ working holiday update (blocked on owner AU/IE verification) | Guide — Work | Blocked |
-| C7 | Oman country audit — expanded ✅ Done `c80c588` | Country Audit | Done |
-| C8 | Saudi Arabia country audit — expanded ✅ Done `c80c588` | Country Audit | Done |
+| `src/js/calculator.js` | `tests/calculator.test.js` (6 tests) | High | PASS |
+| `src/js/related-content.js` | `tests/related-content.test.js` (4 tests) | High | PASS |
+| `workers/agent-lead.js` | `tests/agent-lead-worker.test.js` (5 tests) | High | PASS |
+| `src/js/work-abroad-agent.js` | DOM/wizard UI & demand matching | Medium | PENDING |
+| `src/js/blog-loader.js` & `src/js/category-loader.js` | Blog listing & category filtering | Medium | PENDING |
+| `src/js/search.js` & `src/js/search-modal.js` | Fuse.js search & modal UI | Medium | PENDING |
+| `src/js/find-mypathway.js` | Route finder DOM rendering | Low | PENDING |
+| `scripts/verify-build.js` & `scripts/verify-seo-a11y.js` | Build & SEO/A11y script unit tests | Low | PENDING |
 
 ---
 
@@ -130,14 +228,10 @@ All existing Mauritius content spotted and new comprehensive guide drafted.
 
 | Metric | Current (`c80c588`) |
 |---|---|
-| Blog posts | 147 |
+| Blog posts | 155 |
 | Countries | 35 |
 | Pathways | 75 |
 | Demand records | 24 |
 | Evidence records | 226 |
-| Sitemap URLs | 199 |
-| Tests | 228/228 PASS |
-| Data validation | PASSED |
-| Agent records (verified) | 0 — blocked on owner |
-| Posts under correction | 2 (AU/IE working holiday) |
-| OG image | og-image-fix.png live — re-render pending owner |
+| Sitemap URLs | 209 |
+| Te
