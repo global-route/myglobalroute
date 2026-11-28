@@ -14,14 +14,14 @@ postVersion: "v2026.11"
 supersededBy: ""
 excerpt: "Norway's public universities charge no tuition fees for any student — including Nigerians. The study permit requires NOK 170,368 in living funds per academic year. Most programmes are taught in Norwegian. English-taught programmes exist at master's level. Here is the complete application process, what the living fund requirement means in practice, and what most guides leave out."
 faqs:
-  - q: Is it really free to study in Norway as a Nigerian?
-    a: Tuition is free at Norwegian public universities for all students regardless of nationality. You pay no tuition fees. However, you must prove you have NOK 170,368 (approximately EUR 15,000) in living funds per academic year before you can get a study permit. This money is yours — it covers your living costs, not tuition — but you must have it upfront.
-  - q: Are programmes taught in English?
-    a: Most undergraduate programmes at Norwegian public universities are taught in Norwegian. English-taught programmes exist primarily at master's and PhD level. The University of Oslo, NTNU, University of Bergen and UiT The Arctic University of Norway all offer English-taught master's programmes. Verify the language of instruction for your specific programme before applying.
-  - q: How much does it actually cost to live in Norway?
-    a: Norway is the most expensive country in Europe for living costs. Oslo: NOK 15,000–20,000/month (approximately EUR 1,300–1,750). Smaller cities (Bergen, Trondheim, Tromsø): NOK 12,000–16,000/month. The NOK 170,368 living fund covers approximately 10–11 months of modest living in a smaller city.
-  - q: Can I work while studying in Norway?
-    a: Yes. International students can work up to 20 hours/week during term and full-time during holidays. Minimum wage in Norway is approximately NOK 200–250/hour depending on sector. Working 20 hours/week at minimum wage generates approximately NOK 35,000–40,000/month — significant supplementary income.
+  - q: "Is it really free to study in Norway as a Nigerian?"
+    a: "Tuition is free at Norwegian public universities for all students regardless of nationality. You pay no tuition fees. However, you must prove you have NOK 170,368 in living funds per academic year before you can get a study permit. This money is yours — it covers your living costs, not tuition — but you must have it upfront."
+  - q: "Are programmes taught in English?"
+    a: "Most undergraduate programmes at Norwegian public universities are taught in Norwegian. English-taught programmes exist primarily at master's and PhD level. The University of Oslo, NTNU, University of Bergen and UiT The Arctic University of Norway all offer English-taught master's programmes. Verify the language of instruction for your specific programme before applying."
+  - q: "How much does it actually cost to live in Norway?"
+    a: "Norway is the most expensive country in Europe for living costs. Oslo: NOK 15,000 to 20,000 per month (approximately EUR 1,300 to 1,750). Smaller cities (Bergen, Trondheim, Tromsø): NOK 12,000 to 16,000 per month. The NOK 170,368 living fund covers approximately 10 to 11 months of modest living in a smaller city."
+  - q: "Can I work while studying in Norway?"
+    a: "Yes. International students can work up to 20 hours per week during term and full-time during holidays. Minimum wage in Norway is approximately NOK 200 to 250 per hour depending on sector. Working 20 hours per week at minimum wage generates approximately NOK 35,000 to 40,000 per month — significant supplementary income."
 ---
 
 Norway's free tuition policy is real and applies to all students including Nigerians. It is one of the most significant education benefits available globally. The barriers are the living fund requirement (NOK 170,368 upfront) and the language of instruction (most undergraduate programmes are in Norwegian).
