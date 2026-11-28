@@ -37,6 +37,11 @@ An earlier version of this article stated that Nigerian nationals are eligible f
 </div>
 
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Uh1rDQsTF4c" title="Ireland Working Holiday Authorisation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## What to check directly
 
 The Ireland Working Holiday Authorisation is a real programme. Whether Nigerian nationals are eligible depends on the official participating-country list maintained by the Irish Immigration Service.

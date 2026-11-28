@@ -45,6 +45,11 @@ The UAE is one of the most popular second residency destinations for African pro
 
 Here is exactly how this works, what makes it legitimate, and where the line between legal tax planning and tax evasion sits.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ny4zjqu2VYw" title="UAE Second Residency CRS" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## How UAE CRS reporting works
 
 The UAE participates in CRS. UAE banks report account information to the UAE Federal Tax Authority (FTA). The FTA then sends this information to the tax authority of the account holder's declared country of tax residence.

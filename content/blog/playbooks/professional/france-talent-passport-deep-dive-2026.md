@@ -28,6 +28,11 @@ supersededBy: ""
 
 # France Talent Passport 2026: Multi-Track Visa for Skilled Africans
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/eqho4X_CY7s" title="France Talent Passport" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Quick Summary
 
 - **What it is:** A family of 10 residence permit subcategories for highly skilled workers, researchers, founders and artists

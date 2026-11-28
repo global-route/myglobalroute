@@ -36,6 +36,11 @@ Primary source: [migri.fi — Residence permit for an employed person](https://m
 </div>
 
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/2LkFEm0Ie70" title="Finland Work Permit Software Developer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## The permit
 
 Finland's residence permit for an employed person (työntekijän oleskelulupa) covers most employment situations. For tech workers, the relevant category is the specialist permit — for roles requiring specialist knowledge or skills.

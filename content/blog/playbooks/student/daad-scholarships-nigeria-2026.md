@@ -37,6 +37,11 @@ Primary source: DAAD (daad.de)
 
 DAAD (Deutscher Akademischer Austauschdienst - German Academic Exchange Service) is Germany's primary international scholarship organisation. It funds thousands of international students annually, with Nigerian students among the most successful applicants. Here is what DAAD actually offers and how to apply.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/pPzdzRXj7Bs" title="DAAD Scholarships" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## DAAD scholarship programmes for Nigerian students
 
 DAAD offers multiple programmes. The most relevant for Nigerian applicants are:

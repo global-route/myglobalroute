@@ -37,6 +37,11 @@ An earlier version of this article stated that Nigerian nationals are eligible f
 </div>
 
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/6VtYjS6GAm8" title="New Zealand Working Holiday Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## What to check directly
 
 New Zealand's Working Holiday Visa is a real programme. Whether Nigerian nationals are eligible depends on the official participating-country list maintained by Immigration New Zealand.
