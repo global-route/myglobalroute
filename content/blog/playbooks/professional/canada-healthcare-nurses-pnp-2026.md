@@ -29,6 +29,11 @@ A provincial nomination adds 600 CRS points to your Express Entry profile. That 
 
 Primary source: [canada.ca — Provincial nominees](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/provincial-nominees.html)
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/yXPP4eD01sA" title="Canada Healthcare Nurses PNP" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## The nursing registration barrier
 
 Before any Canadian immigration pathway for nurses, there is a prerequisite: registration with the provincial nursing regulatory body.

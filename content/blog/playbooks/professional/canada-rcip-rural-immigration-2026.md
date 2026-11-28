@@ -33,6 +33,11 @@ This matters for Nigerians and other African applicants for one specific reason:
 
 Primary source: [canada.ca — Overview of the Rural Community Immigration Program](https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/overview-of-the-rural-community-immigration-program.html)
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Od8lrIrwanM" title="Canada RCIP Rural Immigration" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## What RCIP is
 
 The Rural Community Immigration Program is a federal economic immigration pathway that gives rural and smaller Canadian communities the ability to recruit and retain skilled foreign workers and international graduates. It is a direct permanent residence pathway — not a temporary work permit route.

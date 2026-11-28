@@ -37,6 +37,11 @@ Primary source: Economic Development Board Mauritius (edbmauritius.org)
 
 Mauritius has been Africa's premier financial centre for over 30 years. The Global Business Licence (GBL) is the structure that private equity funds, venture capital firms, family offices and multinational companies use to hold and manage investments across Africa and Asia. Here is what the EDB actually requires and what has changed since the 2019 substance reforms.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/GbN4wYL1kaQ" title="Mauritius Global Business Licence" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## What the GBL is and who uses it
 
 A Global Business Licence company is a Mauritius-incorporated company that conducts business primarily outside Mauritius. It is not a trading company - it is a holding and investment vehicle.

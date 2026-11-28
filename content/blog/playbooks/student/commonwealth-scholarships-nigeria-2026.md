@@ -37,6 +37,11 @@ Primary source: Commonwealth Scholarship Commission (cscuk.fcdo.gov.uk)
 
 Commonwealth Scholarships are funded by the UK Foreign, Commonwealth and Development Office (FCDO) and administered by the Commonwealth Scholarship Commission (CSC). They are available to students from Commonwealth countries including Nigeria for postgraduate study at UK universities.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/F2VkLmoLZuw" title="Commonwealth Scholarships" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Types of Commonwealth Scholarships
 
 ### Commonwealth Masters Scholarship

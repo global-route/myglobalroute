@@ -31,6 +31,11 @@ Portugal's D3 visa sits between the standard work visa and the Digital Nomad (D8
 
 The D3 is faster to process than the standard work visa, carries a direct 5-year PR vector, and is available to tech specialists, researchers, senior managers and executives. For African professionals with a job offer from a Portuguese employer, it is the most direct route to long-term residence.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/PyRNMLszfmM" title="Portugal D3 Highly Qualified" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## What the D3 is and who it is for
 
 The D3 Highly Qualified Activity Residence Visa is issued under Portuguese immigration law for third-country nationals who will perform highly qualified activities in Portugal. The legal basis is Article 61-A of Law 23/2007 (the Portuguese Foreigners Act), as amended.

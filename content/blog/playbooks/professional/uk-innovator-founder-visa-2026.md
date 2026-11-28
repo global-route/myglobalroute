@@ -28,6 +28,11 @@ supersededBy: ""
 
 # UK Innovator Founder Visa 2026: Business Route to British Residency
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/AD7K7AYoXBY" title="UK Innovator Founder Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Quick Summary
 
 - **What it is:** UK visa for founders establishing an innovative business

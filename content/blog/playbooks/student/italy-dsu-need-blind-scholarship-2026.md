@@ -33,6 +33,11 @@ This playbook covers how the ISEE calculation works for international students, 
 
 For a full walkthrough of the DSU application process and university selection, see our [Italy DSU Scholarship Complete Guide](/blog/playbooks/student/italy-dsu-scholarship-complete-guide/).
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/nPfWMrT_MR8" title="Italy DSU Need-Blind Scholarship" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## DSU vs merit scholarships - why the distinction matters
 
 Most scholarship searches focus on merit - grades, research proposals, language scores. The DSU system is different. It is Italy's regional student welfare system (Diritto allo Studio Universitario - Right to University Education). It exists to ensure that financial circumstances do not prevent qualified students from completing a degree.

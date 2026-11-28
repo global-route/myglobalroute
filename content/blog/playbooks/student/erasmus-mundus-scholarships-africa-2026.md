@@ -37,6 +37,11 @@ Primary source: European Commission (ec.europa.eu/programmes/erasmus-plus)
 
 Erasmus Mundus Joint Master Degrees are among the most valuable scholarships available to African students. Fully funded by the European Commission, they provide tuition, a monthly stipend, travel costs and health insurance - while you study at two or three European universities in different countries.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/s-MfGPNOkAs" title="Erasmus Mundus Scholarships" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## What Erasmus Mundus actually is
 
 Erasmus Mundus is not a single scholarship - it is a framework for Joint Master Degree programmes funded by the European Commission. Each programme is a consortium of 2-4 European universities that jointly deliver a master's degree.

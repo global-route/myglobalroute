@@ -29,6 +29,11 @@ Ontario, BC, and Alberta have the most active tech-focused PNP streams. Each has
 
 Primary source: [canada.ca — Provincial nominees](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/provincial-nominees.html)
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/D9Cmju4vj0w" title="Canada PNP Tech Streams" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## How PNP + Express Entry works
 
 1. You create an Express Entry profile and enter the pool

@@ -37,6 +37,11 @@ Primary source: [enterprise.gov.ie — Critical Skills Employment Permit](https:
 </div>
 
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/7ecYcJ9mo9I" title="Ireland Critical Skills Software Engineers" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## What the permit is
 
 The Critical Skills Employment Permit is an Irish work permit for occupations on the government's Critical Skills Occupations List. Software engineers, data scientists, cybersecurity professionals, cloud architects, and most IT roles are on this list.

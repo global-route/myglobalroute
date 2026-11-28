@@ -43,6 +43,11 @@ This post explains how CRS works. It is not tax advice. Your specific obligation
 
 If you have a bank account in the UK, Germany, UAE, Mauritius or any of 100+ other countries, that account is being reported to your home country's tax authority every year - automatically, without you being notified. This is the OECD Common Reporting Standard (CRS). Here is exactly how it works.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ato1j1UaQLo" title="CRS Common Reporting Standard" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## What CRS is
 
 The Common Reporting Standard (CRS) is an OECD framework for automatic exchange of financial account information between countries. It was developed in 2014 and has been adopted by over 100 jurisdictions.
