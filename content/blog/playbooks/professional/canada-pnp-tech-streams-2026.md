@@ -13,17 +13,17 @@ lastFactChecked: 2026-11-25
 evidenceStatus: editorial
 postVersion: v2026.11
 supersededBy: ""
-excerpt: "Ontario Tech Draw, BC PNP Tech, and Alberta AAIP have dedicated streams for tech workers. A provincial nomination adds 600 CRS points — effectively guaranteeing an Express Entry ITA. Each stream has different requirements and processing timelines."
+excerpt: "Ontario Tech Draw, BC PNP Tech, and Alberta AAIP have dedicated streams for tech workers. A provincial nomination adds 600 CRS points — significantly improving your chances of receiving an Express Entry ITA. Each stream has different requirements and processing timelines."
 faqs:
   - q: Do I need to already be in Canada to apply for a PNP tech stream?
     a: Most PNP tech streams require you to have a valid job offer from an employer in that province, and many require you to already be working in the province on a temporary work permit. BC PNP Tech is an exception — it allows applications from outside Canada for some occupations. Verify current requirements at each province's immigration website.
   - q: What does a provincial nomination actually do to my CRS score?
-    a: A provincial nomination adds 600 CRS points to your Express Entry profile. This effectively guarantees an Invitation to Apply (ITA) in the next Express Entry draw, regardless of your base CRS score. The 600 points is a fixed addition — it does not depend on your base score.
+    a: A provincial nomination adds 600 CRS points to your Express Entry profile. This significantly improves your chances of receiving an Invitation to Apply (ITA) in the next Express Entry draw. The 600 points is a fixed addition — it does not depend on your base score, but IRCC controls draw timing and eligibility.
   - q: How long does PNP processing take?
     a: Provincial processing (the nomination itself) typically takes 2-6 months depending on the province and stream. After receiving the nomination, you apply for PR through Express Entry — federal processing takes approximately 6 months. Total timeline from PNP application to PR is typically 12-18 months.
 ---
 
-For Nigerian tech workers who cannot reach the 480-510 CRS threshold for general Express Entry draws, Provincial Nominee Programs are the most reliable alternative. A provincial nomination adds 600 CRS points — enough to guarantee an Invitation to Apply in the next draw.
+For Nigerian tech workers who cannot reach the 480-510 CRS threshold for general Express Entry draws, Provincial Nominee Programs are a more accessible alternative. A provincial nomination adds 600 CRS points — significantly improving your chances of receiving an Invitation to Apply in the next draw.
 
 Ontario, BC, and Alberta have the most active tech-focused PNP streams. Each has different requirements, processing timelines, and occupation lists.
 

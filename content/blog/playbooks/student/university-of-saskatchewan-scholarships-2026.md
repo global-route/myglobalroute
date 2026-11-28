@@ -98,7 +98,7 @@ The reason USask appears in African student planning discussions is not primaril
 
 **Post-Graduation Work Permit (PGWP):** After graduating from USask (a Designated Learning Institution), you are eligible for a PGWP for up to 3 years. This allows you to work anywhere in Canada.
 
-**Saskatchewan Immigrant Nominee Program (SINP):** Saskatchewan has one of Canada's more accessible provincial nominee programs. The International Skilled Worker - Saskatchewan Express Entry stream nominates candidates from the federal Express Entry pool who have a connection to Saskatchewan (including USask graduates). Provincial nomination adds 600 CRS points to your Express Entry profile - effectively guaranteeing an Invitation to Apply for permanent residence.
+**Saskatchewan Immigrant Nominee Program (SINP):** Saskatchewan has one of Canada's more accessible provincial nominee programs. The International Skilled Worker - Saskatchewan Express Entry stream nominates candidates from the federal Express Entry pool who have a connection to Saskatchewan (including USask graduates). Provincial nomination adds 600 CRS points to your Express Entry profile - significantly improving your chances of receiving an Invitation to Apply.ctively guaranteeing an Invitation to Apply for permanent residence.
 
 **The pathway:** Study at USask → PGWP → work in Saskatchewan → SINP nomination → Express Entry ITA → permanent residence.
 

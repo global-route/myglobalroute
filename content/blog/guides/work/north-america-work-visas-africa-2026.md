@@ -65,7 +65,7 @@ An employer who cannot find a Canadian or permanent resident for a role can appl
 
 Each Canadian province has its own immigration streams. Saskatchewan, Manitoba, Nova Scotia and other provinces have streams for skilled workers, international graduates, and semi-skilled workers in specific sectors.
 
-**Why PNPs matter:** A provincial nomination adds 600 CRS points to your Express Entry profile - effectively guaranteeing an ITA in the next draw. PNPs are often more accessible than the general Express Entry pool for applicants with lower CRS scores.
+**Why PNPs matter:** A provincial nomination adds 600 CRS points to your Express Entry profile - significantly improving your chances of receiving an ITA in the next draw. PNPs are often more accessible than the general Express Entry pool for applicants with lower CRS scores.
 
 **Primary source:** Check the immigration website of the specific province you are targeting.
 

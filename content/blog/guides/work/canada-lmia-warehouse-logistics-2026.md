@@ -101,7 +101,7 @@ You do not need a visa agent to apply for a Canadian work permit. The applicatio
 
 After 1 year of full-time work in Canada in a NOC TEER 2 or 3 occupation (which includes most logistics roles), you may qualify for the Canadian Experience Class (CEC) under Express Entry. CEC applicants with Canadian work experience typically receive invitations at lower CRS scores than Federal Skilled Worker applicants.
 
-Some provinces — Ontario, British Columbia, Alberta, Manitoba — also have PNP streams that target workers in in-demand occupations. A provincial nomination adds 600 CRS points, effectively guaranteeing an Express Entry invitation.
+Some provinces — Ontario, British Columbia, Alberta, Manitoba — also have PNP streams that target workers in in-demand occupations. A provincial nomination adds 600 CRS points, significantly improving your chances of receiving an Express Entry invitation.
 
 ## The honest picture
 
