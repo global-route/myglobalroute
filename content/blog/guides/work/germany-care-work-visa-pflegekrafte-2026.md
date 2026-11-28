@@ -26,6 +26,11 @@ Germany's care sector is in crisis. The country needs an estimated 500,000 addit
 
 This is an underserved corridor for African workers with care work experience or qualifications.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/b0-acEfkqH8" title="Germany Care Work Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## What care work is in Germany
 
 Care work (Pflegearbeit) in Germany covers:

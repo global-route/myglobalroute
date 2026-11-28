@@ -29,6 +29,11 @@ It is also genuinely difficult for Nigerian applicants to access. This post expl
 
 Primary source: [make-it-in-germany.com — Ausbildung](https://www.make-it-in-germany.com/en/jobs/training-apprenticeship/ausbildung)
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/H72Axg2A_tY" title="Germany Ausbildung Vocational Training" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## What Ausbildung is
 
 Ausbildung (dual vocational training) is a 2-3 year programme combining workplace training with vocational school (Berufsschule). You are employed by a company, attend school 1-2 days per week, and work in the company the rest of the time.

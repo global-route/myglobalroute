@@ -28,6 +28,11 @@ supersededBy: ""
 Finland has two publishable pathways for Nigerian applicants: a study residence permit and a work residence permit (TTOL). Both are issued by the Finnish Immigration Service (Migri).
 
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/2LkFEm0Ie70" title="Finland Work Permit" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Study permit
 
 **Minimum funds:** EUR 800/month. For studies of at least one year, EUR 9,600 must be available at the time of application. Tuition fees are additional - non-EU students pay EUR 6,000 to EUR 18,000 per year depending on institution and programme.

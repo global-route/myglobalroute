@@ -36,6 +36,11 @@ Primary source: Ministry of Labour Qatar (mol.gov.qa)
 
 Qatar is one of the most active Gulf work destinations for African professionals, particularly in construction, healthcare, hospitality and domestic services. The 2020 Kafala reform changed some of the rules - but not all of them. Here is what official sources confirm.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/zET7Q0grLS4" title="Qatar Work Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## How the Qatar work permit works
 
 Qatar's work permit system is employer-initiated. Your employer applies to the Ministry of Labour for a work permit before you can apply for a visa.

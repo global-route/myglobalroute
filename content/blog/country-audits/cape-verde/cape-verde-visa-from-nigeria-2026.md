@@ -38,6 +38,11 @@ Primary source: Cape Verde Immigration Service (sefcv.gov.cv)
 
 Cape Verde is an archipelago of ten islands in the Atlantic Ocean, 570 kilometres off the coast of Senegal. It is politically stable, Portuguese-speaking, and has been actively positioning itself as a destination for remote workers since 2021. For African remote workers, it offers the lowest cost of living among the three African digital nomad destinations covered on this platform.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Bh5X4-LVKGQ" title="Cape Verde Remote Work Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Entry - visa-free for Nigerians
 
 Nigerian nationals can enter Cape Verde without a visa for up to 30 days. For longer stays, you apply for the Remote Work Visa.

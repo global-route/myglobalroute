@@ -38,6 +38,11 @@ Primary source: Economic Development Board Mauritius (edbmauritius.org)
 
 Mauritius is the most developed financial centre in Africa and one of the most accessible destinations for African professionals. It has three distinct routes depending on your profile: remote worker, employed professional, or investor/business owner.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/5AxriiQ8M3c" title="Mauritius Premium Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Entry - visa-free for Nigerians
 
 Nigerian nationals can enter Mauritius without a visa for up to 90 days. This is for tourism and short business visits. Working or residing long-term requires a formal authorisation.

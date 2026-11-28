@@ -26,6 +26,11 @@ faqs:
 
 Croatia joined the Schengen Area on 1 January 2023. RIT Croatia is being actively promoted in Nigerian Facebook groups and Telegram channels as a route to a "dual European and USA certificate." Here is what is real and what needs to be corrected.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Patsti8xAQc" title="Croatia Study Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## What Croatia and Schengen membership actually means
 
 Croatia joined Schengen on 1 January 2023. A Croatian residence permit allows visa-free travel across all 29 Schengen countries. This is a genuine benefit.

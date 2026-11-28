@@ -25,6 +25,11 @@ faqs:
 
 The Kafala system has been the subject of international pressure and domestic reform across all six Gulf Cooperation Council (GCC) states since 2020. Here is the current status in each country, verified against official sources.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/hpMMQR048aA" title="Kafala Reform Tracker" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Qatar
 
 **Exit permit:** Abolished October 2020. Workers can leave Qatar without employer permission.

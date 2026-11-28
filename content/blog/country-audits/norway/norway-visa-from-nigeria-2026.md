@@ -28,6 +28,11 @@ supersededBy: ""
 Norway is one of the most accessible high-income countries for Nigerian students because its public universities charge no tuition fees for any student regardless of nationality. The study permit requires proof of living funds. The skilled worker permit requires a job offer.
 
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/T3RhLEwGUoQ" title="Norway Work Permit" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Study permit
 
 **Zero tuition:** Norwegian public universities charge no tuition fees for non-EU/EEA students. This is a legal requirement, not a scholarship - it applies to all students at all public institutions.

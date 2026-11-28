@@ -26,6 +26,11 @@ faqs:
 
 Bulgaria has been promoted in Nigerian Facebook groups as a cheap EU study destination. The claims are partially true. Here is the full picture.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/-J2QbpE-d0c" title="Bulgaria Study Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## What changed in January 2024
 
 Bulgaria joined the Schengen Area on 1 January 2024 (air and sea borders) and 1 January 2025 (land borders). This is a significant and recent development.

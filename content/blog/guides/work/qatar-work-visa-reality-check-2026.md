@@ -29,6 +29,11 @@ In Nigerian Telegram groups and WhatsApp channels, Qatar work visa offers appear
 
 Three things in that offer are red flags. Here is what Qatar work visas actually look like.
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/xKi-neqPdfE" title="Qatar Work Visa Reality Check" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Red flag 1 — "Visa out in 3-5 days"
 
 No legitimate Qatar work visa processes in 3-5 days.

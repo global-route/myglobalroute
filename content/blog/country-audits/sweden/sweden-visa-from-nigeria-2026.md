@@ -28,6 +28,11 @@ supersededBy: ""
 Sweden has two publishable pathways for Nigerian applicants: a study residence permit and a standard work permit. Both are issued by the Swedish Migration Agency (Migrationsverket).
 
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/0Pg2PNY7Kjg" title="Sweden Work Permit" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Study permit
 
 **Minimum funds:** SEK 10,656/month (2026 figure). The authority notes this may be reduced where free food or housing is provided. Tuition fees are additional - non-EU students pay SEK 80,000 to SEK 140,000 per year at most institutions.

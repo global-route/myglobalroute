@@ -28,6 +28,11 @@ supersededBy: ""
 Czechia is an EU member state with affordable living costs and a growing international student community. It has two publishable pathways for Nigerian applicants: a long-term study residence permit and an Employee Card work permit.
 
 
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Z7_tGgf1eKk" title="Czech Republic Work Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
 ## Long-term study residence permit
 
 **Requirements:** Acceptance letter from an accredited Czech higher education institution, valid passport, proof of sufficient financial means, health insurance.
