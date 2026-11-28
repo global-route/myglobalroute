@@ -107,7 +107,7 @@ Your CRS score is built from four factors:
 - Foreign work experience + language combination
 
 **Additional points (up to 600 points):**
-- Provincial nomination: 600 points (near-guaranteed invitation)
+- Provincial nomination: 600 points (significantly improves chances)
 - Job offer: 50-200 points depending on NOC level
 - Canadian study: 15-30 points
 - French language: 15-50 points
@@ -119,7 +119,7 @@ A typical profile — Nigerian, age 28, bachelor's degree, 3 years experience, I
 
 **Retake IELTS:** Going from 7.0 to 8.0 in all bands adds approximately 30-50 CRS points. This is the highest-return action for most applicants.
 
-**Get a provincial nomination:** Provincial Nominee Programs (PNPs) add 600 CRS points — effectively guaranteeing an invitation. Ontario, British Columbia, and Alberta all have tech streams. Research the specific PNP requirements for your occupation.
+**Get a provincial nomination:** Provincial Nominee Programs (PNPs) add 600 CRS points — significantly improving your chances of receiving an invitation. Ontario, British Columbia, and Alberta all have tech streams. Research the specific PNP requirements for your occupation.
 
 **Get a Canadian job offer:** A valid job offer from a Canadian employer at NOC TEER 0 adds 200 points; TEER 1-3 adds 50 points. This requires actively applying to Canadian employers and interviewing remotely.
 
