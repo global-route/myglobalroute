@@ -25,7 +25,7 @@ const RESEARCH_BLOCKERS = {
 function assembleProfile(answers) {
   const budget = BUDGET_MAP[answers.budgetRange] || 0;
   const goal   = PURPOSE_GOAL_MAP[answers.purpose] || 'any';
-  return { goal: answers.purpose === 'nomad' ? 'work' : goal, budget, familySize: 1 };
+  return { goal: answers.purpose === 'nomad' ? 'work' : goal, budget, familySize: 1, passportCountry: answers.passportCountry || '' };
 }
 
 // ── Nomad pathway filter (mirrors wizard primaryPathways logic) ───────────
@@ -92,27 +92,42 @@ describe('wizard engine — purpose to goal mapping', () => {
 
 describe('wizard engine — profile assembly', () => {
   test('nomad purpose forces goal to work regardless of PURPOSE_GOAL_MAP', () => {
-    const profile = assembleProfile({ purpose: 'nomad', budgetRange: '30000' });
+    const profile = assembleProfile({ purpose: 'nomad', budgetRange: '30000', passportCountry: 'NG' });
     expect(profile.goal).toBe('work');
     expect(profile.budget).toBe(30000);
     expect(profile.familySize).toBe(1);
   });
 
   test('study profile assembles correctly', () => {
-    const profile = assembleProfile({ purpose: 'study', budgetRange: '15000' });
+    const profile = assembleProfile({ purpose: 'study', budgetRange: '15000', passportCountry: 'NG' });
     expect(profile.goal).toBe('study');
     expect(profile.budget).toBe(15000);
   });
 
   test('work profile assembles correctly', () => {
-    const profile = assembleProfile({ purpose: 'work', budgetRange: '50000' });
+    const profile = assembleProfile({ purpose: 'work', budgetRange: '50000', passportCountry: 'NG' });
     expect(profile.goal).toBe('work');
     expect(profile.budget).toBe(50000);
   });
 
   test('familySize is always 1 (wizard does not collect family size)', () => {
-    const profile = assembleProfile({ purpose: 'study', budgetRange: '4999' });
+    const profile = assembleProfile({ purpose: 'study', budgetRange: '4999', passportCountry: 'NG' });
     expect(profile.familySize).toBe(1);
+  });
+
+  test('passportCountry is propagated to profile (O5-02 fix)', () => {
+    const profile = assembleProfile({ purpose: 'work', budgetRange: '30000', passportCountry: 'NG' });
+    expect(profile.passportCountry).toBe('NG');
+  });
+
+  test('missing passportCountry defaults to empty string', () => {
+    const profile = assembleProfile({ purpose: 'work', budgetRange: '15000' });
+    expect(profile.passportCountry).toBe('');
+  });
+
+  test('empty passportCountry results in empty string in profile', () => {
+    const profile = assembleProfile({ purpose: 'study', budgetRange: '4999', passportCountry: '' });
+    expect(profile.passportCountry).toBe('');
   });
 });
 

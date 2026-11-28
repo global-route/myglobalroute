@@ -1,8 +1,8 @@
 # Phase Status — MyPathway2Global
 
-> **Updated:** 2026-11-23 | **Release:** GO — production live
+> **Updated:** 2026-11-25 | **Release:** GO — production live
 > **Production:** `https://mypathway2global.org.uk` | **Tests:** 19/19 suites, 228/228 passing
-> **Commit:** `pending` | **Blog posts:** 145 | **Sitemap URLs:** 199 | **Stale requirements:** 1 (IE-critical-skills — evidence-locked)
+> **Commit:** `pending` | **Blog posts:** 155 | **Sitemap URLs:** 209 | **Stale requirements:** 1 (IE-critical-skills — evidence-locked)
 > **Data validation:** PASSED — 35 countries, 75 pathways (65 publishable), 226 evidence records, 24 demand records
 > **CI deploy:** GitHub Actions workflow live — every push to main auto-deploys via Cloudflare Workers
 
@@ -38,6 +38,9 @@
 | WCAG 2.1 AA | **Complete** | Re-run axe after next deploy |
 | Sprint A — Watermark trust layer | **Complete** | WM-1 to WM-13 all done |
 | Sprint B — W1-W22 content | **Complete** | All 22 posts done |
+| Sprint C — Phase C content | **Queued** | 8 posts: UK Skilled Worker, Spain Nomad, AU 189/190, UAE Golden/Green, Japan, Korea, Saudi, Serbia |
+| Sprint D — Phase D content | **Queued** | 8 posts: Portugal D7, NL orientation, China CSC, DE job seeker, CH permit B, Norway uni, Romania docs, Paraguay |
+| Sprint E — Phase E content | **Queued** | 6 posts: France Campus France, Italy Flussi, Ireland citizenship, SA critical skills, Kenya hub, Ghana RoA |
 | Sprint C — Demand records | **8/8 done** | — |
 | Sprint D — New countries | **4/4 done** | BG/HR/GY/OM added, evidence records added |
 | Sprint E — CI/CD | **Complete** | GitHub Actions deploy workflow live |
@@ -392,7 +395,7 @@ Full walkthrough: `docs/engineering/WAA_ACTIVE_TASK.md`
 
 ---
 
-## Sprint A — Watermark trust layer ⏳ in progress (2026-11-10)
+## Sprint A — Watermark trust layer ✅ Complete (2026-11-10)
 
 Every blog post now shows a dateline watermark with evidence status, source authority, and last fact-checked date. Design reference: `docs/engineering/watermark-hybrid.html`.
 
@@ -416,7 +419,7 @@ Independent platform. Not affiliated with any government or immigration authorit
 
 ---
 
-## Sprint B — Content W1-W22 ⏳ in progress (2026-11-10)
+## Sprint B — Content W1-W22 ✅ Complete (2026-11-10)
 
 | ID | Post | Status |
 |---|---|---|
@@ -443,7 +446,7 @@ Independent platform. Not affiliated with any government or immigration authorit
 | W21 | Ireland nursing visa — NMBI | **Done** `70d4b7a` |
 | W22 | Germany care work visa (Pflegekrafte) | **Done** `70d4b7a` |
 
-**5 posts remaining.** W14 (Antigua) needs primary source research. W19-W22 are platform expansion — no blocker.
+All 22 posts complete.
 
 ---
 

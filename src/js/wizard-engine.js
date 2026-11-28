@@ -121,7 +121,7 @@
       if (!primaryPathways.length) primaryPathways = scopedPathways.filter(p => p.type === 'work');
     }
 
-    const profile = { goal: purpose === 'nomad' ? 'work' : goal, budget, familySize: 1 };
+    const profile = { goal: purpose === 'nomad' ? 'work' : goal, budget, familySize: 1, passportCountry };
 
     const { matches, alternatives, zeroFitExplanations } = window.GlobalRoute.RouteEngine.recommend(
       profile, countries, primaryPathways, 6

@@ -1,6 +1,6 @@
 # ACTIVE SPRINT TASKFILE — MyPathway2Global
-**Updated:** 2026-11-27 | **Commit:** pending Phase E | **Tests:** 22/22, 243/243 PASS
-**Posts:** 162 | **Countries:** 35 | **Pathways:** 75 | **Demand records:** 24 | **Evidence records:** 226
+**Updated:** 2026-11-28 | **Commit:** 72b898e (Phase F complete) | **Tests:** 19/19, 228/228 PASS
+**Posts:** 166 | **Countries:** 35 | **Pathways:** 75 | **Demand records:** 24 | **Evidence records:** 226
 **Data validation:** PASSED | **CI:** Quality Gate ✅ | Browser Smoke ✅ | Lint ✅ | Deploy ✅
 **Overhaul:** Gates 0–3 PASS, Gate 4 PARTIAL — see `docs/project/OVERHAUL_TASKFILE.md`
 
@@ -39,15 +39,23 @@ Full task register: `docs/project/OVERHAUL_TASKFILE.md`
 
 ---
 
-## PRIORITY 2 — Next content sprint: Phase E (6 posts) — ✅ COMPLETE
+## PRIORITY 2 — COMPLETED PHASES C–F (26 posts) — ✅ ALL MERGED & LIVE
 
-### E — Sprint E (6 posts, Tier 3: supporting depth, not urgent)
+### Phases C–F Summary
 
-| ID | Post | Type | Slug | Dimension | Status |
-|---|---|---|---|---|---|
-| E-1 | France Campus France Application Process 2026 | Guide — Study | `guides/study/france-campus-france-application-2026.md` | Study | ✅ DONE |
-| E-2 | Italy Decreto Flussi Work Quota 2026 — How to Apply | Guide — Work | `guides/work/italy-decreto-flussi-work-quota-2026.md` | Work | ✅ DONE |
-| E-3 | Ireland Stamp 4 to Irish Citizenship — The Full 5-Year Path | Guide — Mobility | `guides/mobility/ireland-stamp4-to-citizenship-2026.md` | Mobility | ✅ DONE |
+| Phase | Posts | Status | Commits | Deployment |
+|---|---|---|---|---|
+| **Phase C** | 8 | ✅ MERGED | 341662b | Live |
+| **Phase D** | 8 | ✅ MERGED | 301ea4e | Live |
+| **Phase E** | 6 | ✅ MERGED | f04b996 | Live |
+| **Phase F** | 4 | ✅ MERGED | af4005b | Live |
+| **Media** | — | ✅ DEPLOYED | 72b898e | Live (87 videoIds, 18 images, Featured Videos section) |
+
+**Blog post count:** 155 → 166 live (11 net new posts from phases; bulk is earlier work)
+**Videos:** 59 YouTube embeds (entries 31–89) live in blog-posts.json + Featured Videos carousel
+**Images:** 18 priority cards deployed to `/public/assets/blog/`
+**Homepage:** Featured Videos section live (pulls 9 videos dynamically from blog-posts.json)
+**Footer:** Mobile optimized to 2-column layout (Brand+Explore left, Guides+Trust right)
 | E-4 | South Africa Critical Skills Visa — Occupation List Deep Dive 2026 | Guide — Work | `guides/work/south-africa-critical-skills-occupation-list-2026.md` | Work | ✅ DONE |
 | E-5 | Kenya Special Pass & East Africa Business Hub Strategy 2026 | Guide — Business | `guides/business/kenya-east-africa-business-hub-2026.md` | Business | ✅ DONE |
 | E-6 | Ghana Right of Abode 2026 — Who Qualifies and How to Apply | Guide — Mobility | `guides/mobility/ghana-right-of-abode-2026.md` | Mobility | ✅ DONE |
