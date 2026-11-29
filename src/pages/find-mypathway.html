@@ -10,6 +10,8 @@
   <link rel="stylesheet" href="/css/styles.css?v=3">
   <link rel="stylesheet" href="/css/responsive.css?v=3">
   <link rel="stylesheet" href="/css/enhancements.css?v=9">
+  <!-- Preload critical data fetch to unblock LCP -->
+  <link rel="preload" href="/data/pathways.json" as="fetch" crossorigin="anonymous">
   <link rel="canonical" href="https://mypathway2global.org.uk/pages/find-mypathway">
   <meta property="og:url" content="https://mypathway2global.org.uk/pages/find-mypathway">
 </head>
@@ -204,10 +206,10 @@
     </div>
     <div class="footer-bottom"><p>&copy; 2026 MyPathway2Global. All rights reserved.</p></div>
   </footer>
-  <script src="/js/monetization.js"></script>
-  <script src="/js/analytics.js"></script>
-  <script src="/js/route-engine.js"></script>
-  <script src="/js/related-content.js"></script>
-  <script src="/js/find-mypathway.js"></script>
-<script src="/js/search-modal.js"></script></body>
+  <script src="/js/monetization.js" defer></script>
+  <script src="/js/analytics.js" defer></script>
+  <script src="/js/route-engine.js" defer></script>
+  <script src="/js/related-content.js" defer></script>
+  <script src="/js/find-mypathway.js" defer></script>
+  <script src="/js/search-modal.js" defer></script></body>
 </html>
