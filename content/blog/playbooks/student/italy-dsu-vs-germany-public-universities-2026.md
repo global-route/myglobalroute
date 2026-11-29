@@ -21,6 +21,7 @@ sourceAuthority: DSU Toscana Italy / Federal Foreign Office Germany
 sourceUrl: https://www.dsu.toscana.it/en/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/italy-dsu-vs-germany-public-universities-2026-zero.jpg"
 ---
 
 # Italy DSU vs. Germany Public Universities 2026

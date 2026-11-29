@@ -24,6 +24,7 @@ sourceAuthority: Department of Home Affairs Australia
 sourceUrl: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/australia-working-holiday-visa-2026-subclass-417-a.jpg"
 ---
 
 <div style="background:#fff3cd;border-left:4px solid #e65100;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">

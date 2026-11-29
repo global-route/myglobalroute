@@ -23,6 +23,7 @@ sourceAuthority: National Bank of Rwanda
 sourceUrl: https://www.bnr.rw/financial-stability/financial-inclusion/
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/how-to-open-a-bank-account-in-rwanda-as-a-foreigne.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">

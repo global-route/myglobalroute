@@ -23,6 +23,7 @@ sourceAuthority: "Identita Malta"
 sourceUrl: "https://identita.gov.mt"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/malta-visa-from-nigeria-2026-study-and-single-perm.jpg"
 ---
 
 Malta is an English-speaking EU island nation in the Mediterranean. It has two publishable pathways for Nigerian applicants: a study residence permit and a Single Permit for work. Both are issued by Identità Malta.

@@ -23,6 +23,7 @@ sourceAuthority: "Guichet.lu Luxembourg"
 sourceUrl: "https://guichet.public.lu/en"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/luxembourg-visa-from-nigeria-2026-study-and-work-a.jpg"
 ---
 
 Luxembourg is a small, wealthy country at the heart of the EU with a highly international workforce. It has two publishable pathways for Nigerian applicants: a student stay authorisation and a salaried worker authorisation. Both are administered via the Guichet.lu portal.

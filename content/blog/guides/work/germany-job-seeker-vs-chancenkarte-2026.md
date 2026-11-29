@@ -22,6 +22,7 @@ faqs:
     a: The Chancenkarte is generally more accessible because it uses a points system and does not require full qualification recognition upfront. The Job Seeker Visa requires a recognised qualification — which for Nigerian professionals often requires going through the recognition process (Anabin database check, potentially APS certificate) before applying.
   - q: What happens if I do not find a job within 6 months?
     a: Both visas are for 6 months and are not renewable for the same purpose. If you do not find a qualifying job offer within 6 months, you must leave Germany. You can reapply after a period outside Germany, but there is no automatic extension.
+image: "/assets/blog/germany-job-seeker-visa-vs-chancenkarte-2026--whic.jpg"
 ---
 
 Germany has two distinct routes for professionals who want to enter Germany to search for work without a prior job offer. Understanding the difference is important — applying for the wrong one wastes time and money.

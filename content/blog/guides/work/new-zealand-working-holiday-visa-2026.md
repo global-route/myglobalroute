@@ -24,6 +24,7 @@ sourceAuthority: Immigration New Zealand
 sourceUrl: https://www.immigration.govt.nz/new-zealand-visas/visas/visa/working-holiday-visa
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/new-zealand-working-holiday-visa-2026--nigerian-na.jpg"
 ---
 
 <div style="background:#fff3cd;border-left:4px solid #e65100;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">

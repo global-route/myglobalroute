@@ -1,0 +1,64 @@
+{
+  "phases": [
+    {
+      "id": "Phase-0",
+      "name": "Production Integrity",
+      "status": "complete",
+      "completedDate": "2026-11-23"
+    },
+    {
+      "id": "Phase-1",
+      "name": "Migration Intelligence",
+      "status": "code_complete",
+      "completedDate": "2026-11-05"
+    },
+    {
+      "id": "Phase-2",
+      "name": "Canonical Product Core",
+      "status": "complete",
+      "completedDate": "2026-09-20"
+    },
+    {
+      "id": "Phase-3",
+      "name": "Content & Acquisition",
+      "status": "complete",
+      "completedDate": "2026-11-28"
+    },
+    {
+      "id": "Phase-4",
+      "name": "Trust/Compliance/Accessibility",
+      "status": "code_complete",
+      "completedDate": "2026-11-09"
+    },
+    {
+      "id": "Phase-5",
+      "name": "Growth/Monetization",
+      "status": "complete",
+      "completedDate": "2026-11-05"
+    },
+    {
+      "id": "Phase-6",
+      "name": "UI/UX Transformation",
+      "status": "complete",
+      "completedDate": "2026-10-31"
+    },
+    {
+      "id": "Phase-7",
+      "name": "Rebrand",
+      "status": "complete",
+      "completedDate": "2026-10-29"
+    },
+    {
+      "id": "Phase-8",
+      "name": "Production Readiness",
+      "status": "complete",
+      "completedDate": "2026-10-25"
+    },
+    {
+      "id": "Phase-9",
+      "name": "Scale & Wizard",
+      "status": "complete",
+      "completedDate": "2026-10-28"
+    }
+  ]
+}

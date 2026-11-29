@@ -22,6 +22,7 @@ sourceAuthority: Henley Passport Index
 sourceUrl: https://www.henleyglobal.com/passport-index
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/passport-tiers-explained-what-your-travel-document.jpg"
 ---
 
 # Passport Tiers Explained: What Your Travel Document Actually Unlocks

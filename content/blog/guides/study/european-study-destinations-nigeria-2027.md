@@ -23,6 +23,7 @@ faqs:
     a: Lithuania and Slovakia allow dependants for MSc applications. Latvia no longer allows dependants. Norway allows dependants for MSc applications. Rules vary by country and programme level — verify with the university and immigration authority.
   - q: Are these visa approval rates reliable?
     a: No immigration authority publishes visa approval rates by nationality. Any source claiming specific approval percentages (e.g. 95%) is not citing an official figure. Focus on meeting the documented requirements rather than approval rate claims.
+image: "/assets/blog/european-study-destinations-for-nigerian-students-.jpg"
 ---
 
 Four European countries stand out for Nigerian students targeting September 2027 intake: Lithuania, Slovakia, Latvia, and Norway. Each has lower barriers than the UK, Germany, or the Netherlands — lower tuition, more flexible entry requirements, or no IELTS requirement.

@@ -21,6 +21,7 @@ faqs:
     a: The Employment Pass (EP) is for professionals, managers, and executives earning at least SGD 5,000/month. The S Pass is for mid-skilled workers earning at least SGD 3,150/month. EP holders are not subject to quota restrictions. S Pass holders are subject to a quota — employers can only hire a certain percentage of S Pass holders relative to their total workforce.
   - q: Can S Pass holders apply for Singapore permanent residence?
     a: Yes. S Pass holders can apply for Singapore Permanent Residence (PR) after working in Singapore for at least 2 years. PR approval is not guaranteed — it is assessed on factors including salary, employer, qualifications, and integration. Approval rates for PR are not published by ICA.
+image: "/assets/blog/singapore-s-pass-for-african-mid-skilled-workers-2.jpg"
 ---
 
 Singapore's S Pass is the mid-skilled tier of Singapore's work permit system. It sits between the Employment Pass (for professionals earning SGD 5,000+) and the Work Permit (for lower-skilled workers in specific sectors).

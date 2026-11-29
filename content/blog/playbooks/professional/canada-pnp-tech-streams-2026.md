@@ -21,6 +21,7 @@ faqs:
     a: A provincial nomination adds 600 CRS points to your Express Entry profile. This significantly improves your chances of receiving an Invitation to Apply (ITA) in the next Express Entry draw. The 600 points is a fixed addition — it does not depend on your base score, but IRCC controls draw timing and eligibility.
   - q: How long does PNP processing take?
     a: Provincial processing (the nomination itself) typically takes 2-6 months depending on the province and stream. After receiving the nomination, you apply for PR through Express Entry — federal processing takes approximately 6 months. Total timeline from PNP application to PR is typically 12-18 months.
+image: "/assets/blog/canada-pnp-tech-streams-for-african-professionals-.jpg"
 ---
 
 For Nigerian tech workers who cannot reach the 480-510 CRS threshold for general Express Entry draws, Provincial Nominee Programs are a more accessible alternative. A provincial nomination adds 600 CRS points — significantly improving your chances of receiving an Invitation to Apply in the next draw.

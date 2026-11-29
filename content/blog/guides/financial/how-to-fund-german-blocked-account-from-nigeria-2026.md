@@ -22,6 +22,7 @@ sourceAuthority: Federal Foreign Office Germany
 sourceUrl: https://www.auswaertiges-amt.de/en/visa-service/buerger/studium/blocked-account
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/how-to-fund-a-german-blocked-account-from-nigeria-.jpg"
 ---
 
 # How to Fund a German Blocked Account from Nigeria: The Complete 2026 Guide

@@ -24,6 +24,7 @@ sourceAuthority: Ministry of Home Affairs Namibia
 sourceUrl: https://mha.gov.na/visas
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/namibia-digital-nomad-visa-2026-southern-africa.jpg"
 ---
 
 Namibia is one of Africa's most stable and least densely populated countries. It borders South Africa, Botswana, Zambia and Angola, and has a well-developed infrastructure by regional standards. The Digital Nomad Visa, introduced to attract remote workers, makes it one of the few Southern African countries with a formal remote work residence route.

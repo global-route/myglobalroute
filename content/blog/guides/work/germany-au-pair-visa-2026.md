@@ -23,6 +23,7 @@ sourceAuthority: Federal Foreign Office Germany
 sourceUrl: https://www.auswaertiges-amt.de/en/visa-service/buerger/au-pair
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/germany-au-pair-visa-2026-age-18-26-eur-260month-p.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">

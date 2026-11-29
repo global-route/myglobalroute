@@ -23,6 +23,7 @@ sourceAuthority: OECD Common Reporting Standard
 sourceUrl: https://www.oecd.org/tax/automatic-exchange/common-reporting-standard/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/split-residency-structuring-2026-how-to-legally-ma.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">

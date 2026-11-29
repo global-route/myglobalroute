@@ -20,6 +20,7 @@ faqs:
     a: Recruitment agencies placing workers abroad must be licensed by the Federal Ministry of Labour and Employment. Ask for the licence number and verify it by contacting the Ministry at info@labour.gov.ng or visiting the Ministry office in Abuja.
   - q: What is NAPTIP and when should I contact them?
     a: NAPTIP is the National Agency for the Prohibition of Trafficking in Persons. If you suspect a recruitment offer involves trafficking or fraud, report it at naptip.gov.ng or call 0800-627847-1. Fraudulent recruitment is a common trafficking vector.
+image: "/assets/blog/how-to-spot-a-fake-travel-agent-in-nigeria--the-10.jpg"
 ---
 
 In a Nigerian travel agent Telegram group with over 1,600 members, agents were publicly calling out other agents. One member wrote: "It's scary these days and I don't even know who to work with anymore." Another: "If travel agents don't trust each other, honestly, it is worrisome."

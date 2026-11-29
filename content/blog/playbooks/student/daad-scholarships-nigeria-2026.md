@@ -23,6 +23,7 @@ sourceAuthority: DAAD Germany
 sourceUrl: https://www.daad.de/en/study-and-research-in-germany/scholarships/
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/daad-scholarships-for-nigerian-students-2026-germa.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">

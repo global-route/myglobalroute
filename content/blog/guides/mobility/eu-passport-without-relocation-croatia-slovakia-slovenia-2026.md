@@ -26,6 +26,7 @@ sourceAuthority: "Official government sources: Croatian Ministry of Interior, Sl
 sourceUrl: "https://mup.gov.hr; https://www.minv.sk; https://www.gov.si"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/eu-passport-without-relocation-2026--croatia-slova.jpg"
 ---
 
 # EU Passport Without Relocation 2026 — Croatia, Slovakia & Slovenia Compared

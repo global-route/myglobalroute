@@ -23,6 +23,7 @@ sourceAuthority: "National Directorate-General for Aliens Policing Hungary"
 sourceUrl: "https://oif.gov.hu"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/hungary-visa-from-nigeria-2026-study-and-work-resi.jpg"
 ---
 
 Hungary has two publishable pathways for Nigerian applicants: a study residence permit and a work residence permit. Hungary is also notable for the Stipendium Hungaricum scholarship, which provides fully funded study opportunities for Nigerian students.

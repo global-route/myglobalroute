@@ -21,6 +21,7 @@ faqs:
     a: Verify current UK visa policy at gov.uk before relying on this. The UK has tightened its policy on CBI passports from some Caribbean nations. As of the time of writing, Antigua passport holders have visa-free access to the UK for visits — but this policy can change. Always verify at the official UK government website before making any investment decision based on UK access.
   - q: Does Antigua CBI hide my income from Nigerian tax authorities?
     a: No. Antigua participates in the Common Reporting Standard (CRS). A second passport does not change your tax residency status. If you remain a Nigerian tax resident, FIRS will still receive information about your financial accounts. To change your tax residency, you must actually relocate and establish tax residency in another country — a passport alone does not achieve this.
+image: "/assets/blog/antigua-and-barbuda-citizenship-by-investment-2026.jpg"
 ---
 
 Antigua and Barbuda has operated a Citizenship by Investment Programme since 1981 — one of the oldest in the Caribbean. For high-net-worth Nigerians seeking a second passport with strong global mobility, it is a real option.

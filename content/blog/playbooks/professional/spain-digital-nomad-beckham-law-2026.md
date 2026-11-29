@@ -22,6 +22,7 @@ faqs:
     a: Yes, but with a limit. Up to 20% of your total income can come from Spanish clients or employers. If more than 20% of your income is from Spanish sources, you do not qualify for the digital nomad visa — you need a standard work permit instead.
   - q: How long does the visa last?
     a: The initial visa is 1 year. You can convert it to a residence authorisation for 3 years, renewable for 2 more years. After 5 years of continuous legal residence you can apply for long-term residence.
+image: "/assets/blog/spain-digital-nomad-visa--beckham-law-2026--the-co.jpg"
 ---
 
 Spain's International Teleworker visa — commonly called the digital nomad visa — launched in January 2023 under the Startup Law (Ley de Startups). It is one of the most structured remote work visa routes in Europe, and the Beckham Law tax regime makes it financially significant for higher earners.

@@ -22,6 +22,7 @@ sourceAuthority: "Spanish Government"
 sourceUrl: "https://www.inclusion.gob.es"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/spain-visa-from-nigeria-the-2026-reality-check.jpg"
 ---
 
 # Spain Visa from Nigeria: The 2026 Reality Check

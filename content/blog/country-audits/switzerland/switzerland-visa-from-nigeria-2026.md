@@ -23,6 +23,7 @@ sourceAuthority: "State Secretariat for Migration Switzerland"
 sourceUrl: "https://www.sem.admin.ch/sem/en"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/switzerland-visa-from-nigeria-2026-study-permit-an.jpg"
 ---
 
 Switzerland has two publishable pathways for Nigerian applicants: a study residence permit and a work permit. Both are subject to strict controls - Switzerland applies a priority check for work permits and a quota system that limits non-EU admissions.

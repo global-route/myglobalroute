@@ -23,6 +23,7 @@ sourceAuthority: "Economic Development Board Mauritius"
 sourceUrl: "https://www.edbmauritius.org"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/mauritius-visa-from-nigeria-2026-premium-visa-occu.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">

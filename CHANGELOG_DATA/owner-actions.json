@@ -1,0 +1,52 @@
+{
+  "ownerActions": [
+    {
+      "id": "OW-01",
+      "task": "Verify AU working holiday Nigerian eligibility at official source",
+      "status": "blocked",
+      "category": "content_verification"
+    },
+    {
+      "id": "OW-02",
+      "task": "Verify IE working holiday Nigerian eligibility at official source",
+      "status": "blocked",
+      "category": "content_verification"
+    },
+    {
+      "id": "OW-03",
+      "task": "Re-verify 15 stale evidence records at official sources",
+      "status": "blocked",
+      "category": "content_verification"
+    },
+    {
+      "id": "OW-04",
+      "task": "WAA: set Resend API key secret + deploy agent-lead Worker",
+      "status": "blocked",
+      "category": "infrastructure"
+    },
+    {
+      "id": "OW-05",
+      "task": "WAA: vet first agent, sign commercial agreement, add to agents.json",
+      "status": "blocked",
+      "category": "business"
+    },
+    {
+      "id": "OW-06",
+      "task": "Legal review of privacy/disclaimer/terms",
+      "status": "blocked",
+      "category": "compliance"
+    },
+    {
+      "id": "OW-07",
+      "task": "Live-browser ARIA audit (axe on homepage, Find MyPathway, Visa Wizard, Calculator)",
+      "status": "blocked",
+      "category": "accessibility"
+    },
+    {
+      "id": "OW-08",
+      "task": "OG image: re-render og-image-design.html in Firefox at 1200×630, save as public/assets/og-image-fix.png",
+      "status": "blocked",
+      "category": "design"
+    }
+  ]
+}

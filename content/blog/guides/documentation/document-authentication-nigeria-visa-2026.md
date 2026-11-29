@@ -22,6 +22,7 @@ sourceAuthority: Nigerian Ministry of Foreign Affairs
 sourceUrl: https://www.mfa.gov.ng/consular-services/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/document-authentication-for-nigerian-visa-applican.jpg"
 ---
 
 # Document Authentication for Nigerian Visa Applicants: Apostille, Sworn Translation and APS Guide 2026

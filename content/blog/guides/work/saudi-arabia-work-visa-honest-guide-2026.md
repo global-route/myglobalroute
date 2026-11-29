@@ -22,6 +22,7 @@ faqs:
     a: Qiwa is the Saudi Ministry of Human Resources platform for labour contracts and employment services. Your employment contract must be registered on Qiwa. This is important — if your contract is not on Qiwa, it is not officially recognised. Always ask your employer to show you the Qiwa-registered contract before travelling.
   - q: Has Kafala been reformed?
     a: Partially. Saudi Arabia announced Kafala reforms in 2021 allowing some workers to change jobs without employer permission after completing their contract. In practice, enforcement is inconsistent. Domestic workers remain under a separate, less protected framework. The Kafala reform tracker post covers the full picture.
+image: "/assets/blog/saudi-arabia-work-visa-2026--honest-guide-to-abshe.jpg"
 ---
 
 Saudi Arabia employs more Nigerian workers than any other Gulf state. The construction, healthcare, hospitality and domestic work sectors all have active demand. The official process is structured — but the agent market in Nigeria misrepresents it significantly.

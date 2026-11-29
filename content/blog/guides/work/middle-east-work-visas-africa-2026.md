@@ -23,6 +23,7 @@ sourceAuthority: ILO Gulf Programme
 sourceUrl: https://www.ilo.org/beirut/areasofwork/labour-migration/lang--en/index.htm
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/middle-east-work-visas-for-africans-2026-uae-qatar.jpg"
 ---
 
 

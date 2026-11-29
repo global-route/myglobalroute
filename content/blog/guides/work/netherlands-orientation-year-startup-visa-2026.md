@@ -22,6 +22,7 @@ faqs:
     a: A 1-year residence permit for entrepreneurs who want to develop an innovative startup in the Netherlands. You must work with an approved facilitator (an accelerator, incubator or development organisation approved by the Dutch government). The facilitator guides your startup development and vouches for your business plan.
   - q: Does the Orientation Year lead to permanent residence?
     a: Not directly. After finding a job during the Orientation Year, you switch to a Highly Skilled Migrant permit. After 5 years on a Highly Skilled Migrant permit you can apply for permanent residence.
+image: "/assets/blog/netherlands-orientation-year-visa--startup-visa-20.jpg"
 ---
 
 The Netherlands Highly Skilled Migrant permit (covered in a separate guide) requires a confirmed job offer and a salary threshold. Two other routes exist for people who do not yet have a job offer or who are building a business: the Orientation Year and the Startup Visa.

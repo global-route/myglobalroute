@@ -22,6 +22,7 @@ sourceAuthority: "Irish Immigration Service Delivery"
 sourceUrl: "https://www.irishimmigration.ie"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/ireland-visa-from-nigeria-the-2026-reality-check.jpg"
 ---
 
 # Ireland Visa from Nigeria: The 2026 Reality Check

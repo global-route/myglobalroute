@@ -23,6 +23,7 @@ sourceAuthority: Federal Inland Revenue Service Nigeria
 sourceUrl: https://www.firs.gov.ng/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/how-to-formally-cease-nigerian-tax-residency-with-.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">

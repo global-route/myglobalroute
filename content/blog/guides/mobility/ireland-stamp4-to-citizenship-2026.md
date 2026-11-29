@@ -26,6 +26,7 @@ sourceAuthority: "Irish Naturalisation and Immigration Service (INIS)"
 sourceUrl: "https://www.inis.gov.ie"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/ireland-stamp-4-to-irish-citizenship--the-complete.jpg"
 ---
 
 # Ireland Stamp 4 to Irish Citizenship — The Complete 5-Year Path 2026

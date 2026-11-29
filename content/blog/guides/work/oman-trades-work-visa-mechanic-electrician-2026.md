@@ -22,6 +22,7 @@ faqs:
     a: Yes, they are different. The Oman Freelance Visa (Visa No. 2) is for self-employed professionals and requires proof of professional qualification and a bank statement showing OMR 3,000 minimum. It is not a route for employed trades workers. Most agent offers labelled as freelance visas are actually employment visa routes.
   - q: Can I change employers in Oman if conditions are bad?
     a: Since 2021, Oman has partially reformed its Kafala system. Workers can change employers without sponsor permission after completing their contract. This is a genuine improvement over the pre-2021 system, but the employer still controls your visa during the contract period.
+image: "/assets/blog/oman-work-visa-for-mechanics-and-electricians-2026.jpg"
 ---
 
 Oman has documented demand for trades workers — car mechanics, electricians, AC technicians, plumbers — particularly in Muscat and the northern cities. This is one of the more legitimate Gulf work corridors for African trades workers, but it comes with the same agent-layer risks as every Gulf route.

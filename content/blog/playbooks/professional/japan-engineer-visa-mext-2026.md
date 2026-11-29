@@ -22,6 +22,7 @@ faqs:
     a: Yes, with a work permit (資格外活動許可). Students can work up to 28 hours/week during term and full-time during holidays. Minimum wage varies by prefecture — approximately JPY 1,000–1,100/hour in most areas.
   - q: How long does the Engineer visa last?
     a: 1, 3 or 5 years depending on the employer and your profile. It is renewable. After 10 years of continuous residence you can apply for permanent residence. After 5 years with a Highly Skilled Professional (HSP) visa you can apply for permanent residence.
+image: "/assets/blog/japan-engineer-visa--mext-scholarship-2026--deep-d.jpg"
 ---
 
 Japan is underrepresented in Nigerian migration discussions relative to its actual opportunity. The MEXT scholarship is one of the most generous fully-funded study programs globally. The Engineer visa is a structured, employer-sponsored work route with a clear path to permanent residence. Neither requires Japanese language at entry — though Japanese proficiency significantly improves outcomes.

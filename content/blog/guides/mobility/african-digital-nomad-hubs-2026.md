@@ -23,6 +23,7 @@ sourceAuthority: African Union
 sourceUrl: https://au.int/en/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/african-digital-nomad-hubs-2026-mauritius-cape-ver.jpg"
 ---
 
 The narrative around African mobility has historically focused on leaving Africa - European study visas, North American skilled worker routes, Australian points tests. But a parallel story is emerging: African countries competing to attract remote workers, digital entrepreneurs and mobile professionals who want to stay on the continent while earning internationally.

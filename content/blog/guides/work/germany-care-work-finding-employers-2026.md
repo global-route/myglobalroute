@@ -21,6 +21,7 @@ faqs:
     a: For regulated nursing roles (Gesundheits- und Krankenpfleger), full recognition is required before you can work in the role. For auxiliary care roles (Pflegehilfskraft), recognition requirements are lower. Many employers support the recognition process — this is a negotiating point in your job offer discussion.
   - q: Can I find a German care employer without using a recruitment agency?
     a: Yes. Direct outreach to Pflegeheime is effective and avoids agency fees. German care homes are listed on pflege.de, pflegeheime-finden.de, and the Federal Employment Agency job board (arbeitsagentur.de). A direct application in German is taken seriously.
+image: "/assets/blog/germany-care-work--how-to-find-a-pflegeheim-employ.jpg"
 ---
 
 Germany has approximately 125,000 unfilled care worker positions. Pflegeheime (residential care homes) and Pflegedienste (home care services) across Germany are actively recruiting internationally — including from Nigeria and other African countries.

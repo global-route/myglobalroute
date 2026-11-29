@@ -27,6 +27,7 @@ sourceAuthority: "Immigration New Zealand"
 sourceUrl: "https://www.immigration.govt.nz"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/new-zealand-visa-from-nigeria-2026-student-visa-ae.jpg"
 ---
 
 New Zealand offers evidence-gated pathways through the student visa and three Skilled Migrant Category (SMC) sub-routes. The SMC is a direct residence pathway - not a temporary work visa.

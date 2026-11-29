@@ -23,6 +23,7 @@ sourceAuthority: Ministerio de Industria y Comercio Paraguay
 sourceUrl: https://www.mic.gov.py/mic/w/suace/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/paraguay-suace-investor-pass-2026-fast-track-perma.jpg"
 ---
 
 <div class="practitioner-required-callout">

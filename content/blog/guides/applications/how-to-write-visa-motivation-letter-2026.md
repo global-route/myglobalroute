@@ -22,6 +22,7 @@ sourceAuthority: European Commission Visa Policy
 sourceUrl: https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy_en
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/how-to-write-a-visa-motivation-letter-that-works.jpg"
 ---
 
 # How to Write a Visa Motivation Letter That Works

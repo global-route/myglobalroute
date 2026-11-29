@@ -22,6 +22,7 @@ faqs:
     a: "Norway is the most expensive country in Europe for living costs. Oslo: NOK 15,000 to 20,000 per month (approximately EUR 1,300 to 1,750). Smaller cities (Bergen, Trondheim, Tromsø): NOK 12,000 to 16,000 per month. The NOK 170,368 living fund covers approximately 10 to 11 months of modest living in a smaller city."
   - q: "Can I work while studying in Norway?"
     a: "Yes. International students can work up to 20 hours per week during term and full-time during holidays. Minimum wage in Norway is approximately NOK 200 to 250 per hour depending on sector. Working 20 hours per week at minimum wage generates approximately NOK 35,000 to 40,000 per month — significant supplementary income."
+image: "/assets/blog/norway-free-university-2026--how-to-actually-apply.jpg"
 ---
 
 Norway's free tuition policy is real and applies to all students including Nigerians. It is one of the most significant education benefits available globally. The barriers are the living fund requirement (NOK 170,368 upfront) and the language of instruction (most undergraduate programmes are in Norwegian).

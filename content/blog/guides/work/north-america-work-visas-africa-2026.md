@@ -23,6 +23,7 @@ sourceAuthority: Immigration, Refugees and Citizenship Canada
 sourceUrl: https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada.html
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/north-america-work-visas-for-africans-2026-canada-.jpg"
 ---
 
 

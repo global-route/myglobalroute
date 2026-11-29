@@ -23,6 +23,7 @@ sourceAuthority: MyPathway2Global Research
 sourceUrl: https://mypathway2global.org.uk/pages/find-mypathway.html
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/asia-pacific-work-visas-for-africans-2026-australi.jpg"
 ---
 
 

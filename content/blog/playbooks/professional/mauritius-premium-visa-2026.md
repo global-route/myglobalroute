@@ -24,6 +24,7 @@ sourceAuthority: Economic Development Board Mauritius
 sourceUrl: https://edbmauritius.org/live-in-mauritius/premium-visa/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/mauritius-premium-visa-2026-live-and-work-remotely.jpg"
 ---
 
 Mauritius is one of the few African countries with a passport that opens doors - visa-free access to the EU Schengen area, the UK, Singapore and most of Asia. It is also one of the few African countries actively courting remote workers with a dedicated visa route.

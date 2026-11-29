@@ -20,6 +20,7 @@ faqs:
     a: The contract should be in a language you understand. In Qatar and UAE, standard contracts are issued in Arabic and English. In Saudi Arabia, Arabic is the official language but English translations are common. If you receive a contract only in Arabic and do not read Arabic, ask for an English version before signing.
   - q: What if the job is different from what the contract says when I arrive?
     a: This is a documented pattern called contract substitution. If the job, salary, or conditions on arrival differ from the signed contract, you have the right to refuse the new terms and request repatriation at the employer's expense. Contact the relevant labour ministry immediately.
+image: "/assets/blog/how-to-read-a-gulf-employment-contract--what-to-ch.jpg"
 ---
 
 Most problems that African workers face in the Gulf — unpaid wages, changed job descriptions, unexpected deductions, passport confiscation — could have been identified or prevented by reading the employment contract carefully before signing.

@@ -23,6 +23,7 @@ sourceAuthority: "UK Visas and Immigration"
 sourceUrl: "https://www.gov.uk/browse/visas-immigration"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/uk-visa-from-nigeria-skilled-worker-and-student-vi.jpg"
 ---
 
 # UK Visa from Nigeria: Skilled Worker and Student Visa Guide 2026

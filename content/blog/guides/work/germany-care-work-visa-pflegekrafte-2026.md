@@ -20,6 +20,7 @@ faqs:
     a: Yes. Both nursing and care work (Altenpflege, Pflegehilfe) are consistently on the German shortage occupation list (Engpassberufe). The shortage is severe — Germany needs an estimated 500,000 additional care workers by 2030.
   - q: Can I use the Chancenkarte for care work?
     a: Yes. The Chancenkarte (Opportunity Card) is available for care workers with a recognised foreign qualification who score enough points on the points system. You come to Germany to look for work, then convert to a work visa once you have a job offer.
+image: "/assets/blog/germany-care-work-visa-2026--the-pflegekräfte-rout.jpg"
 ---
 
 Germany's care sector is in crisis. The country needs an estimated 500,000 additional care workers by 2030. The shortage is more severe than the nursing shortage and the qualification bar is lower.

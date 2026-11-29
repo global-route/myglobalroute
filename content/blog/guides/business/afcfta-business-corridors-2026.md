@@ -23,6 +23,7 @@ sourceAuthority: African Continental Free Trade Area Secretariat
 sourceUrl: https://au-afcfta.org/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/afcfta-business-corridors-2026-rwanda-mauritius-gh.jpg"
 ---
 
 The African Continental Free Trade Area (AfCFTA) came into force in 2021. It is the world's largest free trade area by number of participating countries. For African entrepreneurs and investors, it creates a strategic question: where do you base your African operations to access the continental market most efficiently?

@@ -20,6 +20,7 @@ faqs:
     a: The Oman Employment Visa is an employer-sponsored work visa. The employer applies for the visa on behalf of the worker. The worker does not pay for the visa — the employer does. It is the standard route for Nigerians taking up employed positions in Oman.
   - q: Why do agents call employment visas freelance visas?
     a: The freelance visa sounds more independent and modern. It also obscures the fact that the worker is actually being placed in an employed position, which means the employer should be paying for the visa. Calling it a freelance visa allows agents to charge the worker for a visa the employer should provide.
+image: "/assets/blog/oman-freelance-visa-vs-employment-visa--what-is-th.jpg"
 ---
 
 In Nigerian agent channels, Oman work offers are frequently described as "Oman Freelance Visa." The actual route being sold is almost always an employment visa. They are different categories.

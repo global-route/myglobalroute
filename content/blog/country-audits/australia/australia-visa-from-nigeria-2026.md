@@ -23,6 +23,7 @@ sourceUrl: "https://immi.homeaffairs.gov.au"
 lastFactChecked: 2026-10-25
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/australia-visa-from-nigeria-the-2026-reality-check.jpg"
 ---
 
 # Australia Visa from Nigeria: The 2026 Reality Check

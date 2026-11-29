@@ -21,6 +21,7 @@ faqs:
     a: "No. The Skilled Worker visa (Fachkraftevisa) is available for any occupation that requires a recognised qualification, not just shortage occupations. However, being in a shortage occupation can speed up processing and may exempt your employer from the labour market test (Vorrangprufung)."
   - q: "Does the Chancenkarte (Opportunity Card) require a shortage occupation?"
     a: "No. The Chancenkarte is available to anyone with a recognised foreign qualification who scores enough points on the points system. You do not need to be in a shortage occupation. However, being in a shortage occupation makes it easier to find a job once you arrive in Germany."
+image: "/assets/blog/germany-shortage-occupation-list-2026-which-jobs-a.jpg"
 ---
 
 # Germany Shortage Occupation List 2026

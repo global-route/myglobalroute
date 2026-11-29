@@ -21,6 +21,7 @@ faqs:
     a: "DAMA agreements vary by region but commonly include: electricians, plumbers, carpenters, welders, mechanics, refrigeration and air conditioning mechanics, bricklayers, plasterers, painters and decorators, and heavy vehicle drivers. The specific list depends on which DAMA region your employer is in."
   - q: "Can I apply for a DAMA visa from Nigeria without a job offer?"
     a: "No. The DAMA route requires employer sponsorship from an accredited DAMA sponsor in a designated regional area. You cannot self-nominate. The employer must be approved by the relevant regional authority and by the Department of Home Affairs."
+image: "/assets/blog/australia-dama-shortage-occupations-2026-trades-an.jpg"
 ---
 
 # Australia DAMA Shortage Occupations 2026

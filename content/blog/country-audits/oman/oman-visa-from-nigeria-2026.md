@@ -30,6 +30,7 @@ lastFactChecked: 2026-11-23
 evidenceStatus: verified
 eligibilityReviewStatus: verified-eligible
 supersededBy: ""
+image: "/assets/blog/oman-visa-from-nigeria-2026-work-visa-freelance-pe.jpg"
 ---
 
 Oman is a Gulf state with a significant African workforce, particularly in construction, healthcare, domestic services and trades. The agent market is active — some claims are accurate, many are not. This audit covers what the Ministry of Labour officially confirms.

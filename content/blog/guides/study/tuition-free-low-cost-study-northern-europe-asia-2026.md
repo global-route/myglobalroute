@@ -21,6 +21,7 @@ sourceAuthority: European Commission Study in Europe
 sourceUrl: https://education.ec.europa.eu/study-in-europe
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/tuition-free-and-low-cost-study-in-northern-europe.jpg"
 ---
 
 # Tuition-Free and Low-Cost Study in Northern Europe and Asia 2026

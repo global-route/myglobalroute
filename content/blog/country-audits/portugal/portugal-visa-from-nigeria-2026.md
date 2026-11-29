@@ -23,6 +23,7 @@ sourceAuthority: "AIMA Portugal"
 sourceUrl: "https://aima.gov.pt"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/portugal-visa-from-nigeria-study-digital-nomad-and.jpg"
 ---
 
 # Portugal Visa from Nigeria: Study, Digital Nomad and D7 Guide 2026

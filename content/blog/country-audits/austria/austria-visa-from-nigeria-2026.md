@@ -25,6 +25,7 @@ sourceAuthority: "Austrian Government Migration Portal"
 sourceUrl: "https://www.migration.gv.at/en"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/austria-visa-from-nigeria-2026-red-white-red-card-.jpg"
 ---
 
 Austria offers two evidence-gated pathways for Nigerian applicants: the Red-White-Red (RWR) Card for skilled workers and the study residence permit. No approval rates are published by Austrian authorities for Nigerian applicants.

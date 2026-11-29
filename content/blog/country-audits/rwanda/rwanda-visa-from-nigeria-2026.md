@@ -23,6 +23,7 @@ sourceAuthority: "Directorate General of Immigration Rwanda"
 sourceUrl: "https://www.migration.gov.rw"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/rwanda-visa-from-nigeria-2026-investor-permit-skil.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">

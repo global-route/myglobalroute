@@ -22,6 +22,7 @@ faqs:
     a: The Non-Habitual Resident regime allows qualifying new residents to pay a flat 20% tax rate on Portuguese-source income (employment and self-employment) for 10 years. Foreign-source income (pensions, dividends, rental income from abroad) may be exempt from Portuguese tax under NHR if taxed in the source country. NHR was reformed in 2024 — the new version is called IFICI and targets specific professions.
   - q: How long does the D7 visa last?
     a: The initial visa is 4 months (to enter Portugal and apply for a residence permit). The residence permit is 2 years, renewable for 3 years. After 5 years of continuous legal residence you can apply for permanent residence or Portuguese citizenship.
+image: "/assets/blog/portugal-d7-passive-income-visa--nhr-tax-regime-20.jpg"
 ---
 
 Portugal's D7 visa and the NHR tax regime are two separate instruments that work well together for African remote workers, investors and retirees. The D7 gets you legal residence. The NHR reduces your tax burden for 10 years. Portugal also offers one of the fastest paths to EU citizenship — 5 years of residence.

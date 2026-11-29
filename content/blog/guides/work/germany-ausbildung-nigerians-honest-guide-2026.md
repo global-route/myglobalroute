@@ -21,6 +21,7 @@ faqs:
     a: Ausbildung trainees receive a monthly stipend (Ausbildungsvergütung) set by the relevant trade association. Typical ranges are EUR 600-800/month in year 1, increasing to EUR 700-1,000/month by year 3. This is not a living wage in most German cities — you will need savings or additional support. After completing Ausbildung and finding employment, salaries rise significantly.
   - q: Is Ausbildung better than the Chancenkarte for Nigerian professionals?
     a: They serve different profiles. Ausbildung is for people who want a German vocational qualification and are willing to spend 2-3 years in training at a low stipend. The Chancenkarte is for degree holders who want to job-search in Germany directly. If you have a university degree and relevant work experience, the Chancenkarte is generally faster and better compensated. Ausbildung makes more sense for people without a degree who want a recognised German qualification.
+image: "/assets/blog/germany-ausbildung-for-nigerians-2026--why-most-pe.jpg"
 ---
 
 Germany's Ausbildung system is one of the most respected vocational training frameworks in the world. A completed Ausbildung in nursing, electrical installation, IT, or mechatronics is a recognised German qualification that opens doors across Europe.
