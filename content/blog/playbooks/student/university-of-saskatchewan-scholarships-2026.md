@@ -24,6 +24,7 @@ sourceAuthority: University of Saskatchewan
 sourceUrl: https://admissions.usask.ca/money/scholarships.php
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/university-of-saskatchewan-scholarships-2026-what-.jpg"
 ---
 
 The University of Saskatchewan (USask) in Saskatoon is a research-intensive Canadian university with automatic scholarship consideration for international students. It is not a low-cost option - international tuition is CAD 39,000-59,000/year. But it has two things that make it strategically interesting for African applicants: automatic scholarship consideration and a clear post-graduation pathway to Canadian permanent residence through the Saskatchewan PNP.

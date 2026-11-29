@@ -30,6 +30,7 @@ lastFactChecked: 2026-11-23
 evidenceStatus: verified
 eligibilityReviewStatus: verified-eligible
 supersededBy: ""
+image: "/assets/blog/saudi-arabia-visa-from-nigeria-2026-work-visa-prem.jpg"
 ---
 
 Saudi Arabia is the largest economy in the Gulf and a major employer of African professionals across healthcare, construction, engineering, IT and domestic services. Vision 2030 — the kingdom's economic diversification programme — has created new sectors and new demand. This audit covers what official sources confirm.

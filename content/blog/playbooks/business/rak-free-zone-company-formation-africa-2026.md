@@ -21,6 +21,7 @@ faqs:
     a: No. The UAE participates in the Common Reporting Standard (CRS). Financial information about your RAK company accounts is automatically exchanged with Nigerian tax authorities (FIRS) if you are a Nigerian tax resident. A RAK company does not hide income from tax authorities — it hides ownership from the public register only.
   - q: What does a RAK free zone company actually cost?
     a: RAKEZ licence fees start at approximately USD 900-1,500 for a basic freelancer or consultancy licence. A full trading company licence with a physical office costs USD 2,500-5,000+. Annual renewal fees apply. Verify current fees at rakez.com — fees change periodically.
+image: "/assets/blog/rak-free-zone-company-formation-for-african-entrep.jpg"
 ---
 
 Ras Al Khaimah (RAK) is an emirate in the UAE, adjacent to Dubai. Its economic zone — RAKEZ — offers company formation with one specific feature that attracts attention: the ownership register is not public.

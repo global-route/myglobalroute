@@ -21,6 +21,7 @@ sourceAuthority: "Federal Employment Agency Germany"
 sourceUrl: "https://www.arbeitsagentur.de/en/shortage-occupations"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/germany-chancenkarte-vs-canada-express-entry-2026-.jpg"
 ---
 
 # Germany Chancenkarte vs. Canada Express Entry 2026

@@ -24,6 +24,7 @@ sourceAuthority: Saskatchewan Immigrant Nominee Program
 sourceUrl: https://www.saskatchewan.ca/residents/moving-to-saskatchewan/immigrating-to-saskatchewan/saskatchewan-immigrant-nominee-program
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/saskatchewan-pnp-2026-the-post-graduation-pathway-.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">

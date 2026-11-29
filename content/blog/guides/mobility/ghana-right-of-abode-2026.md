@@ -26,6 +26,7 @@ sourceAuthority: "Ghana Immigration Service"
 sourceUrl: "https://www.gis.gov.gh"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/ghana-right-of-abode-2026--who-qualifies-and-how-t.jpg"
 ---
 
 # Ghana Right of Abode 2026 — Who Qualifies and How to Apply

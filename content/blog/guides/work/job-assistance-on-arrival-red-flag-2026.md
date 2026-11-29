@@ -20,6 +20,7 @@ faqs:
     a: Yes — for job search visas like the Germany Chancenkarte or the Portugal D3, you travel to look for work legally. The difference is these are government-issued visas with a legal right to job search, a minimum funds requirement, and a defined period. Job assistance on arrival from an agent is not the same thing.
   - q: What happens to workers who travel without a confirmed job?
     a: The documented outcomes include stranded workers in the destination country with no income, forced to accept exploitative work to survive, unable to afford a return ticket, and in some cases trafficked into domestic or sex work. NAPTIP documents cases of this pattern regularly.
+image: "/assets/blog/job-assistance-when-you-get-there--why-this-phrase.jpg"
 ---
 
 "Job assistance available when you get there."

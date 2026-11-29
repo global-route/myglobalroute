@@ -22,6 +22,7 @@ faqs:
     a: Yes. Golden Visa holders can sponsor their spouse, children (no age limit for unmarried daughters), and parents. Green Visa holders can sponsor their spouse and children under 25.
   - q: Does the UAE participate in CRS?
     a: Yes. The UAE joined the Common Reporting Standard in 2018. Your UAE bank accounts are reported to Nigerian tax authorities (FIRS) if you remain a Nigerian tax resident. Genuine UAE tax residency (183+ days/year in UAE, tax residency certificate from FTA) changes the reporting destination to the UAE — which has no personal income tax.
+image: "/assets/blog/uae-golden-visa--green-visa-2026--the-self-sponsor.jpg"
 ---
 
 The UAE employment visa is covered in the country audit. This post covers the two routes that do not require an employer: the Golden Visa and the Green Visa. Both are significant for African professionals because they offer UAE residence without employer dependency — and the UAE has no personal income tax.

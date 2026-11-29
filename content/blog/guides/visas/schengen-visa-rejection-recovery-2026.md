@@ -23,6 +23,7 @@ sourceAuthority: "European Commission"
 sourceUrl: "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa_en"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/schengen-visa-rejection-recovery-2026-what-to-do-a.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">

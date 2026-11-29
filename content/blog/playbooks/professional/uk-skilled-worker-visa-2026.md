@@ -22,6 +22,7 @@ faqs:
     a: Up to 5 years. You can extend it. After 5 years of continuous residence on a Skilled Worker visa you can apply for Indefinite Leave to Remain (ILR — permanent residence).
   - q: Can I bring my family?
     a: Yes. Your spouse/partner and children under 18 can apply as dependants. Each dependant pays a separate visa fee and Immigration Health Surcharge.
+image: "/assets/blog/uk-skilled-worker-visa-2026--the-complete-playbook.jpg"
 ---
 
 The UK Skilled Worker visa is the primary route for African professionals moving to the UK for employment. It replaced the Tier 2 (General) visa in December 2020. Unlike the Global Talent visa, it requires a job offer — but it is available to a far wider range of occupations and salary levels.

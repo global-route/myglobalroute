@@ -26,6 +26,7 @@ sourceAuthority: "Kenya Immigration Department and Board of Investment"
 sourceUrl: "https://www.immigration.go.ke"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/kenya-special-pass--east-africa-business-hub-strat.jpg"
 ---
 
 # Kenya Special Pass & East Africa Business Hub Strategy 2026

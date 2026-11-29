@@ -48,10 +48,11 @@
               <iframe 
                 width="560" 
                 height="315" 
-                src="https://www.youtube.com/embed/${post.videoId}?controls=1&modestbranding=1" 
+                src="https://www.youtube.com/embed/${post.videoId}?controls=1&modestbranding=1&rel=0" 
                 title="${escapeHtml(post.title)}" 
-                frameborder="0" 
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                frameborder="0"
+                sandbox="allow-same-origin allow-scripts allow-popups allow-presentation"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
                 allowfullscreen>
               </iframe>
             </div>

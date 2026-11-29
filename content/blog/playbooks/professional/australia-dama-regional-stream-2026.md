@@ -24,6 +24,7 @@ sourceAuthority: "Department of Home Affairs Australia"
 sourceUrl: "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/site-agreements/designated-area-migration-agreements"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/australia-dama-regional-stream-2026-the-employer-s.jpg"
 ---
 
 Australia's standard skilled migration pathways - the 189, 190 and 491 points-tested visas - are competitive, quota-driven and increasingly difficult for African applicants to access without high CRS scores or state nomination. The Designated Area Migration Agreement (DAMA) system is different. It is employer-driven, regionally focused, and carries concessions that do not exist anywhere else in the Australian migration system.

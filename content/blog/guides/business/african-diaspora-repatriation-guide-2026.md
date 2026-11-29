@@ -23,6 +23,7 @@ sourceAuthority: African Union
 sourceUrl: https://au.int/en/diaspora
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/african-diaspora-repatriation-guide-2026-turning-a.jpg"
 ---
 
 The African diaspora sends approximately USD 100 billion home each year in remittances. A smaller but growing number of diaspora members are making a different kind of transfer - moving themselves, or at least their business operations, back to Africa.

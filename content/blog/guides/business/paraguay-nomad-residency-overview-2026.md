@@ -23,6 +23,7 @@ sourceAuthority: Direccion General de Migraciones Paraguay
 sourceUrl: https://www.migraciones.gov.py/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/paraguay-as-a-nomad-and-business-base-2026-territo.jpg"
 ---
 
 Paraguay has become one of the most discussed residency destinations for digital nomads, remote workers and small business owners. The core appeal is straightforward: a territorial tax system that does not tax foreign income, a low cost of living, and historically accessible residency routes.

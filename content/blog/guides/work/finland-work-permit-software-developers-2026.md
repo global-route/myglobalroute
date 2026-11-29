@@ -23,6 +23,7 @@ faqs:
     a: The Finnish Immigration Service targets a processing time of 2 months for most employed person applications. In practice, processing can take 2-3 months. Apply as early as possible after receiving the job offer.
   - q: Can I bring my family to Finland on a work permit?
     a: Yes. Your spouse and dependent children can apply for a residence permit based on family ties. Your spouse can apply for their own work permit or a residence permit that allows work. Finland is generally family-friendly for international workers.
+image: "/assets/blog/finland-work-permit-for-african-software-developer.jpg"
 ---
 
 Finland is one of the less-discussed tech work destinations in Europe — but it is a real option for African software developers, cloud engineers, and AI specialists. No points system, no language requirement for the permit itself, and a clear path to permanent residence.

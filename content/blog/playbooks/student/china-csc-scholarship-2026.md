@@ -22,6 +22,7 @@ faqs:
     a: Very competitive. China receives tens of thousands of applications annually. Nigeria has a bilateral quota — typically 50–100 scholarships per year across all categories. Strong academic records (GPA 3.5+/4.0 or equivalent), a specific research plan, and a clear connection to Chinese universities' strengths improve your chances.
   - q: Can I choose which university I attend?
     a: Yes, within limits. You can list up to 3 universities in your application. Some CSC programmes are university-specific (Type B — applied through the university directly). Others are government-to-government (Type A — applied through the Chinese Embassy). Both routes exist.
+image: "/assets/blog/china-csc-scholarship-2026--full-application-guide.jpg"
 ---
 
 The Chinese Government Scholarship (CSC) is one of the largest fully-funded scholarship programs in the world. China has invested heavily in attracting African students — Nigeria is one of the top recipient countries. The scholarship is competitive but accessible to strong applicants who understand the process.

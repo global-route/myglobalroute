@@ -22,6 +22,7 @@ faqs:
     a: The 189 is federal — no state involvement, no nomination required. The 190 requires a nomination from an Australian state or territory, which adds 5 points to your score. In exchange, you must live and work in the nominating state for 2 years after arrival.
   - q: How long does the process take?
     a: Skills assessment typically takes 2–6 months depending on the assessing body. After submitting an EOI, waiting time for an invitation varies from weeks to over a year depending on your occupation and points score. Visa processing after invitation takes 6–12 months.
+image: "/assets/blog/australia-skilled-independent-visa-189--state-nomi.jpg"
 ---
 
 Australia's points-tested skilled migration system is one of the most structured permanent residence routes available to African professionals. Unlike Canada's Express Entry (which uses a similar model), Australia's system has no employer requirement for the 189 — you can obtain permanent residence without a job offer if your points score is competitive enough.

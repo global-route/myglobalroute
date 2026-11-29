@@ -24,6 +24,7 @@ sourceAuthority: Irish Immigration Service
 sourceUrl: https://www.irishimmigration.ie/coming-to-work-in-ireland/what-are-my-work-visa-options/working-holiday-authorisation/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/ireland-working-holiday-authorisation-2026--eligib.jpg"
 ---
 
 <div style="background:#fff3cd;border-left:4px solid #e65100;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">

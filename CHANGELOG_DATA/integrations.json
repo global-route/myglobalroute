@@ -1,0 +1,46 @@
+{
+  "integrations": [
+    {
+      "name": "Analytics",
+      "type": "tracking",
+      "status": "live",
+      "details": "Sabilytics with event tracking across all tools"
+    },
+    {
+      "name": "Formspree",
+      "type": "forms",
+      "status": "live",
+      "details": "WorkAbroadAgent lead capture forms"
+    },
+    {
+      "name": "Resend",
+      "type": "email",
+      "status": "built_not_deployed",
+      "details": "WAA notification worker (pending account setup)"
+    },
+    {
+      "name": "YouTube Embeds",
+      "type": "media",
+      "status": "live",
+      "details": "87 embedded videos across blog posts + Featured Videos carousel"
+    },
+    {
+      "name": "GitHub Actions",
+      "type": "CI/CD",
+      "status": "live",
+      "details": "4 workflows: deploy, quality gate, browser smoke, lint"
+    },
+    {
+      "name": "Cloudflare Workers",
+      "type": "hosting",
+      "status": "live",
+      "details": "Production deployment and edge hosting"
+    },
+    {
+      "name": "AdSense",
+      "type": "monetization",
+      "status": "live",
+      "details": "Publisher ID: ca-pub-8077583188666813"
+    }
+  ]
+}

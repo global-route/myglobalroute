@@ -26,6 +26,7 @@ sourceAuthority: "Campus France (official government website)"
 sourceUrl: "https://www.campusfrance.org"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/france-campus-france-application-process-2026--the.jpg"
 ---
 
 # France Campus France Application Process 2026 — The Complete Guide for African Students

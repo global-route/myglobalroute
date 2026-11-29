@@ -22,6 +22,7 @@ faqs:
     a: Tech Nation was the tech endorsing body until April 2023. It was replaced by the Tech Nation successor scheme now administered by the Office for Talent. As of 2026, tech and digital endorsements are handled by the UKRI (UK Research and Innovation) under a revised framework. Verify the current endorsing body at gov.uk/global-talent before applying.
   - q: How much does the Global Talent visa cost?
     a: The endorsement application fee is GBP 456. The visa application fee is GBP 167 per year (so GBP 501 for a 3-year visa). The Immigration Health Surcharge (IHS) is GBP 1,035 per year — GBP 3,105 for a 3-year visa. Total upfront cost for a 3-year visa is approximately GBP 4,062 plus document costs.
+image: "/assets/blog/uk-global-talent-visa-2026--the-endorsement-based-.jpg"
 ---
 
 The UK Global Talent visa is the only UK immigration route with no salary threshold and no employer sponsorship requirement. It is gated entirely by endorsement — a formal assessment by an approved body that you are a leader or emerging leader in your field.

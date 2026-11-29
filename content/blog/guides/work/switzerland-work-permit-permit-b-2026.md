@@ -22,6 +22,7 @@ faqs:
     a: Yes. Switzerland sets annual quotas for non-EU work permits (Permit B and Permit L). The federal government allocates quotas to cantons. When a canton's quota is exhausted, no new non-EU work permits can be issued until the next quota period. This is a real constraint — some cantons exhaust their quotas early in the year.
   - q: What is the EU Blue Card in Switzerland?
     a: Switzerland introduced its own version of the EU Blue Card for highly qualified non-EU nationals. It requires a university degree, a job offer with a minimum salary of CHF 96,480/year (approximately EUR 100,000), and passing the priority check. It offers a faster path to permanent residence (5 years instead of 10).
+image: "/assets/blog/switzerland-work-permit-2026--permit-b-priority-ch.jpg"
 ---
 
 Switzerland is frequently misunderstood in African migration discussions. It is not in the EU, which means EU freedom of movement does not apply. Its work permit system for non-EU nationals is quota-based and requires a priority check — making it significantly harder to access than Germany, the Netherlands or Ireland.

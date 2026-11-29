@@ -23,6 +23,7 @@ sourceAuthority: Commonwealth Scholarship Commission UK
 sourceUrl: https://cscuk.fcdo.gov.uk/apply/
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/commonwealth-scholarships-2026-uk-funded-masters-a.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">

@@ -27,6 +27,7 @@ sourceAuthority: "Ministry of Foreign Affairs Paraguay (SRE) and Dirección de M
 sourceUrl: "https://www.mre.gov.py/migraciones"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/paraguay-visa-from-nigeria-2026--residency-tax-and.jpg"
 ---
 
 # Paraguay Visa from Nigeria 2026 — Residency, Tax and Business Routes

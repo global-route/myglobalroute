@@ -22,6 +22,7 @@ faqs:
     a: The legitimate route requires a job offer from an Antiguan employer, who then applies for a work permit on your behalf through the Department of Labour. The employer pays the work permit fee. You do not pay upfront fees to an agent for a work permit.
   - q: What are the red flags for Antigua job offers from Nigerian agents?
     a: Red flags include upfront fees before any visa outcome, guaranteed job offers without a named employer, processing times of 3-5 days for a country where official processing takes weeks, and agents who cannot provide a written service agreement.
+image: "/assets/blog/antigua-and-barbuda-visa-from-nigeria-2026--what-t.jpg"
 ---
 
 Antigua and Barbuda is a small twin-island nation in the Eastern Caribbean. It has a population of around 100,000, a tourism-dependent economy, and a legitimate hospitality and construction sector that does employ foreign workers. It also appears regularly in Nigerian Telegram groups and Facebook pages with offers that do not match how the official immigration system works.

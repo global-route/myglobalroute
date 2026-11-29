@@ -23,6 +23,7 @@ sourceAuthority: African Continental Free Trade Area Secretariat
 sourceUrl: https://au-afcfta.org/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/intra-africa-work-opportunities-2026-south-africa-.jpg"
 ---
 
 

@@ -20,6 +20,7 @@ faqs:
     a: Yes. Poland's construction sector has documented labour shortages, particularly in skilled trades. The country has historically relied on Ukrainian workers, and the ongoing conflict has disrupted this supply. African workers are an emerging source of labour for Polish employers.
   - q: Is a Polish work permit the same as an EU work permit?
     a: No. A Polish work permit allows you to work in Poland only. It does not give you the right to work in Germany, France or other EU countries. However, a Polish residence permit does allow Schengen travel — you can visit other EU countries as a tourist.
+image: "/assets/blog/poland-construction-and-manufacturing-work-permit-.jpg"
 ---
 
 Poland is an EU member state with a documented shortage of construction and manufacturing workers. The country has historically relied on Ukrainian labour, and the ongoing conflict has created gaps that Polish employers are increasingly filling from other sources, including Africa.

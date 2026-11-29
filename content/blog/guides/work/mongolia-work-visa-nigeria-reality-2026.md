@@ -20,6 +20,7 @@ faqs:
     a: No. Official Mongolian visa fees are a fraction of this amount. NGN 8 million is approximately USD 5,000 — inflated by any standard for a country with average salaries of USD 400-600 per month.
   - q: What does working and studying on the same visa mean?
     a: This is a common scam structure. A student visa does not give you the right to work in most countries including Mongolia. An agent offering a combined student-work visa for a large upfront fee is almost always describing an arrangement that does not exist in law.
+image: "/assets/blog/is-mongolia-a-real-work-destination-for-nigerians-.jpg"
 ---
 
 A Facebook post in a Nigerian migration group asked a simple question: "Pls is Mongolia a good country to travel to work bcuz my visa agent said that he can do Mongolian student and work visa for me for 8 million naira."

@@ -23,6 +23,7 @@ sourceAuthority: Financial Services Commission Mauritius
 sourceUrl: https://www.fscmauritius.org/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/mauritius-gbl-and-crs-2026-how-the-holding-company.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">

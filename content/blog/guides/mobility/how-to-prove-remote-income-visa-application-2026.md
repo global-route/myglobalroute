@@ -23,6 +23,7 @@ sourceAuthority: MyPathway2Global Research
 sourceUrl: https://mypathway2global.org.uk/pages/find-mypathway.html
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/how-to-prove-remote-income-for-a-visa-application-.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">

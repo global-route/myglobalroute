@@ -22,6 +22,7 @@ faqs:
     a: Belgrade is one of the cheapest capitals in Europe. Shared accommodation EUR 200–350/month, food EUR 150–200/month, transport EUR 20–30/month. Total approximately EUR 400–600/month.
   - q: What is the minimum wage in Serbia?
     a: RSD 69,364/month gross (approximately EUR 590) as of 2026. Tech and professional roles pay EUR 1,000–3,000/month depending on experience.
+image: "/assets/blog/serbia-visa-from-nigeria-2026--work-permit-eu-cand.jpg"
 ---
 
 Serbia appears in Nigerian migration discussions through two channels: viral TikTok videos promoting manufacturing and farm jobs, and legitimate tech community discussions about Belgrade's growing startup scene. Both are real — but they are very different propositions.

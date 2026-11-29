@@ -21,6 +21,7 @@ faqs:
     a: Express Entry is a federal points-based system with CRS cut-offs of 480-510 for general draws. A provincial nomination through a PNP adds 600 CRS points to your profile, significantly improving your chances of receiving an ITA. PNP healthcare streams often have lower base requirements than Express Entry general draws, making them more accessible for nurses who cannot reach 480+ CRS on their own.
   - q: Can I work as a nurse in Canada while my PR application is processed?
     a: Yes. Most provinces allow internationally trained nurses to work under a temporary licence or bridging permit while their full registration is being processed. Requirements vary by province — verify with the provincial nursing regulatory body.
+image: "/assets/blog/canada-healthcare-immigration-for-nigerian-nurses-.jpg"
 ---
 
 Express Entry is the most discussed Canada immigration route — but for Nigerian nurses, it is often not the most accessible one. Provincial Nominee Programs have dedicated healthcare streams that can be faster and have lower CRS requirements.

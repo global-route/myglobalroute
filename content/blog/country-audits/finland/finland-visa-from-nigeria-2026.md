@@ -23,6 +23,7 @@ sourceAuthority: "Finnish Immigration Service"
 sourceUrl: "https://migri.fi/en"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/finland-visa-from-nigeria-2026-study-permit-and-wo.jpg"
 ---
 
 Finland has two publishable pathways for Nigerian applicants: a study residence permit and a work residence permit (TTOL). Both are issued by the Finnish Immigration Service (Migri).

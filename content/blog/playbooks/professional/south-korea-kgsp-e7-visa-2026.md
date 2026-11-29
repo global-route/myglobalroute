@@ -22,6 +22,7 @@ faqs:
     a: The E-7 (Specially Designated Activities) visa is South Korea's primary skilled work visa. It requires a confirmed job offer from a Korean employer, a relevant degree, and a passing score on Korea's points-based eligibility system. It is not a self-sponsored visa — employer sponsorship is mandatory.
   - q: Can KGSP graduates stay in Korea to work?
     a: Yes. KGSP graduates can apply for the E-7 visa if they secure a job offer. Korean universities have career placement support. Graduates can also apply for the D-10 job-seeking visa (6 months) to search for employment after graduation.
+image: "/assets/blog/south-korea-kgsp-scholarship--e-7-work-visa-2026--.jpg"
 ---
 
 South Korea is one of the most underutilised destinations for African students and professionals. The KGSP scholarship is among the most generous government scholarships globally — comparable to MEXT in Japan and DAAD in Germany. The E-7 work visa is structured and employer-sponsored, with a clear points-based eligibility system.

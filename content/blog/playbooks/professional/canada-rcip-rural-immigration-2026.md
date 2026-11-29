@@ -25,6 +25,7 @@ faqs:
     a: The pilot covered a range of skilled and semi-skilled occupations across healthcare, hospitality, trades, and agriculture. The permanent program occupation list will be confirmed at the official source when it opens. Verify at canada.ca before applying.
   - q: How many PR slots are available?
     a: Canada has allocated 5,500 PR admissions for 2027, increasing to 6,000 in 2028 and 6,500 in 2029. This is a government-set target, not a cap — actual admissions depend on eligible applications received.
+image: "/assets/blog/canada-rural-community-immigration-program-2027--w.jpg"
 ---
 
 Canada has made its Rural Community Immigration Pilot a permanent programme. On November 9, 2026, Immigration Minister Lena Metlege Diab announced the transition to the Rural Community Immigration Program (RCIP), opening January 1, 2027.

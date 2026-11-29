@@ -24,6 +24,7 @@ sourceAuthority: DSU Toscana Italy
 sourceUrl: https://www.dsu.toscana.it/en/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/italy-dsu-need-blind-scholarship-2026-isee-zero-tu.jpg"
 ---
 
 The Italy DSU scholarship is one of the most underused opportunities in African student migration. It is not a merit scholarship - you do not need top grades or a competitive application. It is a needs-based welfare system that provides zero tuition, free housing, free meals and a cash stipend to students whose household income falls below a threshold. For African applicants from lower-income households, the threshold is often achievable.

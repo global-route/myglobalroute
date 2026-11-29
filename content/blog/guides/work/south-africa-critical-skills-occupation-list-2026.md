@@ -26,6 +26,7 @@ sourceAuthority: "South African Department of Home Affairs (DHA)"
 sourceUrl: "https://www.dha.gov.za"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/south-africa-critical-skills-visa--occupation-list.jpg"
 ---
 
 # South Africa Critical Skills Visa — Occupation List Deep Dive 2026

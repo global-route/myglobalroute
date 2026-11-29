@@ -23,6 +23,7 @@ sourceAuthority: "U.S. Department of State"
 sourceUrl: "https://travel.state.gov"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/usa-visa-from-nigeria-f-1-student-and-work-visa-gu.jpg"
 ---
 
 # USA Visa from Nigeria: F-1 Student and Work Visa Guide 2026

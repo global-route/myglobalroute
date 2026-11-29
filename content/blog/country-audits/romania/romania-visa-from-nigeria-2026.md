@@ -22,6 +22,7 @@ faqs:
     a: Public university tuition for non-EU international students is EUR 2,000–4,000/year for most programmes. Medicine is higher at EUR 5,000–9,000/year. Living costs in Bucharest are approximately EUR 450–600/month including accommodation, food and transport.
   - q: Is Romania in Schengen?
     a: Yes. Romania joined the Schengen Area on 1 January 2025 for air and sea borders. Land borders are expected to follow. A Romanian residence permit allows visa-free travel across Schengen countries.
+image: "/assets/blog/romania-visa-from-nigeria-2026--study-work-and-the.jpg"
 ---
 
 Romania joined the Schengen Area in January 2025. It is an EU member with public universities, a functioning work permit system, and a specific citizenship repatriation program that is widely misunderstood in Nigerian migration circles. Here is the full picture.

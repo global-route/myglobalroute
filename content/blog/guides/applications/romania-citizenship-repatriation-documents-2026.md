@@ -22,6 +22,7 @@ faqs:
     a: No. ANC only accepts applications from the applicant directly or through a Romanian-licensed lawyer (avocat). Nigerian agents are not authorised to submit to ANC. Any Nigerian agent claiming to process Romanian citizenship applications is misrepresenting their role.
   - q: Does Romania allow dual nationality?
     a: Yes. Romania permits dual nationality. You do not need to renounce Nigerian citizenship to obtain Romanian citizenship through repatriation.
+image: "/assets/blog/romania-eu-citizenship-repatriation-2026--complete.jpg"
 ---
 
 The Romania country audit introduces the repatriation program. This post covers the document requirements in full — incomplete or incorrectly apostilled documentation is the most common reason applications are rejected or delayed.

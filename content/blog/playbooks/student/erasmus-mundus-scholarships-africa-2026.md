@@ -23,6 +23,7 @@ sourceAuthority: European Commission EACEA
 sourceUrl: https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/erasmus-mundus-scholarships-for-african-students-2.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">

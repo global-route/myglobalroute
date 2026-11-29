@@ -23,6 +23,7 @@ sourceAuthority: European Commission / Japan Student Services Organization
 sourceUrl: https://erasmus-plus.ec.europa.eu/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/asian-and-nordic-tech-accelerators-for-african-fou.jpg"
 ---
 
 Standard work visas require an employer. Standard business visas require capital. For African tech founders who have a product and a team but not a salary offer or a large bank balance, both routes are blocked.

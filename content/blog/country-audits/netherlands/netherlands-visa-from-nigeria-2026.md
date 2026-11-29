@@ -23,6 +23,7 @@ sourceUrl: "https://ind.nl/en"
 lastFactChecked: 2026-10-25
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/netherlands-visa-from-nigeria-the-2026-reality-che.jpg"
 ---
 
 # Netherlands Visa from Nigeria: The 2026 Reality Check

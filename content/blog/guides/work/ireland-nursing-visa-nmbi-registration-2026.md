@@ -20,6 +20,7 @@ faqs:
     a: Staff nurses in Ireland earn EUR 32,000-50,000 per year depending on grade and experience, under the HSE (Health Service Executive) pay scales. The Critical Skills Employment Permit salary threshold for nursing is EUR 32,000 per year.
   - q: Do I need to speak Irish (Gaelic) to work as a nurse in Ireland?
     a: No. English is the working language in Irish healthcare. You need to demonstrate English language proficiency — IELTS 7.0 overall with no band below 6.5, or OET grade B in all four skills.
+image: "/assets/blog/ireland-nursing-visa-2026--nmbi-registration-step-.jpg"
 ---
 
 Ireland has a documented and ongoing shortage of nurses. The Health Service Executive (HSE) and private hospitals actively recruit internationally. Nigerian nurses are eligible and the route is well-established.

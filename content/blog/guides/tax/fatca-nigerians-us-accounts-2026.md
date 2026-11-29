@@ -23,6 +23,7 @@ sourceAuthority: U.S. Internal Revenue Service
 sourceUrl: https://www.irs.gov/businesses/corporations/foreign-account-tax-compliance-act-fatca
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/fatca-for-nigerians-with-us-bank-accounts-2026-wha.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">

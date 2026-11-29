@@ -27,6 +27,7 @@ sourceAuthority: "Slovak Ministry of Interior (Ministerstvo Vnútra)"
 sourceUrl: "https://www.minv.sk"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/slovakia-eu-citizenship-2026--ancestry-dual-passpo.jpg"
 ---
 
 # Slovakia EU Citizenship 2026 — Ancestry, Dual Passport Rules & Free Eligibility Assessment

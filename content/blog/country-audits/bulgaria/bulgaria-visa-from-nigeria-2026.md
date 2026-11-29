@@ -22,6 +22,7 @@ faqs:
     a: No. Most undergraduate programmes at Bulgarian public universities are taught in Bulgarian. English-taught programmes exist but are fewer and typically more expensive. Verify the language of instruction before applying to any programme.
   - q: Can I work while studying in Bulgaria?
     a: Yes. Bulgarian law allows international students to work up to 20 hours per week during term time and full-time during holidays. Minimum wage in Bulgaria is BGN 933 per month (approximately EUR 477) as of 2026.
+image: "/assets/blog/bulgaria-study-visa-for-nigerians-2026--real-costs.jpg"
 ---
 
 Bulgaria has been promoted in Nigerian Facebook groups as a cheap EU study destination. The claims are partially true. Here is the full picture.

@@ -21,6 +21,7 @@ faqs:
     a: Starting from zero, reaching B2 typically takes 18-24 months of consistent study. The Goethe-Institut offers structured courses in Lagos and Abuja. Budget NGN 150,000-400,000 for a full B2 preparation course depending on the provider.
   - q: Can I work while on the Chancenkarte?
     a: Yes — up to 20 hours per week in any job while you search for a qualified position. This allows you to earn income while searching. Once you find a qualified position matching your degree, you convert to a work visa.
+image: "/assets/blog/real-budget-breakdown-nigeria-to-germany-via-chanc.jpg"
 ---
 
 The Germany Chancenkarte is one of the most discussed routes to Germany for Nigerian professionals. This case study breaks down what it actually costs — from the first German lesson to the first month in Germany.

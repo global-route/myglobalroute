@@ -23,6 +23,7 @@ sourceAuthority: "Italian Ministry of Foreign Affairs"
 sourceUrl: "https://vistoperitalia.esteri.it"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/italy-visa-from-nigeria-study-work-and-dsu-scholar.jpg"
 ---
 
 # Italy Visa from Nigeria: Study, Work and DSU Scholarship Guide 2026

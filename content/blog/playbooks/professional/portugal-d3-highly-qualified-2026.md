@@ -24,6 +24,7 @@ sourceAuthority: AIMA Portugal
 sourceUrl: https://aima.gov.pt/en/regularize/residence-visas/highly-qualified-activity
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/portugal-d3-highly-qualified-visa-2026-fast-track-.jpg"
 ---
 
 Portugal's D3 visa sits between the standard work visa and the Digital Nomad (D8) route. It is for professionals who have a qualifying employment contract or service agreement with a Portuguese entity - not a foreign employer, not remote work for a non-Portuguese client, but a direct relationship with a Portuguese company or institution.

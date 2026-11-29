@@ -22,6 +22,7 @@ faqs:
     a: CAD 22 per hour at 40 hours per week is approximately CAD 45,760 per year before tax. After federal and provincial income tax, take-home pay is approximately CAD 35,000-38,000 per year depending on the province.
   - q: Can warehouse work lead to permanent residence in Canada?
     a: Yes, through two main routes. After 1 year of Canadian work experience in a NOC TEER 2 or 3 occupation, you may qualify for the Canadian Experience Class (CEC) under Express Entry. Some provinces also have Provincial Nominee Program (PNP) streams for workers in in-demand occupations including logistics.
+image: "/assets/blog/canada-warehouse-and-logistics-work-permit-2026--h.jpg"
 ---
 
 Canada's warehouse and logistics sector is one of the most active LMIA-sponsoring industries in the country. Amazon, Walmart, Loblaw, and third-party logistics companies regularly sponsor foreign workers for warehouse roles. The pay is real, the route is legitimate, and no degree is required.

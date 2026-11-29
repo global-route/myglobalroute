@@ -23,6 +23,7 @@ sourceAuthority: "Immigration, Refugees and Citizenship Canada"
 sourceUrl: "https://www.canada.ca/en/immigration-refugees-citizenship.html"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/canada-visa-from-nigeria-the-2026-complete-guide.jpg"
 ---
 
 # Canada Visa from Nigeria: The 2026 Complete Guide

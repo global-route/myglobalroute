@@ -23,6 +23,7 @@ sourceAuthority: Companies House UK
 sourceUrl: https://www.gov.uk/set-up-limited-company
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/uk-company-setup-from-africa-2026-uk-ltd-bank-acco.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">

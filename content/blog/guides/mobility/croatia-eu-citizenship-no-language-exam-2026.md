@@ -26,6 +26,7 @@ sourceAuthority: "Croatian Ministry of Interior (Ministarstvo Unutarnjih Poslova
 sourceUrl: "https://mup.gov.hr"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/croatia-eu-citizenship-by-ancestry--naturalisation.jpg"
 ---
 
 # Croatia EU Citizenship by Ancestry & Naturalisation 2026 — No Language Exam Routes

@@ -23,6 +23,7 @@ sourceUrl: "https://france-visas.gouv.fr/en/web/france-visas"
 lastFactChecked: 2026-10-25
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/france-visa-from-nigeria-the-2026-reality-check.jpg"
 ---
 
 # France Visa from Nigeria: The 2026 Reality Check

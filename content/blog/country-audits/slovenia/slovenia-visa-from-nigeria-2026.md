@@ -27,6 +27,7 @@ sourceAuthority: "Slovenian Ministry of Interior (Ministrstvo za Notranje Zadeve
 sourceUrl: "https://www.gov.si"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/slovenia-eu-citizenship-2026--naturalisation-ances.jpg"
 ---
 
 # Slovenia EU Citizenship 2026 — Naturalisation, Ancestry & Passport Benefits for Africans

@@ -26,6 +26,7 @@ sourceAuthority: "Italian Ministry of Interior (Ministero dell'Interno)"
 sourceUrl: "https://www.interno.gov.it"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/italy-decreto-flussi-work-quota-2026--how-to-apply.jpg"
 ---
 
 # Italy Decreto Flussi Work Quota 2026 — How to Apply and What You Need to Know

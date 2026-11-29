@@ -23,6 +23,7 @@ sourceAuthority: "Norwegian Directorate of Immigration"
 sourceUrl: "https://www.udi.no/en"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/norway-visa-from-nigeria-2026-study-permit-and-ski.jpg"
 ---
 
 Norway is one of the most accessible high-income countries for Nigerian students because its public universities charge no tuition fees for any student regardless of nationality. The study permit requires proof of living funds. The skilled worker permit requires a job offer.

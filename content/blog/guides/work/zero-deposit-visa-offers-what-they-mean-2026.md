@@ -20,6 +20,7 @@ faqs:
     a: Some legitimate service providers offer payment after delivery — for example, paying a visa application fee only after the visa is approved. This is different from zero deposit on a work placement or job offer, where the agent has no obligation to deliver anything before you pay.
   - q: Why do agents use zero deposit language?
     a: It lowers the psychological barrier to engaging. Once you have started the process, invested time, and built a relationship with the agent, you are more likely to pay the full fee later. It is a sales technique, not a financial benefit.
+image: "/assets/blog/what-zero-deposit-visa-offers-actually-mean.jpg"
 ---
 
 Zero deposit appears on visa and work placement offers across Nigerian agent Telegram groups and WhatsApp channels. Canada work permits, Schengen tourist visas, Gulf employment packages, Caribbean visa offers — all with "zero deposit."
