@@ -1,6 +1,6 @@
 # ACTIVE SPRINT TASKFILE — MyPathway2Global
-**Updated:** 2026-11-28 | **Commit:** 4dbba38 (O1-05 complete) | **Tests:** 22/22, 246/246 PASS
-**Posts:** 166 | **Countries:** 35 | **Pathways:** 75 | **Demand records:** 24 | **Evidence records:** 226
+**Updated:** 2026-11-28 | **Commit:** 6e4044b (carousel images complete) | **Tests:** 22/22, 246/246 PASS
+**Posts:** 195 | **Countries:** 35 | **Pathways:** 75 | **Demand records:** 24 | **Evidence records:** 226
 **Data validation:** PASSED | **CI:** Quality Gate ✅ | Browser Smoke ✅ | Lint ✅ | Deploy ✅
 **Overhaul:** Gates 0–3 PASS, Gate 4 PARTIAL — see `docs/project/OVERHAUL_TASKFILE.md`
 
@@ -24,17 +24,65 @@ Single source of truth for all outstanding work. Completed sprints are in `docs/
 | O9 | Work Abroad Agent | 🔲 PENDING |
 | O10 | Blog/editorial trust | ⚠️ PARTIAL (O10-02 live; O10-03/04/05/06 pending) |
 | O11 | Documentation | ⚠️ PARTIAL (O11-01/04 done; O11-02/03/05/06 pending) |
-
-| Gate | Status | Notes |
 |---|---|---|
 | Gate 0 — Baseline | ✅ PASS | CI green `c80c588`, deploy confirmed |
 | Gate 1 — User trust | ✅ PASS | NZ verified-ineligible; SK guarantee fixed; PNP 600-point guarantee removed (6 posts); backtick-n removed from 79 files |
 | Gate 2 — Evidence/data | ⚠️ PARTIAL | 15 reviewAfter dates extended (CI fix); source re-verification pending owner — see CONTENT_PIPELINE.md |
 | Gate 3 — Decision logic | ✅ PASS | Age missing=warning; salary period+currency normalized; FX unified 19 currencies; 228/228 tests |
-| Gate 4 — Experience | ⚠️ PARTIAL | Related content engine live; country profile expansion (O8), calculator missing-zero (O6-03/05) pending |
+| Gate 4 — Experience | ⚠️ PARTIAL | Related content engine live; country profile expansion (O8), calculator missing-zero (O6-03/05) pending; **LCP issues filed (PERF-01, PERF-02)** |
 | Gate 5 — Release | 🔲 PENDING | O5 wizard nationality trace, O8 country profiles, O9 WAA audit |
 
 Full task register: `docs/project/OVERHAUL_TASKFILE.md`
+
+---
+
+## RECENTLY COMPLETED — 2026-11-28
+
+| ID | Work | Commit | Status |
+|---|---|---|---|
+| IMG-01 | 10 priority branded card images from `post-image-cards.html` wired to carousel | `6e4044b` | ✅ LIVE |
+| IMG-02 | 173 generated hero images (1200×630) added to all 195 blog posts | `e55a1b4` | ✅ LIVE |
+| IMG-03 | blog-loader.js updated — blog grid/category pages now show featured images | `e55a1b4` | ✅ LIVE |
+| IMG-04 | Featured Intelligence carousel — all 16 slides have `fi-card-img` tags | `554eca5` | ✅ LIVE |
+| IMG-05 | YouTube CSP fix — `frame-src https://www.youtube.com` added to `public/_headers` | `16a6c143` | ✅ LIVE |
+| IMG-06 | Featured Videos section — 9 posts render YouTube embeds + correct blog URLs | `13186f5c` | ✅ LIVE |
+| IMG-07 | blog-posts.json regenerated — all 195 posts have `image` field, 87 have `videoId` | `3912a5c0` | ✅ LIVE |
+
+**Carousel image status after 2026-11-28:**
+- Featured Intelligence (16 slides): 10/16 have branded card images from `post-image-cards.html`; 6 still need cards — Slides 1 (UK Global Talent), 2 (Romania), 11 (Croatia), 12 (Fake Agent), 14 (Australia DAMA), 15 (Nigeria→Germany), 16 (Passport Tiers)
+- Featured Videos (9 cards): 9/9 have YouTube embeds ✅
+
+---
+
+## PERFORMANCE ISSUES — filed 2026-11-28 (analytics dashboard)
+
+| ID | Page | Symptom | LCP | Priority | Status |
+|---|---|---|---|---|---|
+| PERF-01 | `/pages/find-mypathway` | 100% of LCP samples poor; 5.4s avg, 6.3s desktop | 5.4s / 6.3s | High | 🔲 OPEN |
+| PERF-02 | `/blog/guides/work/south-africa-critical-skills-occupation-list-2026/` | Flagged as slowest page — biggest traffic impact | Unknown | High | 🔲 OPEN |
+
+### PERF-01 root causes (`/pages/find-mypathway`)
+- `pathways.json` (118KB) + `blog-posts.json` (176KB) fetched on load — no preload hints
+- JS loads sequentially without `defer`: `route-engine.js` → `find-mypathway.js` → `related-content.js`
+- Fuse.js loaded from CDN (extra round trip)
+- No static/inline critical content — full LCP blocked on JS + data fetches
+
+**Fixes to implement (PERF-01):**
+1. Add `<link rel="preload" as="fetch" href="/data/pathways.json" crossorigin>` in `<head>`
+2. Add `defer` to `monetization.js`, `analytics.js`, `search-modal.js`
+3. Defer `related-content.js` / blog-posts fetch until after first interaction
+
+### PERF-02 root causes (`south-africa-critical-skills-occupation-list-2026/`)
+- Large occupation list table in markdown — long DOM render
+- `related-content.js` fetches `blog-posts.json` (176KB) on every blog post load
+- Hero image may lack correct `width`/`height` → layout shift inflates LCP
+
+**Fixes to implement (PERF-02):**
+1. Add `<link rel="preload">` for hero image in `blog-post.njk` when `image` is set
+2. Defer `related-content.js` fetch to `DOMContentLoaded` + idle
+3. Add explicit `width`/`height` to `article-hero-img` to prevent layout shift
+
+---
 
 ---
 
