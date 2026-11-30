@@ -23,6 +23,26 @@
       "licenceNumber": null,
       "licenceAuthority": null,
       "formspreeId": null
+    },
+    {
+      "id": "agent-NG-DE-IT-001",
+      "name": "Test Agent - NG-DE Tech",
+      "corridors": ["NG-DE"],
+      "occupationCategories": ["software_it"],
+      "skillLevels": ["skilled"],
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-12-11T00:00:00Z",
+      "tier": "free",
+      "contactEmail": "test@example.com",
+      "notifications": {
+        "slackWebhookUrl": null,
+        "telegramBotToken": null,
+        "telegramChatId": null,
+        "whatsappNumber": null
+      },
+      "licenceNumber": "TEST-001",
+      "licenceAuthority": "Test Authority",
+      "formspreeId": null
     }
   ]
 }
