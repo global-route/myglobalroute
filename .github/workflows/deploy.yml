@@ -29,7 +29,14 @@ jobs:
           NODE_ENV: production
 
       - name: Deploy to Cloudflare Workers
-        run: npx wrangler deploy
+        run: |
+          npx wrangler deploy
+          npx wrangler deploy workers/agent-lead.js \
+            --name globalroute-leads \
+            --config wrangler-leads.jsonc \
+            --compatibility-date 2026-10-01
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          LEADS_FROM_EMAIL: ${{ secrets.LEADS_FROM_EMAIL }}
