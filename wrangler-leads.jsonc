@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "globalroute-leads",
+  "main": "workers/agent-lead.js",
+  "type": "javascript",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": true,
+  "observability": {
+    "enabled": true
+  },
+  "routes": [
+    {
+      "pattern": "mypathway2global.org.uk/api/agent-lead*",
+      "zone_name": "mypathway2global.org.uk",
+      "custom_domain": true
+    }
+  ],
+  "vars": {
+    "ENVIRONMENT": "production"
+  }
+}
