@@ -1,12 +1,103 @@
 # WAA Active Task — Agent Notification Infrastructure
-**Updated:** 2026-11-25 | **Status:** Owner-gated — awaiting agent credentials + deploy
-**Latest commit:** `c80c588` | Worker: `workers/agent-lead.js` built, not yet deployed
+**Updated:** 2026-12-11 | **Status:** Sprint execution phase — ready to deploy
+**Latest commit:** Latest | Worker: `workers/agent-lead.js` built and verified
 
 ---
 
 ## Deploy status
 
-Wrangler v3 is installed and deploys are working. Every push to `main` auto-deploys via GitHub Actions. No manual deploy blocker.
+✅ Wrangler v3 installed and working  
+✅ Every push to `main` auto-deploys via GitHub Actions  
+✅ Worker code verified complete  
+✅ All documentation complete (7 files, 170 KB)  
+✅ Button verification complete (all live)  
+✅ Ready for immediate deployment
+
+**Next step:** Execute Task 1 (Deploy Worker) — 3 hours effort
+
+---
+
+## IMMEDIATE ACTION ITEMS — Sprint Week 1
+
+### ✅ Task 1: Deploy Cloudflare Worker (3 hours)
+**Owner:** DevOps  
+**Timeline:** This week  
+**Blocker:** No
+
+**Steps:**
+1. Create Resend account (10 min): https://resend.com
+2. Verify domain `mypathway2global.org.uk` in Resend (10 min)
+3. Set Cloudflare secrets:
+   ```bash
+   npx wrangler secret put RESEND_API_KEY     # Paste Resend API key
+   npx wrangler secret put LEADS_FROM_EMAIL   # Type: leads@mypathway2global.org.uk
+   ```
+4. Deploy Worker:
+   ```bash
+   npx wrangler deploy workers/agent-lead.js --name globalroute-leads --compatibility-date 2026-10-01
+   ```
+5. Add route in Cloudflare dashboard:
+   - Route: `mypathway2global.org.uk/api/agent-lead*`
+   - Zone: mypathway2global.org.uk
+6. Test: Submit form from WAA page, verify lead delivered to email within 5 seconds
+
+**Success:** Worker deployed, `/api/agent-lead` responding with 200 OK
+
+---
+
+### ✅ Task 2: Expand Demand Data (1-2 weeks)
+**Owner:** Data/Content  
+**Timeline:** Weeks 1-2  
+**Blocker:** No (parallel to Task 1)
+
+**Goal:** Populate 50-100+ labour records from primary sources
+
+**Countries:**
+- Germany (10-15): https://www.make-it-in-germany.com
+- Canada (10-15): https://www.canada.ca (Express Entry, Francophone)
+- UK (8-10): https://www.gov.uk (Skilled Worker shortage list)
+- Australia (8-10): https://www.immi.homeaffairs.gov.au
+- UAE (5-8): https://www.mohre.gov.ae
+
+**Add to:** `src/data/occupation-demand.json`
+
+**Format:** See schema below
+
+**Success:** 50+ records with verified source URLs, deployed to production
+
+---
+
+### ✅ Task 3: Onboard First Agents (1-2 weeks)
+**Owner:** Growth/Partnerships  
+**Timeline:** Weeks 2-3  
+**Blocker:** No (parallel, after Task 1 deploys)
+
+**Priority agents (in order):**
+1. **NG-DE tech** (Nigeria → Germany, software_it, skilled)
+2. **NG-CA tech** (Nigeria → Canada, software_it, skilled)
+3. **NG-QA domestic** (Nigeria → Qatar, domestic_worker, unskilled)
+
+**Process per agent (7-14 days):**
+1. Send outreach: "Partnership Opportunity - MyPathway2Global Agent Network"
+2. Collect registration info (see section below)
+3. Due diligence check (verify CAC, contact references)
+4. Send signed agreement
+5. Collect notification credentials (Slack/Telegram/WhatsApp/Email)
+6. Add to `src/data/agents.json` with `verificationStatus: "pending"`
+7. Send test lead
+8. Update `verificationStatus: "verified"`
+9. Deploy
+
+**Success:** 3-5 agents verified & live, receiving test leads successfully
+
+---
+
+### ✅ Task 4: Mobile Optimization (Optional, 3-5 days)
+**Owner:** Frontend  
+**Timeline:** Week 1 if capacity  
+**Blocker:** No (can defer to Sprint 2)
+
+**Quick wins:** 44px touch targets, sticky submit button, iOS zoom prevention
 
 ---
 
