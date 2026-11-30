@@ -51,6 +51,12 @@
   }
 
   const saved = loadState();
+  
+  // Parse URL parameters for prefill support
+  const urlParams = new URLSearchParams(window.location.search);
+  const urlSkillLevel = urlParams.get('skillLevel');
+  const urlOccupation = urlParams.get('occupation');
+  
   const state = {
     step: saved?.step || 1,
     answers: Object.assign(
@@ -58,6 +64,14 @@
       saved?.answers || {}
     )
   };
+  
+  // If URL parameters provided, use them (overrides saved state)
+  if (urlSkillLevel && OCCUPATION_OPTIONS[urlSkillLevel]) {
+    state.answers.skillLevel = urlSkillLevel;
+    if (urlOccupation && OCCUPATION_OPTIONS[urlSkillLevel].some(o => o.value === urlOccupation)) {
+      state.answers.occupationCategory = urlOccupation;
+    }
+  }
 
   const progressFill  = document.getElementById('waa-progress-fill');
   const progressLabel = document.getElementById('waa-progress-label');
@@ -545,8 +559,30 @@
 
   // ── Init ───────────────────────────────────────────────────────────────────
   wireSteps();
-  if (saved?.answers?.skillLevel) populateOccupations(saved.answers.skillLevel);
-  const initStep = saved?.step >= 1 && saved?.step <= TOTAL_STEPS ? saved.step : 1;
+  
+  // Populate occupations if skill level is set (from saved state or URL params)
+  if (state.answers.skillLevel) {
+    populateOccupations(state.answers.skillLevel);
+  }
+  
+  // Determine initial step based on URL prefill
+  let initStep = 1;
+  if (urlSkillLevel && OCCUPATION_OPTIONS[urlSkillLevel]) {
+    if (urlOccupation && OCCUPATION_OPTIONS[urlSkillLevel].some(o => o.value === urlOccupation)) {
+      // Both skill level and occupation prefilled: skip to Step 3 (passport)
+      initStep = 3;
+    } else if (saved?.step && saved.step > 2) {
+      // Resume previous position if past Step 2
+      initStep = saved.step >= 1 && saved.step <= TOTAL_STEPS ? saved.step : 1;
+    } else {
+      // Skill level only: go to Step 2 (occupation selector)
+      initStep = 2;
+    }
+  } else if (saved?.step) {
+    // No URL params: resume saved state
+    initStep = saved.step >= 1 && saved.step <= TOTAL_STEPS ? saved.step : 1;
+  }
+  
   showStep(initStep);
 
 })();
