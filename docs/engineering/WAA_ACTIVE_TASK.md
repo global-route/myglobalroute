@@ -19,11 +19,30 @@
 
 ## SPRINT EXECUTION LOG
 
-**2026-12-11:**
+**2026-12-11 (Phase 1 — Foundation):**
 - ✅ All documentation completed and committed
 - ✅ Test agent (agent-NG-DE-IT-001) added to agents.json and deployed
 - ✅ All buttons verified live on production
 - ✅ Ready to proceed with Tasks 1-4
+
+**2026-12-11 (Phase 2 — Task 2: Demand Data Expansion):**
+- ✅ Expanded occupation-demand.json from 23 to 49 records (113% growth)
+- ✅ Added 26 new records across 11 priority countries/regions:
+  - Germany: +3 (nursing, construction, ICT)
+  - Canada: +3 (nursing, trades francophone, cybersecurity)
+  - UK: +3 (care work, logistics, hospitality)
+  - Australia: +3 (nursing, engineering, ICT)
+  - UAE: +2 (cloud, pharmacy)
+  - Saudi Arabia: +1 (ICT/infrastructure)
+  - Qatar: +1 (engineering)
+  - Oman: +1 (nursing)
+  - Ireland: +2 (engineering, trades)
+  - Netherlands: +2 (nursing, construction)
+  - Singapore: +1 (nursing)
+  - Portugal: +1 (construction)
+  - New Zealand: +2 (cloud, allied health)
+- ✅ All records include primary source URLs and official government authorities
+- ✅ Ready for Task 1 (Worker deployment) + Task 3 (agent onboarding)
 
 ---
 
