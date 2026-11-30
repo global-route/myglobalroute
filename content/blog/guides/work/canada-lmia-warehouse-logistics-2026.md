@@ -111,3 +111,12 @@ Canada warehouse and logistics work is a real, legitimate route. The pay is accu
 The agent layer is where the problems appear — misrepresenting family sponsorship as an employer benefit, charging fees for LMIA services the employer pays, and using "limited slots" language to create false urgency.
 
 Find the job on Job Bank or Indeed. Verify the employer is registered. Get the LMIA number in writing. Apply for the work permit yourself or through a registered RCIC. Do not pay agent fees for LMIA services.
+
+
+---
+
+## 📌 Looking for logistics work in other countries?
+
+The [Work Abroad Agent](/pages/work-abroad-agent.html?skillLevel=semi_skilled&occupation=logistics) shows all countries with documented demand for warehouse and logistics workers — Canada, Australia, UK and more. Connect with verified agents, compare opportunities by salary and visa route, and avoid fake recruitment agencies.
+
+**[Find logistics routes →](/pages/work-abroad-agent.html?skillLevel=semi_skilled&occupation=logistics)**

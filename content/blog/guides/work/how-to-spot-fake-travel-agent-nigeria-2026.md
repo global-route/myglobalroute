@@ -116,3 +116,12 @@ Search the agent's name and company name on Google with the word "scam" or "frau
 The agent trust crisis visible in Nigerian Telegram groups is real. Agents are publicly calling out other agents. Users are saying they do not know who to trust. This is the environment in which most Nigerians are trying to navigate work abroad.
 
 The solution is not to trust agents less — it is to verify more. Every legitimate agent can pass this checklist. An agent who cannot pass it is not an agent you should work with, regardless of how professional their marketing looks.
+
+
+---
+
+## 🛡️ Want to skip the agent search altogether?
+
+The [Work Abroad Agent](/pages/work-abroad-agent.html) only connects you with verified agents — we've vetted their credentials so you don't have to. No spam recruitment Telegram groups. No mysterious payment demands. Only agents we've checked.
+
+**[Connect with verified agents →](/pages/work-abroad-agent.html)**

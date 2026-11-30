@@ -105,3 +105,12 @@ The Ireland nursing route is real, well-established, and leads to permanent resi
 The salary is modest by Irish living cost standards but the path to Stamp 4 and eventual citizenship is clear and documented.
 
 Nigerian nurses with degree-level qualifications and current NMCN registration are well-positioned for this route.
+
+
+---
+
+## 📌 Looking for nursing roles in other countries?
+
+The [Work Abroad Agent](/pages/work-abroad-agent.html?skillLevel=skilled&occupation=healthcare) shows all countries with documented demand for nurses — Ireland, Germany, Canada, UK, Australia and more. Connect with verified agents, compare opportunities by salary and visa route, and avoid fake recruitment agencies.
+
+**[Find nursing routes →](/pages/work-abroad-agent.html?skillLevel=skilled&occupation=healthcare)**
