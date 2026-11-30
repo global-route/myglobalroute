@@ -17,6 +17,31 @@
 
 ---
 
+## PROGRESS SUMMARY
+
+| Task | Status | Owner | Effort | Reference |
+|---|---|---|---|---|
+| Task 1: Deploy Worker | 📋 Ready (docs complete) | DevOps | 3 hours | `docs/engineering/TASK_1_WORKER_DEPLOYMENT.md` |
+| Task 2: Expand Demand | ✅ COMPLETE | Data | 2 hours | 49 records deployed |
+| Task 3: Onboard Agents | 📋 Ready (docs complete) | Growth | 1-2 weeks | `docs/engineering/TASK_3_AGENT_ONBOARDING.md` |
+| Task 4: Mobile Optimize | ⏳ Deferred to Sprint 2 | Frontend | 3-5 days | Optional / low priority |
+
+---
+
+## WHAT'S DEPLOYED RIGHT NOW
+
+✅ **Production (live.mypathway2global.org.uk):**
+- 49 occupation demand records (up from 23)
+- Test agent: agent-NG-DE-IT-001 (verified)
+- WAA buttons: Live on results page and partners page
+- 15+ corridors and 20+ occupations available
+
+⏳ **Ready but NOT DEPLOYED:**
+- Cloudflare Worker (`workers/agent-lead.js`) — awaiting Resend setup + secrets
+- Priority agents (NG-DE, NG-CA, NG-QA) — awaiting Task 1 → Task 3 handoff
+
+---
+
 ## SPRINT EXECUTION LOG
 
 **2026-12-11 (Phase 1 — Foundation):**
