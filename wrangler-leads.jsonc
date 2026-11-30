@@ -10,9 +10,12 @@
   },
   "routes": [
     {
-      "pattern": "mypathway2global.org.uk/api/agent-lead*",
-      "zone_name": "mypathway2global.org.uk",
-      "custom_domain": true
+      "pattern": "mypathway2global.org.uk/api/agent-lead",
+      "zone_name": "mypathway2global.org.uk"
+    },
+    {
+      "pattern": "mypathway2global.org.uk/api/agent-lead/*",
+      "zone_name": "mypathway2global.org.uk"
     }
   ],
   "vars": {
