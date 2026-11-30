@@ -135,3 +135,17 @@ For any Gulf work offer, the practical questions remain:
 5. Is the role in a category covered by the reforms (most employed workers) or excluded (domestic workers in Saudi Arabia)?
 
 The reforms reduce but do not eliminate the risks of Gulf employment. The safety callout on the Work Abroad Agent tool exists for this reason.
+
+
+---
+
+## 🛡️ Navigating these risks?
+
+Before working in the Gulf, check our [safety checklist](/pages/work-abroad-agent.html) in the Work Abroad Agent. We've built verification into our agent matching system so you can:
+
+- ✓ See only verified agents (not random Telegram groups)
+- ✓ Confirm no recruitment fees before connecting
+- ✓ Understand Kafala system limits before signing
+- ✓ Learn worker rights for each country
+
+**[Review verified Gulf work routes →](/pages/work-abroad-agent.html)**

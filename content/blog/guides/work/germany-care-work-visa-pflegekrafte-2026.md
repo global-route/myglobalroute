@@ -134,3 +134,11 @@ Some applicants ask about Ausbildung (vocational training) as a route into care 
 **For most Nigerian applicants with care experience:** direct employment is faster and better compensated. Ausbildung makes sense if you have no care background and want to build a German qualification from scratch — but budget for 2-3 years at a low stipend.
 
 Full Ausbildung guide: [Germany Ausbildung for Nigerians — Why Most People Fail](/blog/guides/work/germany-ausbildung-nigerians-honest-guide-2026/)
+
+---
+
+## 📌 Looking for care work roles outside Germany?
+
+The [Work Abroad Agent](/pages/work-abroad-agent.html?skillLevel=semi_skilled&occupation=care_work) shows all countries with documented demand for care workers — Germany, Canada, Austria, UAE and more. Connect with verified agents, compare opportunities by salary and visa route, and avoid fake recruitment agencies.
+
+**[Find care work routes →](/pages/work-abroad-agent.html?skillLevel=semi_skilled&occupation=care_work)**
