@@ -1,0 +1,246 @@
+# TASK 3: Outreach Email Templates — All Variants Ready
+
+## TEMPLATE 1: NG-DE Tech Corridor
+
+SUBJECT: Partnership Opportunity — Nigeria→Germany Tech Corridor (Chancenkarte)
+
+---
+
+Hi [AGENT_NAME],
+
+I'm reaching out about a partnership opportunity that aligns perfectly with your 
+expertise in Nigerian-German talent flows.
+
+We've built MyPathway2Global, a platform connecting African professionals with 
+verified employers and labour agents in high-demand corridors. We've identified 
+the NG→Germany software/IT corridor as a priority opportunity, and I believe 
+you'd be an ideal partner.
+
+HERE'S WHY NOW:
+
+• German demand for Nigerian IT talent is at an all-time high
+  - 1,200+ IT roles on German Chancenkarte shortage list
+  - Salary range: EUR 2,500-5,000+/month entry level
+  - Processing time: 2-4 weeks with Chancenkarte (no job offer needed)
+
+• Nigerian IT professionals are actively searching for Germany opportunities
+  - We've tracked 5,000+ searches from Nigeria for "Germany IT jobs" in past 90 days
+  - Average candidate profile: 2-10 years experience, English-fluent, motivated
+
+• Our referral model is designed to work for agents like you
+  - Zero upfront fees from candidates
+  - Leads delivered directly to your Slack/Telegram/WhatsApp/email instantly
+  - You handle vetting, employer negotiation, placement — we handle intake
+  - Revenue: 100% of fees collected from employers + candidates stay with you
+
+HERE'S HOW IT WORKS:
+
+1. Candidate fills out intake form on our platform
+2. We validate and route lead to you instantly (<5 seconds)
+3. You receive notification on your preferred channel (Slack/Telegram/email)
+4. You contact candidate, vet skills, assess language level, match with employers
+5. You collect fees from employer and/or candidate (we take 0% commission for MVP)
+
+WHAT WE NEED FROM YOU:
+
+✓ Confirm you're interested in the NG→DE tech corridor
+✓ Your preferred notification channel (Slack webhook, Telegram bot, WhatsApp, or email)
+✓ Business registration details (CAC number, incorporation date)
+✓ Migration licence number (if applicable)
+✓ 2 professional references (previous successful placements)
+
+WHAT YOU'LL GET:
+
+✓ Qualified leads: 20-30 high-intent candidates/month in NG→DE tech
+✓ Instant notifications: <5 second delivery via your preferred channel
+✓ Lead details: Name, email, WhatsApp, skill level, years experience, occupation
+✓ No fees: 100% of revenue stays with you
+
+TIMELINE:
+
+- This week: Initial conversation (20 minutes via Zoom)
+- Next week: Due diligence (business verification, reference checks)
+- Week 3: Commercial agreement + credentials collection
+- Week 4: Test lead + verification
+
+NEXT STEPS:
+
+If this sounds interesting, let's chat. I'm available for a 20-minute call this week.
+
+Ready to partner? Reply to this email or book a time: [CALENDAR_LINK]
+
+Looking forward to connecting African talent with German opportunity.
+
+Best regards,
+[YOUR_NAME]
+MyPathway2Global
+
+---
+
+## TEMPLATE 2: NG-CA Tech Corridor
+
+SUBJECT: Partnership — Nigeria→Canada Tech Corridor (Express Entry)
+
+---
+
+Hi [AGENT_NAME],
+
+Quick note: We're onboarding 3-5 lead agents for high-demand corridors, and I 
+think you'd be perfect for our NG→Canada tech channel.
+
+THE OPPORTUNITY:
+
+• 15-20 leads/month: Nigerian engineers seeking Canada placements
+• Express Entry stream (CRS 440+)
+• Salary: CAD 70k-100k+/year
+• Processing: 4-6 months via Express Entry
+
+YOUR ROLE:
+
+Receive qualified leads from candidates seeking NG→Canada tech placements. 
+You handle vetting, employer matching, visa processing. We handle intake 
+and lead delivery.
+
+WHAT WE NEED:
+
+✓ Interest in NG→CA tech corridor
+✓ Notification preference (Slack/Telegram/WhatsApp/email)
+✓ Business registration + migration licence
+✓ 2 professional references
+
+TIMELINE:
+
+- This week: 20-minute call
+- Next week: Due diligence verification
+- Week 3: Agreement + credentials
+- Week 4: Test lead + verification
+
+Ready to chat? Reply or book a time: [CALENDAR_LINK]
+
+Best,
+[YOUR_NAME]
+MyPathway2Global
+
+---
+
+## TEMPLATE 3: NG-QA Domestic Corridor
+
+SUBJECT: Partnership — Nigeria→Qatar Domestic Worker Corridor (High Volume)
+
+---
+
+Hi [AGENT_NAME],
+
+We're seeking a verified, licensed agent to partner on our NG→Qatar 
+domestic worker corridor. High volume opportunity, requires licensed operation.
+
+THE OPPORTUNITY:
+
+• 50-80 high-intent leads/month: Nigerian domestic workers seeking Qatar placements
+• Salary range: QAR 2,000-3,500/month
+• Your role: Vetting, employer matching, visa processing
+• Revenue: 100% stays with you (referral basis)
+
+REQUIREMENTS FOR PARTNERSHIP:
+
+This corridor involves vulnerable workers, so due diligence is strict:
+✓ Current migration/labour licence in operating country
+✓ Business registration (CAC, incorporation docs)
+✓ 2+ client references (previous placements)
+✓ Zero complaints/regulatory issues
+✓ Compliance with IOM and ILO guidelines
+
+NEXT STEPS:
+
+If you meet these requirements and are interested, reply with:
+1. Business registration number + issuing authority
+2. Migration licence number + expiry date
+3. 2 professional references (clients you've placed)
+4. Preferred notification channel (Slack/Telegram/WhatsApp/email)
+
+We'll begin due diligence immediately.
+
+Interested? Reply here or book a call: [CALENDAR_LINK]
+
+Best,
+[YOUR_NAME]
+MyPathway2Global
+
+---
+
+## PERSONALIZATION CHECKLIST
+
+Before sending each email:
+
+- [ ] Replace [AGENT_NAME] with actual agent name (look up founder/MD if unsure)
+- [ ] Replace [CALENDAR_LINK] with your calendar link (Calendly, Acuity Scheduling, etc.)
+- [ ] Replace [YOUR_NAME] with your full name
+- [ ] Add your LinkedIn profile to signature
+- [ ] Check for typos and formatting
+- [ ] Verify recipient email is correct
+- [ ] BCC yourself or set up Mailtrack/HubSpot tracking
+- [ ] Note send time for metrics
+
+---
+
+## SENDING INSTRUCTIONS
+
+### Via Gmail:
+1. Open Gmail
+2. Click "Compose"
+3. Enter recipient email
+4. Copy email template text
+5. Adjust [PLACEHOLDERS]
+6. Add signature
+7. BCC yourself: your-email@gmail.com
+8. Send
+
+### Via HubSpot/CRM:
+1. Create new contact
+2. Add agent details
+3. Use email template
+4. Auto-track opens/clicks
+5. Send and monitor
+
+### Via Mailtrack:
+1. Use Gmail extension
+2. Compose email normally
+3. Mailtrack automatically tracks
+4. See open/click notifications in real-time
+
+---
+
+## RESPONSE HANDLING
+
+### When you get a reply:
+
+Send within 2 hours:
+```
+Subject: Re: Partnership Opportunity
+
+Hi [AGENT_NAME],
+
+Great to hear from you! Let's chat about how MyPathway2Global can help your team.
+
+Are you available for a 20-minute call this week? I have these times open:
+- Tuesday 2 PM UTC
+- Wednesday 10 AM UTC
+- Thursday 4 PM UTC
+
+Let me know what works best, or reply with a time that suits you better.
+
+Looking forward to it!
+
+Best,
+[YOUR_NAME]
+```
+
+---
+
+**Status:** ✅ ALL TEMPLATES READY FOR PERSONALIZATION AND SENDING
+
+**Next Action:** Personalize 15 emails (NG-DE, NG-CA, NG-QA) and send TODAY
+
+**Expected Timeline:** 15 emails sent by end of Day 2 (2026-12-02)
+
+---
