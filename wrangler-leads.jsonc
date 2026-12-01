@@ -1,13 +1,9 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
+  "$schema": "https://json.schemastore.org/wrangler.json",
   "name": "globalroute-leads",
   "main": "workers/agent-lead.js",
-  "type": "javascript",
   "compatibility_date": "2026-10-01",
   "workers_dev": true,
-  "observability": {
-    "enabled": true
-  },
   "routes": [
     {
       "pattern": "mypathway2global.org.uk/api/agent-lead",
@@ -18,7 +14,32 @@
       "zone_name": "mypathway2global.org.uk"
     }
   ],
-  "vars": {
-    "ENVIRONMENT": "production"
+  "env": {
+    "production": {
+      "routes": [
+        {
+          "pattern": "mypathway2global.org.uk/api/agent-lead",
+          "zone_name": "mypathway2global.org.uk"
+        },
+        {
+          "pattern": "mypathway2global.org.uk/api/agent-lead/*",
+          "zone_name": "mypathway2global.org.uk"
+        }
+      ],
+      "vars": {
+        "ENVIRONMENT": "production"
+      }
+    }
+  },
+  // Secrets (set via CLI, not checked into git):
+  // npx wrangler secret put RESEND_API_KEY --config wrangler-leads.jsonc
+  // npx wrangler secret put LEADS_FROM_EMAIL --config wrangler-leads.jsonc
+  //
+  // Optional secrets for WhatsApp Business Cloud API:
+  // npx wrangler secret put WHATSAPP_API_TOKEN --config wrangler-leads.jsonc
+  // npx wrangler secret put WHATSAPP_PHONE_ID --config wrangler-leads.jsonc
+  
+  "observability": {
+    "enabled": true
   }
 }
