@@ -20,10 +20,11 @@ faqs:
   - q: "What work can I do on an Australia Working Holiday Visa?"
     a: "Eligible visa holders can work for any employer in any industry, with no more than 6 months for the same employer without permission. Eligibility must be confirmed first."
 postVersion: "v2026.10"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: Department of Home Affairs Australia
+sourceUrl: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/australia-working-holiday-visa-2026-subclass-417-a.jpg"
 ---
 
 <div style="background:#fff3cd;border-left:4px solid #e65100;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">
@@ -31,6 +32,11 @@ supersededBy: ""
 An earlier version of this article stated that Nigerian nationals are eligible for the Australia subclass 462 Work and Holiday visa. This claim is under active review against the official Department of Home Affairs participating-country list at <a href="https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462" target="_blank" rel="noopener">homeaffairs.gov.au</a>.<br><br>
 <strong>Do not rely on this article for an eligibility decision.</strong> Check the official participating-country list directly before making any plans. This article will be updated once the review is complete.
 </div>
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/MymHxm5J4pM" title="Australia Working Holiday Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## What to check directly
 

@@ -23,6 +23,7 @@ sourceAuthority: "Economic Development Board Mauritius"
 sourceUrl: "https://www.edbmauritius.org"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/mauritius-visa-from-nigeria-2026-premium-visa-occu.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">
@@ -37,6 +38,11 @@ Primary source: Economic Development Board Mauritius (edbmauritius.org)
 
 
 Mauritius is the most developed financial centre in Africa and one of the most accessible destinations for African professionals. It has three distinct routes depending on your profile: remote worker, employed professional, or investor/business owner.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/5AxriiQ8M3c" title="Mauritius Premium Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## Entry - visa-free for Nigerians
 

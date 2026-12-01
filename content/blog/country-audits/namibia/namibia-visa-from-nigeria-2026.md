@@ -23,6 +23,7 @@ sourceAuthority: "Ministry of Home Affairs Namibia"
 sourceUrl: "https://mhaiss.gov.na"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/namibia-visa-from-nigeria-2026-digital-nomad-visa-.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">
@@ -37,6 +38,11 @@ Primary source: Ministry of Home Affairs (mhaiss.gov.na)
 
 
 Namibia is one of Africa's most politically stable countries. It borders South Africa, Botswana, Zambia and Angola, and has a well-developed infrastructure by regional standards. For African remote workers who want a Southern African base, Namibia is the most accessible option with a formal digital nomad visa route.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/9OPjL-5TAGA" title="Namibia Digital Nomad Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## Entry - visa required for Nigerians
 

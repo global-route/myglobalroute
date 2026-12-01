@@ -20,16 +20,22 @@ faqs:
   - q: "Does the D3 visa lead to permanent residence?"
     a: "Yes. After 5 years of legal residence in Portugal, you can apply for permanent residence. After 5 years you can also apply for Portuguese citizenship, which gives EU freedom of movement across all 27 EU member states."
 postVersion: "v2026.10"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: AIMA Portugal
+sourceUrl: https://aima.gov.pt/en/regularize/residence-visas/highly-qualified-activity
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/portugal-d3-highly-qualified-visa-2026-fast-track-.jpg"
 ---
 
 Portugal's D3 visa sits between the standard work visa and the Digital Nomad (D8) route. It is for professionals who have a qualifying employment contract or service agreement with a Portuguese entity - not a foreign employer, not remote work for a non-Portuguese client, but a direct relationship with a Portuguese company or institution.
 
 
 The D3 is faster to process than the standard work visa, carries a direct 5-year PR vector, and is available to tech specialists, researchers, senior managers and executives. For African professionals with a job offer from a Portuguese employer, it is the most direct route to long-term residence.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/PyRNMLszfmM" title="Portugal D3 Highly Qualified" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## What the D3 is and who it is for
 

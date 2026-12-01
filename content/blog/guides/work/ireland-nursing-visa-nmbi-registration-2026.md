@@ -20,11 +20,17 @@ faqs:
     a: Staff nurses in Ireland earn EUR 32,000-50,000 per year depending on grade and experience, under the HSE (Health Service Executive) pay scales. The Critical Skills Employment Permit salary threshold for nursing is EUR 32,000 per year.
   - q: Do I need to speak Irish (Gaelic) to work as a nurse in Ireland?
     a: No. English is the working language in Irish healthcare. You need to demonstrate English language proficiency — IELTS 7.0 overall with no band below 6.5, or OET grade B in all four skills.
+image: "/assets/blog/ireland-nursing-visa-2026--nmbi-registration-step-.jpg"
 ---
 
 Ireland has a documented and ongoing shortage of nurses. The Health Service Executive (HSE) and private hospitals actively recruit internationally. Nigerian nurses are eligible and the route is well-established.
 
 The process has two stages: NMBI registration, then employment permit. Here is the exact sequence.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/QPV9dO4JAJI" title="Ireland Nursing Visa NMBI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## Stage 1 — NMBI registration
 
@@ -99,3 +105,12 @@ The Ireland nursing route is real, well-established, and leads to permanent resi
 The salary is modest by Irish living cost standards but the path to Stamp 4 and eventual citizenship is clear and documented.
 
 Nigerian nurses with degree-level qualifications and current NMCN registration are well-positioned for this route.
+
+
+---
+
+## 📌 Looking for nursing roles in other countries?
+
+The [Work Abroad Agent](/pages/work-abroad-agent.html?skillLevel=skilled&occupation=healthcare) shows all countries with documented demand for nurses — Ireland, Germany, Canada, UK, Australia and more. Connect with verified agents, compare opportunities by salary and visa route, and avoid fake recruitment agencies.
+
+**[Find nursing routes →](/pages/work-abroad-agent.html?skillLevel=skilled&occupation=healthcare)**

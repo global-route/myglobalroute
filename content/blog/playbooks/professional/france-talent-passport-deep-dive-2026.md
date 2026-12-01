@@ -8,7 +8,7 @@ category: "Professional Playbooks"
 country: "France"
 keywords: "France Talent Passport, French work visa, France skilled worker visa, Passeport Talent France"
 featured: false
-image: "/public/blog/images/france-talent-passport-2026.jpg"
+image: "/assets/blog/france-talent-passport-2026.jpg"
 readTime: "11 min"
 excerpt: "The France Talent Passport covers 10 subcategories from EU Blue Card to researchers to startup founders. Each has different salary thresholds and requirements. Here is the full breakdown for African professionals."
 faqs:
@@ -19,14 +19,19 @@ faqs:
   - q: "How long is the France Talent Passport valid?"
     a: "The initial residence permit is valid for up to 4 years. After 5 years of legal residence in France, you can apply for a 10-year residence permit (carte de resident). The Talent Passport itself is a multi-entry long-stay visa that converts to a residence permit on arrival."
 postVersion: "v2026.11"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: France-Visas
+sourceUrl: https://france-visas.gouv.fr/en/web/france-visas/talent-passport
 lastFactChecked: 2026-11-09
 evidenceStatus: editorial
 supersededBy: ""
 ---
 
 # France Talent Passport 2026: Multi-Track Visa for Skilled Africans
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/eqho4X_CY7s" title="France Talent Passport" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## Quick Summary
 

@@ -22,11 +22,17 @@ faqs:
     a: Singapore has documented demand for software engineers, data scientists, cybersecurity professionals and cloud engineers. The demand is not specific to African workers — Singapore hires globally. African applicants compete on the same criteria as all other nationalities. The COMPASS diversity criterion can work in favour of applicants from underrepresented nationalities.
   - q: Can I apply for a Singapore EP without a job offer?
     a: No. The Employment Pass requires a job offer from a Singapore-registered employer. The employer applies for the EP on behalf of the candidate through the EP Online portal. You cannot self-apply.
+image: "/assets/blog/singapore-employment-pass-for-african-tech-workers.jpg"
 ---
 
 Singapore is one of Asia's leading technology hubs. The Employment Pass (EP) is the primary work visa for professionals earning above SGD 5,000 per month. Since September 2023, new EP applications are assessed under the COMPASS framework — a points-based system that evaluates candidates on five criteria.
 
 Here is what COMPASS actually measures and what African tech workers need to know.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/poOlhwY-594" title="Singapore Employment Pass Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## The Employment Pass basics
 

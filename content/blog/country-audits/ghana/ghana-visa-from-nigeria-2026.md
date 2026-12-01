@@ -23,6 +23,7 @@ sourceAuthority: "Ghana Immigration Service"
 sourceUrl: "https://www.ghanaimmigration.org"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/ghana-visa-from-nigeria-2026-right-of-abode-work-p.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">
@@ -35,6 +36,11 @@ Primary source: Ghana Immigration Service (gis.gov.gh)
 
 
 Ghana is West Africa's most stable democracy and a growing destination for African professionals and investors. Nigerian nationals can enter without a visa. The Right of Abode provides a unique long-term residence option for the diaspora. Here is what official sources confirm.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/engqoFQPv9M" title="Ghana Work Permit" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## Entry - visa-free for Nigerians
 

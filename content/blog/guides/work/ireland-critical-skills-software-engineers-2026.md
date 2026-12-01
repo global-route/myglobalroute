@@ -1,5 +1,6 @@
 ---
 layout: blog-post.njk
+image: "/assets/blog/ireland-critical-skills-2026.jpg"
 title: "Ireland Critical Skills Work Permit for African Software Engineers 2026 — What EUR 38,000 Actually Means"
 description: "Ireland's Critical Skills Employment Permit is one of the fastest routes to EU permanent residence for African software engineers. EUR 38,000 minimum salary, no labour market test, Stamp 4 after 2 years. Here is exactly how it works."
 date: 2026-11-20
@@ -30,6 +31,16 @@ Ireland's Critical Skills Employment Permit is one of the most direct routes fro
 The EUR 38,000 salary threshold is the number most people focus on. Here is what it actually means in practice — and what the process looks like from Nigeria.
 
 Primary source: [enterprise.gov.ie — Critical Skills Employment Permit](https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/)
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/7Y_tcs2_pf8" title="Ireland Critical Skills Software Engineers" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/7ecYcJ9mo9I" title="Ireland Critical Skills Software Engineers" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## What the permit is
 

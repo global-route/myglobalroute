@@ -19,10 +19,11 @@ faqs:
   - q: "Can I bring my family on a European work visa?"
     a: "Yes, in most cases. EU member states allow family reunification for work permit holders after a qualifying period. The UK allows dependants on the Skilled Worker visa. Specific rules vary by country and visa type - check the official immigration authority for the country you are applying to."
 postVersion: "v2026.10"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: European Commission
+sourceUrl: https://ec.europa.eu/immigration/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/europe-work-visas-for-africans-2026-germany-uk-por.jpg"
 ---
 
 Europe offers the most structured and verifiable work visa routes for African professionals. Unlike the Gulf, where employer sponsorship is the only path, several European countries have introduced points-based or skills-based routes that do not require a prior job offer.

@@ -1,0 +1,59 @@
+{
+  "fixes": [
+    {
+      "id": "BUG-2026-11-23-01",
+      "date": "2026-11-23",
+      "category": "logic",
+      "description": "Missing age input now produces warning, not silent pass"
+    },
+    {
+      "id": "BUG-2026-11-23-02",
+      "date": "2026-11-23",
+      "category": "logic",
+      "description": "Salary period normalized before comparison (annual vs monthly)"
+    },
+    {
+      "id": "BUG-2026-11-23-03",
+      "date": "2026-11-23",
+      "category": "logic",
+      "description": "Currency normalization before comparison (EUR threshold vs USD income)"
+    },
+    {
+      "id": "BUG-2026-11-23-04",
+      "date": "2026-11-23",
+      "category": "CI",
+      "description": "Broken puppeteer step removed from build script"
+    },
+    {
+      "id": "BUG-2026-11-09-01",
+      "date": "2026-11-09",
+      "category": "UI",
+      "description": "Active nav link contrast fix (7.5:1 ratio achieved)"
+    },
+    {
+      "id": "BUG-2026-11-09-02",
+      "date": "2026-11-09",
+      "category": "UI",
+      "description": "Backtick-n nav/footer corruption removed from 79 files"
+    },
+    {
+      "id": "BUG-2026-11-05-01",
+      "date": "2026-11-05",
+      "category": "content",
+      "description": "Article template double 'min' bug fixed in blog-post.njk"
+    },
+    {
+      "id": "BUG-2026-10-31-01",
+      "date": "2026-10-31",
+      "category": "navigation",
+      "description": "Broken 404 URL fixed in wizard-engine.js"
+    },
+    {
+      "id": "BUG-2026-10-31-02",
+      "date": "2026-10-31",
+      "category": "data",
+      "category": "UI",
+      "description": "Africa filter missing from countries page region selector"
+    }
+  ]
+}

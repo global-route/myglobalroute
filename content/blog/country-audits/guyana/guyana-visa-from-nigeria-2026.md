@@ -22,11 +22,17 @@ faqs:
     a: Nigerian passport holders require a visa to enter Guyana. The visa application is separate from the work permit. Apply for both simultaneously to reduce total processing time.
   - q: Is Guyana safe for African workers?
     a: Guyana has a diverse population with significant African-Guyanese and Indo-Guyanese communities. Georgetown, the capital, has standard urban safety considerations. The oil sector operates primarily offshore and in the Essequibo region. Standard precautions apply as with any new country.
+image: "/assets/blog/guyana-2-year-freelance-work-visa-2026--the-comple.jpg"
 ---
 
 Guyana is one of the least-discussed but most genuinely interesting work destinations for African professionals right now. The country discovered major offshore oil reserves in 2015. ExxonMobil, Hess and CNOOC are operating the Stabroek Block, which has become one of the most significant oil discoveries of the past decade. Production has grown rapidly and the economy is expanding at a rate that has created real demand for skilled workers across multiple sectors.
 
 It is English-speaking. It is in the Caribbean. It has a 2-year freelance work permit. And almost no Nigerian agent is talking about it.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/8PNV4w4c1Sc" title="Guyana Work Permit" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## Why Guyana matters now
 

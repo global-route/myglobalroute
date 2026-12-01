@@ -1,5 +1,6 @@
 ---
 layout: blog-post.njk
+image: "/assets/blog/visa-rejection-patterns-2026.jpg"
 title: "Why African Visa Applications Get Rejected: The 5 Documented Patterns"
 date: 2026-10-18
 updated: 2026-10-18
@@ -18,8 +19,8 @@ faqs:
   - q: "Does a previous visa rejection affect future applications?"
     a: "Yes. Most visa applications ask whether you have previously been refused a visa. You must answer honestly. A previous refusal is not automatically disqualifying but it requires explanation and evidence that the circumstances have changed."
 postVersion: "v2026.10"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: European Commission / UK Visas and Immigration
+sourceUrl: https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy_en
 evidenceStatus: editorial
 supersededBy: ""
 ---
@@ -135,7 +136,7 @@ This is entirely within your control and is one of the most avoidable refusal re
 ## Watch: UK Visa Rejected? 4 Common Reasons to Know
 
 <div class="video-embed">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/6cUcYMA6wcI" title="UK Visa Rejection Reasons" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/hSwseAWimHY" title="UK Visa Rejection Reasons" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 *Covers the documented refusal patterns that apply across UK, Schengen and Canada applications*

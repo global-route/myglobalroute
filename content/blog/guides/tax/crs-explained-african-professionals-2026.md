@@ -19,10 +19,11 @@ faqs:
   - q: "Does FIRS actually use CRS information?"
     a: "Nigeria is a committed CRS participant and FIRS is the competent authority. FIRS enforcement of CRS-reported information is currently limited in practice, but this is changing as FIRS builds capacity and the OECD Global Forum conducts peer reviews. The risk is not zero and is growing. Do not structure your finances on the assumption that FIRS will not act on CRS data."
 postVersion: "v2026.10"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: OECD Common Reporting Standard
+sourceUrl: https://www.oecd.org/tax/automatic-exchange/common-reporting-standard/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/crs-explained-for-african-professionals-2026-how-y.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">
@@ -42,6 +43,11 @@ This post explains how CRS works. It is not tax advice. Your specific obligation
 
 
 If you have a bank account in the UK, Germany, UAE, Mauritius or any of 100+ other countries, that account is being reported to your home country's tax authority every year - automatically, without you being notified. This is the OECD Common Reporting Standard (CRS). Here is exactly how it works.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ato1j1UaQLo" title="CRS Common Reporting Standard" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## What CRS is
 

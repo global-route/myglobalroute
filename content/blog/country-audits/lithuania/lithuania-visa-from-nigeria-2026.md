@@ -30,9 +30,15 @@ lastFactChecked: 2026-11-23
 evidenceStatus: verified
 eligibilityReviewStatus: verified-eligible
 supersededBy: ""
+image: "/assets/blog/lithuania-visa-from-nigeria-2026-study-work-and-th.jpg"
 ---
 
 Lithuania is a Baltic EU and Schengen member state with a growing economy and documented labour shortages in IT, engineering and healthcare. For Nigerian applicants, it offers three publishable pathways: a study residence permit, a work residence permit and the EU Blue Card for highly qualified professionals.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/CPSswPLrF4E" title="Lithuania Work Permit" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## Study residence permit
 

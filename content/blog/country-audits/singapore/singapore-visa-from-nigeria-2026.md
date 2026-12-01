@@ -8,7 +8,7 @@ category: "Country Audits"
 country: "Singapore"
 keywords: "Singapore visa Nigeria 2026, Singapore Employment Pass Nigeria, Singapore S Pass Africa, Singapore work visa Africa"
 featured: false
-image: "/public/blog/images/singapore-visa-from-nigeria-2026.jpg"
+image: "/assets/blog/singapore-visa-from-nigeria-2026.jpg"
 readTime: "10 min"
 excerpt: "Singapore has two main work visa routes for skilled professionals: the Employment Pass (EP) for professionals earning SGD 5,000+/month and the S Pass for mid-skilled workers earning SGD 3,150+/month. Both require employer sponsorship. Here is what each route requires."
 faqs:
@@ -27,6 +27,11 @@ supersededBy: ""
 ---
 
 # Singapore Visa from Nigeria 2026
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/aeTVJ0r42L0" title="Singapore Employment Pass" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## Overview
 

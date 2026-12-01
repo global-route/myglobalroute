@@ -1,31 +1,34 @@
 # MyPathway2Global — Documentation Index
 
-> **Updated:** 2026-11-05  
+> **Updated:** 2026-11-25  
 > **Purpose:** Canonical map for public project documentation. Keep one current source of truth per topic; dated or superseded execution notes belong in `archive/`.
 
 ## Start here
 
 | Need | Canonical document |
 |---|---|
-| Current sprint, priorities and blockers | [Active Sprint](sprints/ACTIVE_SPRINT.md) |
-| Owner-side actions and external dependencies | [Owner Actions](sprints/OWNER_ACTIONS.md) |
+| Current sprint, priorities and blockers | [Active Sprint](project/ACTIVE_SPRINT.md) |
+| Owner-side actions and external dependencies | [Owner Actions](OWNER_ACTIONS.md) |
 | Phase status, open gates, Phase 6 roadmap | [Phase Status](project/PHASE_STATUS.md) |
-| Blog post inventory and content gaps | [Blog Content Inventory](project/BLOG_CONTENT_INVENTORY.md) |
-| Release evidence / deployment state | [Phase Status](project/PHASE_STATUS.md) — commit `520b130`, CI green, production live |
+| Blog post inventory and content gaps | [Content Pipeline](project/CONTENT_PIPELINE.md) |
+| Release evidence / deployment state | [Phase Status](project/PHASE_STATUS.md) — production live, 147 posts, 201 sitemap URLs |
 | UI redesign findings | [UI/UX Audit & Classic Design Roadmap](product/UI_UX_AUDIT_AND_CLASSIC_DESIGN_ROADMAP.md) |
 | Product corrections and future expansion | [Product Improvement & Implementation Blueprint](product/MYPATHWAY2GLOBAL_PRODUCT_IMPROVEMENT_IMPLEMENTATION_BLUEPRINT.md) |
-| Full assessment and correction register | [Overhaul Assessment](overhaul.md) |\n| Official overhaul execution checklist | [Overhaul Taskfile](project/OVERHAUL_TASKFILE.md) |\n| Technical implementation sequence and verification method | [Overhaul Implementation Walkthrough](implementation/OVERHAUL_IMPLEMENTATION_WALKTHROUGH.md) |\n| Full assessment, weaknesses and benchmark research | [Deep Website & Product Assessment](MYPATHWAY2GLOBAL_DEEP_WEBSITE_PRODUCT_ASSESSMENT_AND_IMPLEMENTATION_WALKTHROUGH.md) |
+| Full assessment and correction register | [Overhaul Assessment](overhaul.md) |
+| Official overhaul execution checklist | [Overhaul Taskfile](project/OVERHAUL_TASKFILE.md) |
 | Documentation structure and ownership | [Documentation Map](README.md) |
 
-## Overhaul correction programme\n\n- [Overhaul Assessment](overhaul.md) — consolidated findings and correction register.\n- [Overhaul Taskfile](project/OVERHAUL_TASKFILE.md) — official task-level execution checklist and acceptance criteria.\n- [Overhaul Implementation Walkthrough](implementation/OVERHAUL_IMPLEMENTATION_WALKTHROUGH.md) — implementation sequence, technical guardrails and verification protocol.\n\n## Project planning
+## Overhaul correction programme
+
+- [Overhaul Assessment](overhaul.md) — consolidated findings and correction register.
+- [Overhaul Taskfile](project/OVERHAUL_TASKFILE.md) — official task-level execution checklist and acceptance criteria.
+
+## Project planning
 
 - [Phase Status](project/PHASE_STATUS.md) — phase completion, open gates, Phase 6 roadmap, product north star. **Canonical source of truth.**
-- [Active Sprint](sprints/ACTIVE_SPRINT.md) — current owner actions and prioritised next sprint candidates.
-- [P0 Critical Fixes Taskfile](sprints/P0_CRITICAL_FIXES_TASKFILE.md) — P0 action items: nationality content audit, passport-aware matching, requirement evaluation, currency normalization, savings gap fix. Code complete 2026-11-05.
-- [P1 Service Experience Taskfile](sprints/P1_TASKFILE.md) — P1 action items: country comparison metrics, calculator honesty, article template fix, content inventory, privacy audit. Code complete 2026-11-05.
-- [Content Platform Sprint](sprints/CONTENT_PLATFORM_SPRINT.md) — CP sprint full task spec (complete 2026-10-28).
-- [Owner Actions](sprints/OWNER_ACTIONS.md) — owner-managed actions with step-by-step instructions.
-- [Blog Content Inventory](project/BLOG_CONTENT_INVENTORY.md) — all 27 posts, pathway coverage map, content gaps.
+- [Active Sprint](project/ACTIVE_SPRINT.md) — current priorities, owner actions, Phase C/D/E content sprint queue.
+- [Content Pipeline](project/CONTENT_PIPELINE.md) — 147 live posts, coverage gap analysis, Phase C/D/E plan (22 posts), coverage map for all 35 countries.
+- [Owner Actions](OWNER_ACTIONS.md) — owner-managed actions with step-by-step instructions.
 - [Archive](archive/) — historical/superseded planning and execution records. Not current status.
 
 ## Product and design

@@ -19,10 +19,11 @@ faqs:
   - q: "How do I find a host family in Germany?"
     a: "Au pair placement agencies (both in Nigeria and Germany) match au pairs with host families. Reputable agencies include AuPairWorld, Cultural Care Au Pair, and Au Pair in America (for Germany placements). The German consulate in Lagos may have a list of recognised agencies. Verify any agency's credentials before paying placement fees."
 postVersion: "v2026.10"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: Federal Foreign Office Germany
+sourceUrl: https://www.auswaertiges-amt.de/en/visa-service/buerger/au-pair
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/germany-au-pair-visa-2026-age-18-26-eur-260month-p.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">

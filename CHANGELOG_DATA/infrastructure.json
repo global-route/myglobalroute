@@ -1,0 +1,45 @@
+{
+  "infrastructure": [
+    {
+      "component": "Cloudflare Workers",
+      "deployed": "2026-10-25",
+      "status": "live",
+      "description": "Production deployment platform"
+    },
+    {
+      "component": "GitHub Actions CI/CD",
+      "deployed": "2026-11-23",
+      "status": "live",
+      "description": "4 workflows: deploy, quality gate, browser smoke, lint"
+    },
+    {
+      "component": "Eleventy 3.1.8",
+      "deployed": "2026-09-15",
+      "status": "live",
+      "description": "Static site generator"
+    },
+    {
+      "component": "Service Worker",
+      "deployed": "2026-10-28",
+      "status": "live",
+      "description": "Cache-first for assets, network-first for HTML"
+    },
+    {
+      "component": "Formspree",
+      "deployed": "2026-11-09",
+      "status": "live",
+      "description": "WorkAbroadAgent lead capture"
+    },
+    {
+      "component": "AdSense",
+      "deployed": "2026-11-05",
+      "status": "live",
+      "description": "Publisher ID: ca-pub-8077583188666813"
+    },
+    {
+      "component": "Resend",
+      "status": "built_not_deployed",
+      "description": "WorkAbroadAgent notification worker (pending account)"
+    }
+  ]
+}

@@ -23,6 +23,7 @@ faqs:
     a: Yes. You can include both IELTS (or CELPIP) for English and TEF Canada or TCF Canada for French in your profile. Having strong scores in both languages adds points to your CRS score and qualifies you for French-language category draws.
   - q: Do I need to live in a francophone community in Canada?
     a: For the Francophone Immigration category draws, IRCC prioritises candidates who intend to live outside Quebec in a francophone minority community. You do not need to already live there — you declare your intention. Quebec has its own immigration system and is not part of Express Entry.
+image: "/assets/blog/french-language-as-a-canada-pr-strategy-2026--how-.jpg"
 ---
 
 On October 27, 2026, Canada invited 5,000 Express Entry candidates through a French-language draw. The CRS cut-off was 407.

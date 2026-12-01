@@ -21,9 +21,15 @@ faqs:
     a: "The ISL includes occupations where the MAC-set going rate is below GBP 38,700. This includes some healthcare roles, some education roles, and some technical roles. The full list is published at gov.uk/government/publications/immigration-salary-list. Check the current version as it is updated periodically."
   - q: "Does being in a shortage occupation speed up my UK visa application?"
     a: "No. The UK Skilled Worker visa does not have a fast-track for shortage occupations. Processing times are the same regardless of whether your occupation is on the Immigration Salary List. The ISL only affects the salary threshold that applies to your application."
+image: "/assets/blog/uk-shortage-occupation-list-2026-immigration-salar.jpg"
 ---
 
 # UK Shortage Occupation List 2026: What Changed
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/gV5w2wyYYSI" title="UK Shortage Occupations List" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## The old system vs. the new system
 

@@ -19,10 +19,11 @@ faqs:
   - q: "Do I need to speak German to apply for a DAAD scholarship?"
     a: "Not necessarily. Many DAAD-funded programmes are taught in English. However, some programmes require German language skills. Check the language requirements of the specific programme you are applying to. DAAD also offers German language courses as part of some scholarship packages."
 postVersion: v2026.11
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: DAAD Germany
+sourceUrl: https://www.daad.de/en/study-and-research-in-germany/scholarships/
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/daad-scholarships-for-nigerian-students-2026-germa.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">
@@ -34,9 +35,13 @@ Travel allowance: included<br>
 Primary source: DAAD (daad.de)
 </div>
 
-<!-- YOUTUBE_PLACEHOLDER: Replace this comment with a YouTube embed. See docs/sprints/BLOG_POLISH_TASKFILE.md for the embed format and instructions. -->
 
 DAAD (Deutscher Akademischer Austauschdienst - German Academic Exchange Service) is Germany's primary international scholarship organisation. It funds thousands of international students annually, with Nigerian students among the most successful applicants. Here is what DAAD actually offers and how to apply.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/pPzdzRXj7Bs" title="DAAD Scholarships" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## DAAD scholarship programmes for Nigerian students
 

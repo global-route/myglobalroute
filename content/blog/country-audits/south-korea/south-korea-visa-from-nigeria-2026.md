@@ -25,6 +25,7 @@ sourceAuthority: "Korea Immigration Service"
 sourceUrl: "https://www.immigration.go.kr/immigration_eng"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/south-korea-visa-from-nigeria-2026-student-visa-kg.jpg"
 ---
 
 South Korea offers two evidence-gated pathways for Nigerian applicants: the student visa (D-2) and the work visa for professionals (E-series). The KGSP scholarship is the most viable route to study in Korea without self-funding.
@@ -136,5 +137,5 @@ No fixed minimum is published for the E-7 visa. Salary must be competitive with 
 </div>
 
 <div style="margin-top:2rem;">
-<iframe width="100%" height="315" src="https://www.youtube.com/embed/3JZ_D3ELwOA" title="South Korea visa guide for Nigerians" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/mHSKXXOGq2I" title="South Korea visa guide for Nigerians" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>

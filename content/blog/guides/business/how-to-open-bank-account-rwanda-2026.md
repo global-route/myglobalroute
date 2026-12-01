@@ -19,10 +19,11 @@ faqs:
   - q: "Can I open a Rwanda business bank account remotely?"
     a: "Most Rwandan banks require in-person attendance to open a business account. However, if you have registered your company through the RDB portal, some banks will allow you to initiate the process online and complete it in person when you arrive in Rwanda. Plan to visit a branch within the first week of arrival."
 postVersion: v2026.11
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: National Bank of Rwanda
+sourceUrl: https://www.bnr.rw/financial-stability/financial-inclusion/
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/how-to-open-a-bank-account-in-rwanda-as-a-foreigne.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">
@@ -34,7 +35,6 @@ Typical processing: 1-3 working days after document submission<br>
 Primary source: National Bank of Rwanda (bnr.rw)
 </div>
 
-<!-- YOUTUBE_PLACEHOLDER: Replace this comment with a YouTube embed. See docs/sprints/BLOG_POLISH_TASKFILE.md for the embed format and instructions. -->
 
 Rwanda's banking sector is well-developed by African standards. The National Bank of Rwanda (BNR) regulates a competitive market of commercial banks. For African professionals relocating to Rwanda for work, investment or the digital nomad lifestyle, opening a bank account is a practical necessity. Here is what the process involves.
 

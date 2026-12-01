@@ -18,10 +18,11 @@ faqs:
   - q: "Can I use Wise to fund a German blocked account?"
     a: "You cannot fund a Fintiba or Expatrio blocked account directly via Wise. You must transfer from a Nigerian bank account via SWIFT wire transfer. Some applicants use a domiciliary account to convert NGN to EUR first, then wire to the blocked account provider."
 postVersion: "v2026.10"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: Federal Foreign Office Germany
+sourceUrl: https://www.auswaertiges-amt.de/en/visa-service/buerger/studium/blocked-account
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/how-to-fund-a-german-blocked-account-from-nigeria-.jpg"
 ---
 
 # How to Fund a German Blocked Account from Nigeria: The Complete 2026 Guide
@@ -167,7 +168,7 @@ Fintiba and Expatrio will return the funds to you, minus their fees. Check the r
 ## Watch: Fintiba Blocked Account for Germany - How It Works
 
 <div class="video-embed">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/D4jd7N2lz2U" title="Fintiba Blocked Account Germany" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/wXc8KU0XhhE" title="Fintiba Blocked Account Germany" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 *Covers the Fintiba setup process, transfer timeline and what the Finanzierungsnachweis looks like*

@@ -19,10 +19,11 @@ faqs:
   - q: "How does the Mauritius treaty network benefit African investors?"
     a: "Mauritius has 46 double taxation treaties including with India, China, France, UK, South Africa, and several African countries. These treaties reduce withholding taxes on dividends, interest and royalties paid from investee companies to the Mauritius holding company. For example, the India-Mauritius treaty historically reduced withholding tax on dividends from 10% to 5%."
 postVersion: v2026.11
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: Financial Services Commission Mauritius
+sourceUrl: https://www.fscmauritius.org/being-regulated/setting-up-a-business/global-business
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/mauritius-global-business-licence-2026-the-holding.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">
@@ -34,9 +35,13 @@ Annual licence fee: USD 1,950 for GBL<br>
 Primary source: Economic Development Board Mauritius (edbmauritius.org)
 </div>
 
-<!-- YOUTUBE_PLACEHOLDER: Replace this comment with a YouTube embed. See docs/sprints/BLOG_POLISH_TASKFILE.md for the embed format and instructions. -->
 
 Mauritius has been Africa's premier financial centre for over 30 years. The Global Business Licence (GBL) is the structure that private equity funds, venture capital firms, family offices and multinational companies use to hold and manage investments across Africa and Asia. Here is what the EDB actually requires and what has changed since the 2019 substance reforms.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/GbN4wYL1kaQ" title="Mauritius Global Business Licence" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## What the GBL is and who uses it
 

@@ -20,10 +20,11 @@ faqs:
   - q: "Can I stay in Canada after graduating from USask?"
     a: "Yes. USask graduates are eligible for a Post-Graduation Work Permit (PGWP) for up to 3 years. Saskatchewan also has the Saskatchewan Immigrant Nominee Program (SINP) which has streams for international graduates and skilled workers. The SINP is one of the more accessible provincial nominee programs for African graduates."
 postVersion: "v2026.10"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: University of Saskatchewan
+sourceUrl: https://admissions.usask.ca/money/scholarships.php
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/university-of-saskatchewan-scholarships-2026-what-.jpg"
 ---
 
 The University of Saskatchewan (USask) in Saskatoon is a research-intensive Canadian university with automatic scholarship consideration for international students. It is not a low-cost option - international tuition is CAD 39,000-59,000/year. But it has two things that make it strategically interesting for African applicants: automatic scholarship consideration and a clear post-graduation pathway to Canadian permanent residence through the Saskatchewan PNP.
@@ -98,7 +99,7 @@ The reason USask appears in African student planning discussions is not primaril
 
 **Post-Graduation Work Permit (PGWP):** After graduating from USask (a Designated Learning Institution), you are eligible for a PGWP for up to 3 years. This allows you to work anywhere in Canada.
 
-**Saskatchewan Immigrant Nominee Program (SINP):** Saskatchewan has one of Canada's more accessible provincial nominee programs. The International Skilled Worker - Saskatchewan Express Entry stream nominates candidates from the federal Express Entry pool who have a connection to Saskatchewan (including USask graduates). Provincial nomination adds 600 CRS points to your Express Entry profile - effectively guaranteeing an Invitation to Apply for permanent residence.
+**Saskatchewan Immigrant Nominee Program (SINP):** Saskatchewan has one of Canada's more accessible provincial nominee programs. The International Skilled Worker - Saskatchewan Express Entry stream nominates candidates from the federal Express Entry pool who have a connection to Saskatchewan (including USask graduates). Provincial nomination adds 600 CRS points to your Express Entry profile - significantly improving your chances of receiving an Invitation to Apply.ctively guaranteeing an Invitation to Apply for permanent residence.
 
 **The pathway:** Study at USask → PGWP → work in Saskatchewan → SINP nomination → Express Entry ITA → permanent residence.
 

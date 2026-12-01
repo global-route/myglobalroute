@@ -1,0 +1,58 @@
+{
+  "features": [
+    {
+      "id": "FIND_MYPATHWAY",
+      "name": "Find MyPathway",
+      "category": "core_tool",
+      "versionAdded": "2026-10-28",
+      "status": "live",
+      "description": "Filter 75 evidence-gated pathways by goal, passport country, visa status and budget",
+      "lastUpdated": "2026-11-23"
+    },
+    {
+      "id": "VISA_WIZARD",
+      "name": "Visa Wizard",
+      "category": "core_tool",
+      "versionAdded": "2026-09-15",
+      "status": "live",
+      "description": "Guided 5-step tool for tourists, nomads and undecided movers",
+      "lastUpdated": "2026-11-23"
+    },
+    {
+      "id": "WORK_ABROAD_AGENT",
+      "name": "WorkAbroadAgent",
+      "category": "core_tool",
+      "versionAdded": "2026-11-09",
+      "status": "live",
+      "description": "4-step wizard matching skilled/semi-skilled workers to verified agents",
+      "lastUpdated": "2026-11-23"
+    },
+    {
+      "id": "BUDGET_CALCULATOR",
+      "name": "Budget Calculator",
+      "category": "core_tool",
+      "versionAdded": "2026-09-20",
+      "status": "live",
+      "description": "Savings-readiness planning aid showing countries with verified cost data",
+      "lastUpdated": "2026-11-05"
+    },
+    {
+      "id": "COUNTRY_DIRECTORY",
+      "name": "Country Directory",
+      "category": "reference",
+      "versionAdded": "2026-09-10",
+      "status": "live",
+      "description": "35 countries with official source trails and registry-backed metrics",
+      "lastUpdated": "2026-11-23"
+    },
+    {
+      "id": "RESEARCH_BLOG",
+      "name": "Research Blog",
+      "category": "content",
+      "versionAdded": "2026-09-01",
+      "status": "live",
+      "description": "166 posts across 7 categories with verified evidence trails",
+      "lastUpdated": "2026-11-28"
+    }
+  ]
+}

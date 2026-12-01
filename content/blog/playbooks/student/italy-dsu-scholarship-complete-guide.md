@@ -2,13 +2,13 @@
 layout: blog-post.njk
 title: "Italy DSU Scholarship: The Hidden Hack for African Students"
 date: 2026-01-18
-updated: 2026-11-23
+updated: 2026-11-25
 author: "MyPathway2Global Editorial"
 category: "Student Playbooks"
 country: "Italy"
 keywords: "Italy DSU scholarship, study in Italy free, Italian scholarship for Africans"
 featured: true
-image: "/public/blog/images/italy-dsu-scholarship.jpg"
+image: "/assets/blog/italy-dsu-scholarship.jpg"
 readTime: "16 min"
 excerpt: "Free tuition + free meals + free housing + €5,400/year cash. This changes everything for budget students."
 faqs:
@@ -19,10 +19,10 @@ faqs:
   - q: "When should I apply for the DSU scholarship?"
     a: "The bando (call for applications) is published in July-August each year for the following academic year. Apply as early as possible - accommodation places are limited and allocated by ISEE score ranking."
 postVersion: v2026.11
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
-lastFactChecked: 2026-11-23
-evidenceStatus: research-required
+sourceAuthority: DSU Toscana Italy
+sourceUrl: https://www.dsu.toscana.it/en/
+lastFactChecked: 2026-11-25
+evidenceStatus: editorial
 supersededBy: ""
 ---
 
@@ -535,7 +535,7 @@ I use the money for my phone, clothes, and I save. I've been here 2 years now-gr
 ## Watch: What the DSU Scholarship Actually Covers in Italy
 
 <div class="video-embed">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/1Pi8ePezFMU" title="Italy DSU Scholarship Real Breakdown" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/euUMzMS14R4" title="Italy DSU Scholarship Real Breakdown" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 *Real breakdown of DSU benefits - tuition, accommodation, meals and stipend*

@@ -9,8 +9,8 @@ readTime: "8 min"
 author: MyPathway2Global Editorial
 sourceAuthority: UAE Ministry of Human Resources and Emiratisation
 sourceUrl: https://www.mohre.gov.ae/en/services/work-permits.aspx
-lastFactChecked: 2026-11-11
-evidenceStatus: research-required
+lastFactChecked: 2026-11-25
+evidenceStatus: editorial
 postVersion: v2026.11
 supersededBy: ""
 excerpt: "The UAE has a documented shortage of skilled tradespeople in construction and facilities management. Electricians, plumbers, HVAC technicians, and welders are hired through employer-sponsored work permits. Salary range AED 2,500-5,000/month for trades roles."
@@ -21,6 +21,7 @@ faqs:
     a: Skilled tradespeople in the UAE typically earn AED 2,500-5,000/month (approximately USD 680-1,360). Senior or licensed electricians and plumbers can earn AED 5,000-8,000. Accommodation is often provided by the employer, which significantly reduces living costs.
   - q: Do I need a UAE trade licence or certification?
     a: Some emirates require trade certification. Dubai Municipality requires electrical and plumbing contractors to be registered. For employed tradespeople (not contractors), the employer's licence covers the work. However, having a recognised trade certificate (City and Guilds, NABTEB, or equivalent) strengthens your application significantly.
+image: "/assets/blog/uae-work-visa-for-electricians-and-plumbers-from-n.jpg"
 ---
 
 The UAE construction and facilities management sector employs hundreds of thousands of skilled tradespeople. Electricians, plumbers, HVAC technicians, welders, and pipefitters are in consistent demand — particularly in Dubai, Abu Dhabi, and Sharjah where construction activity is ongoing.

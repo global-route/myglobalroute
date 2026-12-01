@@ -8,7 +8,7 @@ category: "Professional Playbooks"
 country: "United Kingdom"
 keywords: "UK Innovator Founder visa, UK business visa, UK startup visa, British residency business route"
 featured: false
-image: "/public/blog/images/uk-innovator-founder-2026.jpg"
+image: "/assets/blog/uk-innovator-founder-2026.jpg"
 readTime: "10 min"
 excerpt: "The UK Innovator Founder visa replaced the old Innovator and Start-up visas in April 2023. No minimum investment required. Endorsement from an approved body is the gate. Here is what African founders need to know."
 faqs:
@@ -19,14 +19,19 @@ faqs:
   - q: "Can I apply for the UK Innovator Founder visa without a job offer?"
     a: "Yes. The Innovator Founder route is for people establishing their own business in the UK. You do not need a job offer or employer sponsor. You need endorsement from an approved body confirming your business idea meets the innovation, viability and scalability criteria."
 postVersion: "v2026.11"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: UK Visas and Immigration
+sourceUrl: https://www.gov.uk/innovator-founder-visa
 lastFactChecked: 2026-11-20
 evidenceStatus: verified
 supersededBy: ""
 ---
 
 # UK Innovator Founder Visa 2026: Business Route to British Residency
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/AD7K7AYoXBY" title="UK Innovator Founder Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## Quick Summary
 

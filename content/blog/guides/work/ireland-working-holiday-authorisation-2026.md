@@ -20,10 +20,11 @@ faqs:
   - q: "Can I extend the Ireland Working Holiday Authorisation?"
     a: "Extension rules apply only to eligible passport holders. Verify your passport eligibility at irishimmigration.ie before making any plans."
 postVersion: "v2026.10"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: Irish Immigration Service
+sourceUrl: https://www.irishimmigration.ie/coming-to-work-in-ireland/what-are-my-work-visa-options/working-holiday-authorisation/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/ireland-working-holiday-authorisation-2026--eligib.jpg"
 ---
 
 <div style="background:#fff3cd;border-left:4px solid #e65100;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">
@@ -31,6 +32,16 @@ supersededBy: ""
 An earlier version of this article stated that Nigerian nationals are eligible for the Ireland Working Holiday Authorisation with an annual quota of 100 places. This claim is under active review against the official Irish Immigration Service eligible-country list at <a href="https://www.irishimmigration.ie/coming-to-work-in-ireland/what-are-my-work-visa-options/working-holiday-authorisation/" target="_blank" rel="noopener">irishimmigration.ie</a>.<br><br>
 <strong>Do not rely on this article for an eligibility decision.</strong> Check the official eligible-country list directly before making any plans. This article will be updated once the review is complete.
 </div>
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/586rrBBR7uI" title="Ireland Working Holiday Authorisation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Uh1rDQsTF4c" title="Ireland Working Holiday Authorisation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## What to check directly
 

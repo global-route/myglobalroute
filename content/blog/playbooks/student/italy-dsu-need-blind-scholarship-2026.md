@@ -20,10 +20,11 @@ faqs:
   - q: "Is the DSU scholarship competitive?"
     a: "Yes. Not all eligible applicants receive the full benefit package - accommodation places are limited and allocated by ISEE score ranking. You must apply early in the academic year. The scholarship is separate from university admission - you must secure admission first, then apply to DSU."
 postVersion: "v2026.10"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: DSU Toscana Italy
+sourceUrl: https://www.dsu.toscana.it/en/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/italy-dsu-need-blind-scholarship-2026-isee-zero-tu.jpg"
 ---
 
 The Italy DSU scholarship is one of the most underused opportunities in African student migration. It is not a merit scholarship - you do not need top grades or a competitive application. It is a needs-based welfare system that provides zero tuition, free housing, free meals and a cash stipend to students whose household income falls below a threshold. For African applicants from lower-income households, the threshold is often achievable.
@@ -32,6 +33,11 @@ The Italy DSU scholarship is one of the most underused opportunities in African 
 This playbook covers how the ISEE calculation works for international students, what the benefit package covers, how to apply, and how it interacts with the Italian study visa.
 
 For a full walkthrough of the DSU application process and university selection, see our [Italy DSU Scholarship Complete Guide](/blog/playbooks/student/italy-dsu-scholarship-complete-guide/).
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/nPfWMrT_MR8" title="Italy DSU Need-Blind Scholarship" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## DSU vs merit scholarships - why the distinction matters
 

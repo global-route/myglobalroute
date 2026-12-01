@@ -1,0 +1,67 @@
+{
+  "modelChanges": [
+    {
+      "field": "sourceAuthority",
+      "type": "frontmatter",
+      "versionAdded": "2026-11-09",
+      "scope": "all blog posts",
+      "description": "Official source authority (e.g., 'Home Office UK', 'IRCC Canada')"
+    },
+    {
+      "field": "sourceUrl",
+      "type": "frontmatter",
+      "versionAdded": "2026-11-09",
+      "scope": "all blog posts",
+      "description": "Direct URL to source evidence"
+    },
+    {
+      "field": "lastFactChecked",
+      "type": "frontmatter",
+      "versionAdded": "2026-11-09",
+      "scope": "all blog posts",
+      "description": "ISO date of last verification"
+    },
+    {
+      "field": "evidenceStatus",
+      "type": "frontmatter",
+      "versionAdded": "2026-11-09",
+      "scope": "all blog posts",
+      "description": "One of: verified, under-correction, research-required, unaudited, archived"
+    },
+    {
+      "field": "postVersion",
+      "type": "frontmatter",
+      "versionAdded": "2026-11-09",
+      "scope": "all blog posts",
+      "description": "Edition version (e.g., 'v2026.11')"
+    },
+    {
+      "field": "supersededBy",
+      "type": "frontmatter",
+      "versionAdded": "2026-11-09",
+      "scope": "selected blog posts",
+      "description": "Path to newer edition post"
+    },
+    {
+      "field": "eligibilityReviewStatus",
+      "type": "frontmatter",
+      "versionAdded": "2026-11-05",
+      "scope": "working holiday visa articles",
+      "description": "One of: verified-ineligible, under-correction"
+    },
+    {
+      "field": "pathwayCounts",
+      "type": "countries.json",
+      "versionAdded": "2026-11-05",
+      "scope": "all countries",
+      "description": "Object with publishable, research_required, sweet_spot counts"
+    },
+    {
+      "field": "verifiedCost",
+      "type": "countries.json",
+      "versionAdded": "2026-11-05",
+      "scope": "all countries",
+      "description": "Minimum pathway cost verified (boolean)"
+    }
+  ]
+}

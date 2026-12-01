@@ -23,6 +23,7 @@ sourceAuthority: "Department of Immigration Services Kenya"
 sourceUrl: "https://immigration.go.ke"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/kenya-visa-from-nigeria-2026-work-permit-special-p.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">
@@ -35,6 +36,11 @@ Primary source: Department of Immigration Kenya (immigration.go.ke)
 
 
 Kenya is East Africa's largest economy and the regional hub for technology, financial services and professional services. Nigerian nationals can enter Kenya without a visa - but working legally requires a work permit. Here is what official sources confirm.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/1M8bd2C-KkA" title="Kenya Work Permit" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## Entry - visa-free for Nigerians
 

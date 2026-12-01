@@ -23,6 +23,7 @@ sourceAuthority: "European Commission"
 sourceUrl: "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa_en"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/schengen-visa-financial-proof-2026-exactly-what-ba.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">
@@ -36,6 +37,16 @@ Primary source: VFS Global + individual embassy portals
 
 
 Insufficient financial proof is the single most common reason Schengen visa applications from Nigeria are refused. Not because applicants do not have money - but because they do not present it in the format consulates expect. This guide covers exactly what is required.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/RwDxC_K9QVQ" title="Schengen Visa Financial Proof" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/oSOtNB1E1YM" title="Schengen Visa Financial Proof" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## What consulates are actually assessing
 

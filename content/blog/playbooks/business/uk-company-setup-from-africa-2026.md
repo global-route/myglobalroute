@@ -19,10 +19,11 @@ faqs:
   - q: "Does a UK company give me a UK visa?"
     a: "No. Owning a UK company does not give you any UK immigration status. You still need a valid UK visa to enter the UK. The Innovator Founder visa is available for founders of innovative UK businesses, but it requires endorsement from an approved body and a minimum investment."
 postVersion: v2026.11
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: Companies House UK
+sourceUrl: https://www.gov.uk/set-up-limited-company
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/uk-company-setup-from-africa-2026-uk-ltd-bank-acco.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">
@@ -34,7 +35,6 @@ Annual confirmation statement: GBP 34/year<br>
 Primary source: Companies House (companieshouse.gov.uk) + HMRC (gov.uk/hmrc)
 </div>
 
-<!-- YOUTUBE_PLACEHOLDER: Replace this comment with a YouTube embed. See docs/sprints/BLOG_POLISH_TASKFILE.md for the embed format and instructions. -->
 
 A UK Limited Company is one of the most credible business structures for African entrepreneurs serving international clients. UK companies are trusted globally, can receive payments in GBP, EUR and USD, and can be registered in 24 hours for GBP 12. Here is what you actually need to know.
 

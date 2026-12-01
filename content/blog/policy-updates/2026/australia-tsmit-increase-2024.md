@@ -8,7 +8,7 @@ category: "Policy Updates"
 country: "Australia"
 keywords: "Australia TSMIT 2024, Australia sponsored worker salary, Australia TSS visa salary, Australia work visa minimum salary"
 featured: false
-image: "/public/blog/images/australia-tsmit-2026.jpg"
+image: "/assets/blog/australia-tsmit-2026.jpg"
 readTime: "6 min"
 excerpt: "Australia raised the Temporary Skilled Migration Income Threshold (TSMIT) from AUD 53,900 to AUD 70,000 in July 2023, then to AUD 73,150 in July 2024. Here is what the current threshold means for sponsored workers."
 faqs:
@@ -19,8 +19,8 @@ faqs:
   - q: "What happens if my employer offers less than the TSMIT?"
     a: "Your visa application will be refused. The employer must offer at least the TSMIT or the Annual Market Salary Rate (AMSR) for your occupation, whichever is higher. The AMSR is what Australian workers in the same role and location are paid."
 postVersion: v2026.11
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: Department of Home Affairs Australia
+sourceUrl: https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/salary-requirements
 lastFactChecked: 2026-11-23
 evidenceStatus: verified
 supersededBy: ""

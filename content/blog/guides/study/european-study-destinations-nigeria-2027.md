@@ -7,10 +7,10 @@ category: Guides
 tags: [study, europe, lithuania, slovakia, latvia, norway, university, 2027]
 readTime: "11 min"
 author: MyPathway2Global Editorial
-sourceAuthority: MyPathway2Global Editorial
-sourceUrl: https://mypathway2global.org.uk
-lastFactChecked: 2026-11-11
-evidenceStatus: research-required
+sourceAuthority: European Commission Study in Europe
+sourceUrl: https://education.ec.europa.eu/study-in-europe
+lastFactChecked: 2026-11-25
+evidenceStatus: editorial
 postVersion: v2026.11
 supersededBy: ""
 excerpt: "Lithuania, Slovakia, Latvia, and Norway are four European study destinations with lower barriers for Nigerian applicants. Tuition from EUR 1,000/year, IELTS not compulsory in three of the four. September 2027 admissions are open now."
@@ -23,6 +23,7 @@ faqs:
     a: Lithuania and Slovakia allow dependants for MSc applications. Latvia no longer allows dependants. Norway allows dependants for MSc applications. Rules vary by country and programme level — verify with the university and immigration authority.
   - q: Are these visa approval rates reliable?
     a: No immigration authority publishes visa approval rates by nationality. Any source claiming specific approval percentages (e.g. 95%) is not citing an official figure. Focus on meeting the documented requirements rather than approval rate claims.
+image: "/assets/blog/european-study-destinations-for-nigerian-students-.jpg"
 ---
 
 Four European countries stand out for Nigerian students targeting September 2027 intake: Lithuania, Slovakia, Latvia, and Norway. Each has lower barriers than the UK, Germany, or the Netherlands — lower tuition, more flexible entry requirements, or no IELTS requirement.

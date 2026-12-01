@@ -23,9 +23,15 @@ sourceAuthority: "Swedish Migration Agency"
 sourceUrl: "https://www.migrationsverket.se/en"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/sweden-visa-from-nigeria-2026-study-permit-and-wor.jpg"
 ---
 
 Sweden has two publishable pathways for Nigerian applicants: a study residence permit and a standard work permit. Both are issued by the Swedish Migration Agency (Migrationsverket).
+
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/0Pg2PNY7Kjg" title="Sweden Work Permit" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
 
 
 ## Study permit

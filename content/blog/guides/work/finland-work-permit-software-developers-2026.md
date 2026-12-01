@@ -9,8 +9,8 @@ readTime: "8 min"
 author: MyPathway2Global Editorial
 sourceAuthority: Finnish Immigration Service (Migri)
 sourceUrl: https://migri.fi/en/residence-permit-for-an-employed-person
-lastFactChecked: 2026-11-11
-evidenceStatus: research-required
+lastFactChecked: 2026-11-25
+evidenceStatus: editorial
 postVersion: v2026.11
 supersededBy: ""
 excerpt: "Finland's residence permit for specialists has a EUR 3,000/month salary threshold. Software developers, cloud architects, and AI engineers qualify. The employer applies, processing takes 2-3 months, and permanent residence is available after 4 years."
@@ -23,6 +23,7 @@ faqs:
     a: The Finnish Immigration Service targets a processing time of 2 months for most employed person applications. In practice, processing can take 2-3 months. Apply as early as possible after receiving the job offer.
   - q: Can I bring my family to Finland on a work permit?
     a: Yes. Your spouse and dependent children can apply for a residence permit based on family ties. Your spouse can apply for their own work permit or a residence permit that allows work. Finland is generally family-friendly for international workers.
+image: "/assets/blog/finland-work-permit-for-african-software-developer.jpg"
 ---
 
 Finland is one of the less-discussed tech work destinations in Europe — but it is a real option for African software developers, cloud engineers, and AI specialists. No points system, no language requirement for the permit itself, and a clear path to permanent residence.
@@ -30,6 +31,16 @@ Finland is one of the less-discussed tech work destinations in Europe — but it
 The salary threshold is EUR 3,000/month. Most software engineering roles in Finland pay significantly above this.
 
 Primary source: [migri.fi — Residence permit for an employed person](https://migri.fi/en/residence-permit-for-an-employed-person)
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/S-IXu909M3w" title="Finland Work Permit Software Developer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/2LkFEm0Ie70" title="Finland Work Permit Software Developer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## The permit
 

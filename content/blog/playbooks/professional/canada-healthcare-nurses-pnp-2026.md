@@ -9,8 +9,8 @@ readTime: "11 min"
 author: MyPathway2Global Editorial
 sourceAuthority: Immigration, Refugees and Citizenship Canada
 sourceUrl: https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/provincial-nominees.html
-lastFactChecked: 2026-11-11
-evidenceStatus: research-required
+lastFactChecked: 2026-11-25
+evidenceStatus: editorial
 postVersion: v2026.11
 supersededBy: ""
 excerpt: "Nigerian nurses targeting Canada PR have four main PNP routes: Ontario Immigrant Nominee Program (OINP), BC PNP Health Authority stream, Alberta Advantage Immigration Program (AAIP), and Manitoba Provincial Nominee Program (MPNP). Each has different requirements and processing timelines."
@@ -18,16 +18,22 @@ faqs:
   - q: Do I need a Canadian nursing licence before applying for a PNP?
     a: Most provincial healthcare streams require either a current Canadian nursing licence or proof that you have applied for registration with the provincial nursing regulatory body. In Ontario, this means applying to the College of Nurses of Ontario (CNO). The registration process takes 3-6 months and requires credential assessment, English proficiency, and a jurisprudence exam.
   - q: What is the difference between Express Entry and a PNP for nurses?
-    a: Express Entry is a federal points-based system with CRS cut-offs of 480-510 for general draws. A provincial nomination through a PNP adds 600 CRS points to your profile, effectively guaranteeing an ITA. PNP healthcare streams often have lower base requirements than Express Entry general draws, making them more accessible for nurses who cannot reach 480+ CRS on their own.
+    a: Express Entry is a federal points-based system with CRS cut-offs of 480-510 for general draws. A provincial nomination through a PNP adds 600 CRS points to your profile, significantly improving your chances of receiving an ITA. PNP healthcare streams often have lower base requirements than Express Entry general draws, making them more accessible for nurses who cannot reach 480+ CRS on their own.
   - q: Can I work as a nurse in Canada while my PR application is processed?
     a: Yes. Most provinces allow internationally trained nurses to work under a temporary licence or bridging permit while their full registration is being processed. Requirements vary by province — verify with the provincial nursing regulatory body.
+image: "/assets/blog/canada-healthcare-immigration-for-nigerian-nurses-.jpg"
 ---
 
 Express Entry is the most discussed Canada immigration route — but for Nigerian nurses, it is often not the most accessible one. Provincial Nominee Programs have dedicated healthcare streams that can be faster and have lower CRS requirements.
 
-A provincial nomination adds 600 CRS points to your Express Entry profile. That effectively guarantees an Invitation to Apply regardless of your base CRS score.
+A provincial nomination adds 600 CRS points to your Express Entry profile. This significantly improves your chances of receiving an Invitation to Apply in the next draw — though IRCC controls draw timing and you must still meet all eligibility conditions.
 
 Primary source: [canada.ca — Provincial nominees](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/provincial-nominees.html)
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/yXPP4eD01sA" title="Canada Healthcare Nurses PNP" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## The nursing registration barrier
 
@@ -101,7 +107,7 @@ Start this process before applying for any immigration pathway. It is the rate-l
 
 4. **Apply for provincial nomination** — once you have the job offer and temporary work authorisation, apply to the relevant PNP stream.
 
-5. **Receive nomination, apply for PR** — a provincial nomination adds 600 CRS points to your Express Entry profile, guaranteeing an ITA. Apply for permanent residence.
+5. **Receive nomination, apply for PR** — a provincial nomination adds 600 CRS points to your Express Entry profile, significantly improving your chances of receiving an ITA. Apply for permanent residence.
 
 ## Related posts
 

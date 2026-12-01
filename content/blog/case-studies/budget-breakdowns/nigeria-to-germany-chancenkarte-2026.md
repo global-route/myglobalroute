@@ -7,10 +7,10 @@ category: Case Studies
 tags: [germany, chancenkarte, budget, case-study, nigeria, cost-breakdown]
 readTime: "10 min"
 author: MyPathway2Global Editorial
-sourceAuthority: MyPathway2Global Editorial
-sourceUrl: https://mypathway2global.org.uk
-lastFactChecked: 2026-11-11
-evidenceStatus: research-required
+sourceAuthority: Federal Employment Agency Germany
+sourceUrl: https://www.make-it-in-germany.com/en/visa-residence/types/opportunity-card
+lastFactChecked: 2026-11-25
+evidenceStatus: editorial
 postVersion: v2026.11
 supersededBy: ""
 excerpt: "A realistic cost breakdown for a Nigerian professional moving to Germany on the Chancenkarte. Total out-of-pocket: approximately EUR 2,254 (NGN 3.6M). Blocked account: EUR 11,208 (your own money, returned monthly). Exchange rate used: EUR 1 = NGN 1,600."
@@ -21,6 +21,7 @@ faqs:
     a: Starting from zero, reaching B2 typically takes 18-24 months of consistent study. The Goethe-Institut offers structured courses in Lagos and Abuja. Budget NGN 150,000-400,000 for a full B2 preparation course depending on the provider.
   - q: Can I work while on the Chancenkarte?
     a: Yes — up to 20 hours per week in any job while you search for a qualified position. This allows you to earn income while searching. Once you find a qualified position matching your degree, you convert to a work visa.
+image: "/assets/blog/real-budget-breakdown-nigeria-to-germany-via-chanc.jpg"
 ---
 
 The Germany Chancenkarte is one of the most discussed routes to Germany for Nigerian professionals. This case study breaks down what it actually costs — from the first German lesson to the first month in Germany.

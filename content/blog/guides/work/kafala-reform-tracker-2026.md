@@ -1,5 +1,6 @@
 ---
 layout: blog-post.njk
+image: "/assets/blog/kafala-reform-tracker-2026.jpg"
 title: "Kafala Reform Tracker 2026 — Qatar, UAE, Saudi Arabia, Kuwait, Oman, Bahrain"
 date: 2026-11-09
 category: Guides
@@ -23,6 +24,11 @@ faqs:
 ---
 
 The Kafala system has been the subject of international pressure and domestic reform across all six Gulf Cooperation Council (GCC) states since 2020. Here is the current status in each country, verified against official sources.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/hpMMQR048aA" title="Kafala Reform Tracker" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## Qatar
 
@@ -129,3 +135,17 @@ For any Gulf work offer, the practical questions remain:
 5. Is the role in a category covered by the reforms (most employed workers) or excluded (domestic workers in Saudi Arabia)?
 
 The reforms reduce but do not eliminate the risks of Gulf employment. The safety callout on the Work Abroad Agent tool exists for this reason.
+
+
+---
+
+## 🛡️ Navigating these risks?
+
+Before working in the Gulf, check our [safety checklist](/pages/work-abroad-agent.html) in the Work Abroad Agent. We've built verification into our agent matching system so you can:
+
+- ✓ See only verified agents (not random Telegram groups)
+- ✓ Confirm no recruitment fees before connecting
+- ✓ Understand Kafala system limits before signing
+- ✓ Learn worker rights for each country
+
+**[Review verified Gulf work routes →](/pages/work-abroad-agent.html)**

@@ -9,8 +9,8 @@ readTime: "9 min"
 author: MyPathway2Global Editorial
 sourceAuthority: Department of Enterprise Trade and Employment Ireland
 sourceUrl: https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/
-lastFactChecked: 2026-11-11
-evidenceStatus: research-required
+lastFactChecked: 2026-11-25
+evidenceStatus: editorial
 postVersion: v2026.11
 supersededBy: ""
 excerpt: "Physiotherapists, radiographers, occupational therapists, medical scientists, and speech and language therapists are on Ireland's Critical Skills Occupations List. The Critical Skills Employment Permit requires EUR 38,000 minimum salary and no labour market test."
@@ -21,6 +21,7 @@ faqs:
     a: You need to apply for registration with the relevant Irish regulatory body as part of the process. For physiotherapists, this is CORU (Health and Social Care Professionals Council). For radiographers, also CORU. For medical scientists, CORU. Registration may be granted conditionally while you complete adaptation requirements. Discuss the timeline with your employer.
   - q: What is CORU and how long does registration take?
     a: CORU (Health and Social Care Professionals Council) is the regulatory body for 17 health and social care professions in Ireland. Registration for internationally qualified professionals typically takes 3-6 months and requires credential assessment, English proficiency evidence, and possibly a supervised practice period. Start the CORU application before or alongside the job search.
+image: "/assets/blog/ireland-healthcare-work-permit-for-african-allied-.jpg"
 ---
 
 Ireland's healthcare system has documented shortages across multiple allied health professions — not just nursing. Physiotherapists, radiographers, occupational therapists, medical scientists, and speech and language therapists are all on the Critical Skills Occupations List.

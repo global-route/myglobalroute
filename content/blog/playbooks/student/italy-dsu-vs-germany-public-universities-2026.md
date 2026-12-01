@@ -17,10 +17,11 @@ faqs:
   - q: "Which is easier to get into - Italy DSU or a German university?"
     a: "German university admission is generally more straightforward for international students with strong academic records. Italy DSU requires both university admission and a separate DSU application with ISEE documentation. The DSU benefit is competitive and not guaranteed even if you are admitted to the university."
 postVersion: "v2026.10"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: DSU Toscana Italy / Federal Foreign Office Germany
+sourceUrl: https://www.dsu.toscana.it/en/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/italy-dsu-vs-germany-public-universities-2026-zero.jpg"
 ---
 
 # Italy DSU vs. Germany Public Universities 2026
@@ -169,7 +170,7 @@ After graduation, Germany grants an **18-month job search visa** automatically. 
 ## Watch: Italy DSU Scholarship - How to Apply
 
 <div class="video-embed">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/lW5ChW6l_Pc" title="Italy DSU Scholarship Application Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/4L_iJkyou0A" title="Italy DSU Scholarship Application Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 *Step-by-step guide to the DSU application process, ISEE documentation and what to expect*

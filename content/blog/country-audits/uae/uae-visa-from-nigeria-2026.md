@@ -23,6 +23,7 @@ sourceAuthority: "UAE Ministry of Human Resources and Emiratisation"
 sourceUrl: "https://www.mohre.gov.ae"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/uae-visa-from-nigeria-2026-employment-visa-freelan.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">
@@ -97,6 +98,18 @@ The Golden Visa is a 10-year renewable residence permit for high-value individua
 **Duration:** 10 years, renewable.
 
 **Primary source:** `https://u.ae/en/information-and-services/visa-and-emirates-id/types-of-visa/golden-visa`
+
+---
+
+## Watch: UAE Golden Visa & Employment Visa Overview
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/EDx812GQHo8" title="UAE Golden Visa ICP Official How to Apply" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+*Official overview of UAE Golden Visa and work visa requirements from ICP (Investment Corporation of Pakistan) and UAE authorities.*
+
+---
 
 ## What to verify before accepting any UAE job offer
 

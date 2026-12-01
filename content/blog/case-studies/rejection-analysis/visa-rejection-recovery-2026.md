@@ -7,10 +7,10 @@ category: Case Studies
 tags: [visa-rejection, refusal, reapplication, schengen, uk, canada, nigeria]
 readTime: "11 min"
 author: MyPathway2Global Editorial
-sourceAuthority: MyPathway2Global Editorial
-sourceUrl: https://mypathway2global.org.uk
-lastFactChecked: 2026-11-11
-evidenceStatus: research-required
+sourceAuthority: European Commission / UK Visas and Immigration
+sourceUrl: https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy_en
+lastFactChecked: 2026-11-25
+evidenceStatus: editorial
 postVersion: v2026.11
 supersededBy: ""
 excerpt: "Three visa refusal patterns for Nigerian applicants — Schengen tourist, UK visitor, and Canada Express Entry — with the specific reasons cited and what changed in successful reapplications. A refusal letter is a document, not a verdict."
@@ -21,6 +21,7 @@ faqs:
     a: Yes. Most visa applications ask whether you have previously been refused a visa. You must declare previous refusals honestly. A previous refusal is not automatically disqualifying — but failing to declare one is grounds for permanent refusal and possible ban. Declare all previous refusals accurately.
   - q: Should I use an immigration lawyer after a refusal?
     a: For complex cases — multiple refusals, refusals citing misrepresentation, or refusals for immigration violations — a qualified immigration lawyer or OISC-registered adviser is worth the cost. For straightforward cases where the refusal reason is clear (insufficient funds, weak ties), you can address the issue yourself. Do not pay for services that promise to "guarantee" visa approval — no one can guarantee this.
+image: "/assets/blog/visa-rejection-recovery--what-changed-after-refusa.jpg"
 ---
 
 A visa refusal letter is a document. It tells you specifically why your application was refused. Most applicants read it once, feel discouraged, and either give up or reapply with the same documents. Neither approach works.

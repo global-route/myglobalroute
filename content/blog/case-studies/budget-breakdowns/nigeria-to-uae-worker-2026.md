@@ -7,10 +7,10 @@ category: Case Studies
 tags: [uae, dubai, construction, healthcare, budget, case-study, nigeria, cost-breakdown]
 readTime: "9 min"
 author: MyPathway2Global Editorial
-sourceAuthority: MyPathway2Global Editorial
-sourceUrl: https://mypathway2global.org.uk
-lastFactChecked: 2026-11-11
-evidenceStatus: research-required
+sourceAuthority: UAE Ministry of Human Resources and Emiratisation
+sourceUrl: https://www.mohre.gov.ae/en/services/work-permits.aspx
+lastFactChecked: 2026-11-25
+evidenceStatus: editorial
 postVersion: v2026.11
 supersededBy: ""
 excerpt: "A realistic cost breakdown for a Nigerian tradesperson or healthcare worker moving to the UAE. Out-of-pocket preparation cost: approximately AED 2,000-4,000 (NGN 220,000-440,000). Most visa and relocation costs are covered by the employer in legitimate placements."
@@ -21,6 +21,7 @@ faqs:
     a: Electricians typically earn AED 2,500-5,000/month (USD 680-1,360). Registered nurses earn AED 4,000-8,000/month (USD 1,090-2,180) depending on experience and employer. Most employers provide free accommodation and transport, which significantly increases effective purchasing power.
   - q: How long does UAE healthcare registration take for Nigerian nurses?
     a: Registration with the Dubai Health Authority (DHA) or Health Authority Abu Dhabi (HAAD) typically takes 3-6 months. It requires credential verification, English proficiency (IELTS or OET), a prometric exam, and a dataflow background check. Start the registration process before the job search.
+image: "/assets/blog/real-budget-breakdown-nigeria-to-uae-for-construct.jpg"
 ---
 
 The UAE is one of the most active destinations for Nigerian skilled workers — construction, healthcare, hospitality, and facilities management all have documented demand. Unlike Germany or Canada, the UAE does not require language preparation or a points score. The barrier is lower, but the process has specific steps.

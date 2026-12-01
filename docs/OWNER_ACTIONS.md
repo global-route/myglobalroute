@@ -25,7 +25,7 @@
 ---
 
 ## Action 1 — Deploy site
-**Effort:** 5 min | **Unlocks:** all 145 posts + 199 sitemap URLs live
+**Effort:** 5 min | **Unlocks:** all 147 posts + 201 sitemap URLs live
 
 ```bash
 npm install --save-dev wrangler@3

@@ -22,6 +22,7 @@ faqs:
     a: CAD 22 per hour at 40 hours per week is approximately CAD 45,760 per year before tax. After federal and provincial income tax, take-home pay is approximately CAD 35,000-38,000 per year depending on the province.
   - q: Can warehouse work lead to permanent residence in Canada?
     a: Yes, through two main routes. After 1 year of Canadian work experience in a NOC TEER 2 or 3 occupation, you may qualify for the Canadian Experience Class (CEC) under Express Entry. Some provinces also have Provincial Nominee Program (PNP) streams for workers in in-demand occupations including logistics.
+image: "/assets/blog/canada-warehouse-and-logistics-work-permit-2026--h.jpg"
 ---
 
 Canada's warehouse and logistics sector is one of the most active LMIA-sponsoring industries in the country. Amazon, Walmart, Loblaw, and third-party logistics companies regularly sponsor foreign workers for warehouse roles. The pay is real, the route is legitimate, and no degree is required.
@@ -101,7 +102,7 @@ You do not need a visa agent to apply for a Canadian work permit. The applicatio
 
 After 1 year of full-time work in Canada in a NOC TEER 2 or 3 occupation (which includes most logistics roles), you may qualify for the Canadian Experience Class (CEC) under Express Entry. CEC applicants with Canadian work experience typically receive invitations at lower CRS scores than Federal Skilled Worker applicants.
 
-Some provinces — Ontario, British Columbia, Alberta, Manitoba — also have PNP streams that target workers in in-demand occupations. A provincial nomination adds 600 CRS points, effectively guaranteeing an Express Entry invitation.
+Some provinces — Ontario, British Columbia, Alberta, Manitoba — also have PNP streams that target workers in in-demand occupations. A provincial nomination adds 600 CRS points, significantly improving your chances of receiving an Express Entry invitation.
 
 ## The honest picture
 
@@ -110,3 +111,12 @@ Canada warehouse and logistics work is a real, legitimate route. The pay is accu
 The agent layer is where the problems appear — misrepresenting family sponsorship as an employer benefit, charging fees for LMIA services the employer pays, and using "limited slots" language to create false urgency.
 
 Find the job on Job Bank or Indeed. Verify the employer is registered. Get the LMIA number in writing. Apply for the work permit yourself or through a registered RCIC. Do not pay agent fees for LMIA services.
+
+
+---
+
+## 📌 Looking for logistics work in other countries?
+
+The [Work Abroad Agent](/pages/work-abroad-agent.html?skillLevel=semi_skilled&occupation=logistics) shows all countries with documented demand for warehouse and logistics workers — Canada, Australia, UK and more. Connect with verified agents, compare opportunities by salary and visa route, and avoid fake recruitment agencies.
+
+**[Find logistics routes →](/pages/work-abroad-agent.html?skillLevel=semi_skilled&occupation=logistics)**

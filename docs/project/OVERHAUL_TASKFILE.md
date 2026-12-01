@@ -166,7 +166,7 @@ A later gate must not be used to conceal an unresolved earlier critical issue.
 | O7-06 | Correct duplicate reading-time text | Blog template/filter/output | Reading-time unit appears once and is grammatically correct | PASS — blog-post.njk strips min suffix before appending; verified in built output |
 | O7-07 | Run SEO/A11Y validation | Existing `seo:a11y:verify` and relevant tests | Known failures resolved; results recorded against exact commit | PASS — 360 files checked, 0 failures `54e2722` |
 | O7-08 | Run manual accessibility review | Keyboard, focus, forms, contrast, landmarks and screen-reader names | Findings recorded; automated scan not treated as complete WCAG proof | BLOCKED — owner action (OW-07) |
-| O7-09 | Review metadata and structured data | Titles, descriptions, canonical URLs, JSON-LD, sitemap | Metadata matches visible content and indexability policy | PASS — all 360 pages have correct lang, title, meta; sitemap 199 URLs |
+| O7-09 | Review metadata and structured data | Titles, descriptions, canonical URLs, JSON-LD, sitemap | Metadata matches visible content and indexability policy | PASS — all 360 pages have correct lang, title, meta; sitemap 201 URLs |
 
 **Gate 7 exit:** known sprint SEO/A11Y defects are corrected and checks recorded.
 

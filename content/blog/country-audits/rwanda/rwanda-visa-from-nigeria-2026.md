@@ -23,6 +23,7 @@ sourceAuthority: "Directorate General of Immigration Rwanda"
 sourceUrl: "https://www.migration.gov.rw"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/rwanda-visa-from-nigeria-2026-investor-permit-skil.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">
@@ -36,6 +37,11 @@ Primary source: Rwanda Development Board (rdb.rw)
 
 
 Rwanda is the most business-friendly country in Africa by regulatory metrics. Business registration takes 1-2 days. The government actively courts foreign talent and investment. Here is what official sources confirm.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/rn1xhyFC660" title="Rwanda Work Permit" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## Entry - visa-free for all African nationals
 

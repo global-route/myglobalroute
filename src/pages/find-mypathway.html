@@ -10,6 +10,10 @@
   <link rel="stylesheet" href="/css/styles.css?v=3">
   <link rel="stylesheet" href="/css/responsive.css?v=3">
   <link rel="stylesheet" href="/css/enhancements.css?v=9">
+  <!-- Preload critical data fetches to unblock LCP -->
+  <link rel="preload" href="/data/pathways.json" as="fetch" crossorigin="anonymous">
+  <link rel="preload" href="/data/blog-posts.json" as="fetch" crossorigin="anonymous">
+  <link rel="preload" href="https://cdn.jsdelivr.net/npm/fuse.js@7/dist/fuse.min.js" as="script">
   <link rel="canonical" href="https://mypathway2global.org.uk/pages/find-mypathway">
   <meta property="og:url" content="https://mypathway2global.org.uk/pages/find-mypathway">
 </head>
@@ -34,6 +38,12 @@
       </div>
     </div>
     <section class="container" aria-labelledby="route-title" style="padding-top: var(--spacing-2xl); padding-bottom: var(--spacing-3xl);">
+      <div class="callout" style="background:#e3f2fd;border-left:4px solid #0b409c;padding:1.5rem;margin-bottom:2rem;">
+        <p style="margin:0;font-weight:600;">💡 <strong>Searching by occupation instead of visa type?</strong></p>
+        <p style="margin:0.5rem 0 0 0;font-size:0.95rem;">
+          Tell us your skill level and occupation — the <a href="/pages/work-abroad-agent.html" style="color:#0b409c;font-weight:600;">Work Abroad Agent</a> finds countries with documented demand for your role and connects you with verified agents.
+        </p>
+      </div>
       <div class="info-cards-grid">
         <div class="problem-card">
           <h3>What this tool does</h3>
@@ -204,10 +214,10 @@
     </div>
     <div class="footer-bottom"><p>&copy; 2026 MyPathway2Global. All rights reserved.</p></div>
   </footer>
-  <script src="/js/monetization.js"></script>
-  <script src="/js/analytics.js"></script>
-  <script src="/js/route-engine.js"></script>
-  <script src="/js/related-content.js"></script>
-  <script src="/js/find-mypathway.js"></script>
-<script src="/js/search-modal.js"></script></body>
+  <script src="/js/monetization.js" defer></script>
+  <script src="/js/analytics.js" defer></script>
+  <script src="/js/route-engine.js" defer></script>
+  <script src="/js/related-content.js" defer></script>
+  <script src="/js/find-mypathway.js" defer></script>
+  <script src="/js/search-modal.js" defer></script></body>
 </html>

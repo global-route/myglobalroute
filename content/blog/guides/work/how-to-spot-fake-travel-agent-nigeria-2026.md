@@ -20,11 +20,17 @@ faqs:
     a: Recruitment agencies placing workers abroad must be licensed by the Federal Ministry of Labour and Employment. Ask for the licence number and verify it by contacting the Ministry at info@labour.gov.ng or visiting the Ministry office in Abuja.
   - q: What is NAPTIP and when should I contact them?
     a: NAPTIP is the National Agency for the Prohibition of Trafficking in Persons. If you suspect a recruitment offer involves trafficking or fraud, report it at naptip.gov.ng or call 0800-627847-1. Fraudulent recruitment is a common trafficking vector.
+image: "/assets/blog/how-to-spot-a-fake-travel-agent-in-nigeria--the-10.jpg"
 ---
 
 In a Nigerian travel agent Telegram group with over 1,600 members, agents were publicly calling out other agents. One member wrote: "It's scary these days and I don't even know who to work with anymore." Another: "If travel agents don't trust each other, honestly, it is worrisome."
 
 If agents cannot trust each other, users certainly cannot trust agents blindly. Here is how to verify any agent before paying anything.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/qiZ2pw-1Wv4" title="How to Spot Fake Travel Agent" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## The 10-point checklist
 
@@ -110,3 +116,12 @@ Search the agent's name and company name on Google with the word "scam" or "frau
 The agent trust crisis visible in Nigerian Telegram groups is real. Agents are publicly calling out other agents. Users are saying they do not know who to trust. This is the environment in which most Nigerians are trying to navigate work abroad.
 
 The solution is not to trust agents less — it is to verify more. Every legitimate agent can pass this checklist. An agent who cannot pass it is not an agent you should work with, regardless of how professional their marketing looks.
+
+
+---
+
+## 🛡️ Want to skip the agent search altogether?
+
+The [Work Abroad Agent](/pages/work-abroad-agent.html) only connects you with verified agents — we've vetted their credentials so you don't have to. No spam recruitment Telegram groups. No mysterious payment demands. Only agents we've checked.
+
+**[Connect with verified agents →](/pages/work-abroad-agent.html)**

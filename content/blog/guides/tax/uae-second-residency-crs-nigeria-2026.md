@@ -19,10 +19,11 @@ faqs:
   - q: "Is it legal to use UAE residency to avoid Nigerian tax?"
     a: "It depends entirely on whether you are genuinely a UAE tax resident. If you genuinely live in the UAE for 183+ days, have a real residence permit, and have genuinely ceased Nigerian tax residency, this is legal tax planning. If you obtain a UAE residence permit but continue living in Nigeria and declare UAE tax residency to your bank while remaining a Nigerian tax resident, this is tax evasion - a criminal offence in Nigeria."
 postVersion: "v2026.10"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: UAE Ministry of Finance
+sourceUrl: https://mof.gov.ae/en/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/uae-second-residency-and-crs-2026-how-dubai-reside.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">
@@ -44,6 +45,11 @@ This post explains how UAE residency interacts with CRS reporting. It is not tax
 The UAE is one of the most popular second residency destinations for African professionals. No personal income tax. A strong passport. A well-developed financial centre. And - critically - a CRS reporting structure that, for genuine UAE tax residents, means your UAE bank account is reported to the UAE rather than Nigeria.
 
 Here is exactly how this works, what makes it legitimate, and where the line between legal tax planning and tax evasion sits.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ny4zjqu2VYw" title="UAE Second Residency CRS" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## How UAE CRS reporting works
 

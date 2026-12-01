@@ -17,10 +17,11 @@ faqs:
   - q: "What is the MEXT scholarship for Japan?"
     a: "MEXT (Ministry of Education, Culture, Sports, Science and Technology) is Japan's government scholarship for international students. It covers full tuition, a monthly stipend of approximately ¥117,000 (approximately €700/month), and travel costs. Applications are made through the Japanese embassy in your country, typically in April-May each year."
 postVersion: "v2026.10"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: European Commission Study in Europe
+sourceUrl: https://education.ec.europa.eu/study-in-europe
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/tuition-free-and-low-cost-study-in-northern-europe.jpg"
 ---
 
 # Tuition-Free and Low-Cost Study in Northern Europe and Asia 2026
@@ -175,7 +176,7 @@ Without MEXT, you need:
 ## Watch: Studying in Norway as an International Student
 
 <div class="video-embed">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/3Yd7gRFOSGE" title="Studying in Norway as an International Student" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/8kXmn4wEXbA" title="Studying in Norway as an International Student" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 *What tuition-free actually means in Norway, living costs and the application process*

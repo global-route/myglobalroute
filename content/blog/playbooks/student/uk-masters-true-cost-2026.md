@@ -8,7 +8,7 @@ category: "Student Playbooks"
 country: "United Kingdom"
 keywords: "UK Masters cost, study in UK from Nigeria, UK tuition fees, living costs London, UK student visa"
 featured: true
-image: "/public/blog/images/uk-masters-cost-2026.jpg"
+image: "/assets/blog/uk-masters-cost-2026.jpg"
 readTime: "15 min"
 excerpt: "Official prices: £20,000-35,000/year. Real costs: £30,000-50,000 total for 1-year Master's. Here's the complete breakdown for Nigerian students."
 faqs:
@@ -19,8 +19,8 @@ faqs:
   - q: "Can I work during a UK Masters?"
     a: "Yes. Student visa holders can work up to 20 hours per week during term time and full time during official vacation periods. This can offset living costs but should not be relied upon to cover tuition."
 postVersion: "v2026.08"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: UK Visas and Immigration
+sourceUrl: https://www.gov.uk/student-visa
 lastFactChecked: 2026-08-18
 evidenceStatus: editorial
 supersededBy: ""
@@ -918,7 +918,7 @@ As a Nigerian international student, you must:
 ## Watch: UK Student Visa - Don't Apply Until You Watch This
 
 <div class="video-embed">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/4Wb_229Bib4" title="UK Student Visa Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/SrqqOMhY9dY" title="UK Student Visa Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 *Covers maintenance funds, IHS surcharge, CAS and the real costs most guides skip*

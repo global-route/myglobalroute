@@ -25,6 +25,7 @@ faqs:
     a: The pilot covered a range of skilled and semi-skilled occupations across healthcare, hospitality, trades, and agriculture. The permanent program occupation list will be confirmed at the official source when it opens. Verify at canada.ca before applying.
   - q: How many PR slots are available?
     a: Canada has allocated 5,500 PR admissions for 2027, increasing to 6,000 in 2028 and 6,500 in 2029. This is a government-set target, not a cap — actual admissions depend on eligible applications received.
+image: "/assets/blog/canada-rural-community-immigration-program-2027--w.jpg"
 ---
 
 Canada has made its Rural Community Immigration Pilot a permanent programme. On November 9, 2026, Immigration Minister Lena Metlege Diab announced the transition to the Rural Community Immigration Program (RCIP), opening January 1, 2027.
@@ -32,6 +33,11 @@ Canada has made its Rural Community Immigration Pilot a permanent programme. On 
 This matters for Nigerians and other African applicants for one specific reason: RCIP bypasses the Express Entry points system entirely. You do not need a CRS score of 480 or 500. You need a job offer from a designated employer in a participating rural community — and that changes who can realistically access Canadian permanent residence.
 
 Primary source: [canada.ca — Overview of the Rural Community Immigration Program](https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/overview-of-the-rural-community-immigration-program.html)
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Od8lrIrwanM" title="Canada RCIP Rural Immigration" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## What RCIP is
 

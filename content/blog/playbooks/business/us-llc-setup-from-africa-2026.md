@@ -8,7 +8,7 @@ category: "Business Playbooks"
 country: "USA"
 keywords: "US LLC from Nigeria, form US company Africa, Stripe Atlas Nigeria"
 featured: true
-image: "/public/blog/images/us-llc-setup.jpg"
+image: "/assets/blog/us-llc-setup.jpg"
 readTime: "13 min"
 excerpt: "Access Stripe, Mercury Bank, and global payments without relocating. Here's the step-by-step blueprint."
 faqs:
@@ -19,8 +19,8 @@ faqs:
   - q: "Does a US LLC give me a US visa?"
     a: "No. Owning a US LLC does not give you any US immigration status. You still need a valid US visa to enter the USA. The LLC is a business structure, not an immigration pathway."
 postVersion: "v2026.01"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: U.S. Small Business Administration
+sourceUrl: https://www.sba.gov/business-guide/launch-your-business/choose-business-structure
 lastFactChecked: 2026-01-20
 evidenceStatus: editorial
 supersededBy: ""
@@ -545,7 +545,7 @@ Even if you owe $0 tax, you must file **Form 5472** annually.
 ## Watch: How to Open a US LLC as a Non-Resident
 
 <div class="video-embed">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/HI-NjzZHGIQ" title="US LLC Formation for Non-Residents" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/7CFplQPV6lc" title="US LLC Formation for Non-Residents" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 *Step-by-step guide to forming a US LLC as a foreign national - state selection, EIN and banking*

@@ -19,10 +19,11 @@ faqs:
   - q: "What are my chances of getting an H-1B visa for the USA?"
     a: "The H-1B is subject to an annual lottery. In recent years, USCIS has received 3-5 times more applications than the 85,000 cap. Selection is random - your qualifications do not improve your lottery odds. If you are not selected, you cannot apply that year. This makes the H-1B highly unpredictable as a migration strategy."
 postVersion: "v2026.10"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: Immigration, Refugees and Citizenship Canada
+sourceUrl: https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada.html
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/north-america-work-visas-for-africans-2026-canada-.jpg"
 ---
 
 
@@ -65,7 +66,7 @@ An employer who cannot find a Canadian or permanent resident for a role can appl
 
 Each Canadian province has its own immigration streams. Saskatchewan, Manitoba, Nova Scotia and other provinces have streams for skilled workers, international graduates, and semi-skilled workers in specific sectors.
 
-**Why PNPs matter:** A provincial nomination adds 600 CRS points to your Express Entry profile - effectively guaranteeing an ITA in the next draw. PNPs are often more accessible than the general Express Entry pool for applicants with lower CRS scores.
+**Why PNPs matter:** A provincial nomination adds 600 CRS points to your Express Entry profile - significantly improving your chances of receiving an ITA in the next draw. PNPs are often more accessible than the general Express Entry pool for applicants with lower CRS scores.
 
 **Primary source:** Check the immigration website of the specific province you are targeting.
 

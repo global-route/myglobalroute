@@ -8,7 +8,7 @@ category: "Policy Updates"
 country: "Canada"
 keywords: "Canada SDS cancelled, student visa Canada 2026, alternatives to SDS"
 featured: true
-image: "/public/blog/images/canada-sds-cancelled.jpg"
+image: "/assets/blog/canada-sds-cancelled.jpg"
 readTime: "8 min"
 excerpt: "The Student Direct Stream is gone. Here's what replaces it and your new options."
 faqs:
@@ -19,8 +19,8 @@ faqs:
   - q: "What are the current Canada study permit financial requirements?"
     a: "CAD 23,448 per year for living expenses for family size 1, outside Quebec, from 1 September 2026. Tuition fees are additional. These figures are from IRCC and are reviewed periodically."
 postVersion: "v2026.01"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: Immigration, Refugees and Citizenship Canada
+sourceUrl: https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/sds-end.html
 lastFactChecked: 2026-01-10
 evidenceStatus: editorial
 supersededBy: ""
@@ -382,7 +382,7 @@ Apply for a **1-year postgraduate certificate** (cheaper than degree):
 ## Watch: Canada Ends SDS - New Study Permit Rules Explained
 
 <div class="video-embed">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/k0ATaQo4b9c" title="Canada SDS Cancelled - New Study Permit Rules" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/C69vk-TQ52o" title="Canada SDS Cancelled - New Study Permit Rules" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 *Covers what changed when SDS was cancelled and what the new study permit process requires*

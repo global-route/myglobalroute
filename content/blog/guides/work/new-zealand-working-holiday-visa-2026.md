@@ -20,10 +20,11 @@ faqs:
   - q: "Can I extend the New Zealand Working Holiday Visa?"
     a: "Extension rules apply only to eligible passport holders. Verify your passport eligibility at immigration.govt.nz before making any plans."
 postVersion: v2026.11
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: Immigration New Zealand
+sourceUrl: https://www.immigration.govt.nz/new-zealand-visas/visas/visa/working-holiday-visa
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/new-zealand-working-holiday-visa-2026--nigerian-na.jpg"
 ---
 
 <div style="background:#fff3cd;border-left:4px solid #e65100;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">
@@ -31,6 +32,16 @@ supersededBy: ""
 An earlier version of this article stated that Nigerian nationals are eligible for the New Zealand Working Holiday Visa with a limited annual quota. This claim is under active review against the official Immigration New Zealand participating-country list at <a href="https://www.immigration.govt.nz/new-zealand-visas/visas/visa/working-holiday-visa" target="_blank" rel="noopener">immigration.govt.nz</a>.<br><br>
 <strong>Do not rely on this article for an eligibility decision.</strong> Check the official participating-country list directly before making any plans. This article will be updated once the review is complete.
 </div>
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/zIw2_AkdzCQ" title="New Zealand Working Holiday Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/6VtYjS6GAm8" title="New Zealand Working Holiday Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## What to check directly
 

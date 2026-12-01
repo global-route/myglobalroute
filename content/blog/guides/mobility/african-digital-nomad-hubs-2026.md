@@ -19,10 +19,11 @@ faqs:
   - q: "Do I need to pay tax in these countries as a remote worker?"
     a: "Tax obligations depend on your specific situation, the source of your income, and the tax treaties between your home country and the destination. Mauritius has a flat 15% income tax. Cape Verde and Namibia have their own tax regimes. Consult a local tax adviser before relocating."
 postVersion: "v2026.10"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: African Union
+sourceUrl: https://au.int/en/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/african-digital-nomad-hubs-2026-mauritius-cape-ver.jpg"
 ---
 
 The narrative around African mobility has historically focused on leaving Africa - European study visas, North American skilled worker routes, Australian points tests. But a parallel story is emerging: African countries competing to attract remote workers, digital entrepreneurs and mobile professionals who want to stay on the continent while earning internationally.

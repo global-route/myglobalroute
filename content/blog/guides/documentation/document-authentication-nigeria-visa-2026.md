@@ -18,10 +18,11 @@ faqs:
   - q: "Do I need to translate my documents for a European visa?"
     a: "Yes for most European countries. Documents in English are generally accepted for UK, Ireland and some Nordic countries. For Schengen countries, documents in other languages typically require a certified translation."
 postVersion: "v2026.10"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: Nigerian Ministry of Foreign Affairs
+sourceUrl: https://www.mfa.gov.ng/consular-services/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/document-authentication-for-nigerian-visa-applican.jpg"
 ---
 
 # Document Authentication for Nigerian Visa Applicants: Apostille, Sworn Translation and APS Guide 2026
@@ -206,7 +207,7 @@ If the APS has concerns about your documents, they will inform you. You can prov
 ## Watch: Apostille or Translation First? The Correct Order
 
 <div class="video-embed">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/OSRlhtyUGsI" title="Apostille and Document Authentication Order" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/5mldWuwp2zM" title="Apostille and Document Authentication Order" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 *Clarifies the correct sequence - apostille before sworn translation - and why the order matters*

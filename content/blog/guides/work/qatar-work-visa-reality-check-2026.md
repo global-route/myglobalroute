@@ -21,6 +21,7 @@ faqs:
     a: QAR 1,000 per month for non-domestic workers. The NGN 650,000/month salary figure seen in agent offers translates to approximately QAR 1,600/month — plausible for low-skill work but at the lower end of the market.
   - q: Is the Kafala system still in place in Qatar?
     a: Partially reformed. Qatar abolished the exit permit requirement in 2020. Workers can change employers without permission since 2021. Enforcement gaps remain and the system still ties workers to employers in practice.
+image: "/assets/blog/qatar-work-visa-2026--what-the-ngn-32-million-offe.jpg"
 ---
 
 In Nigerian Telegram groups and WhatsApp channels, Qatar work visa offers appear regularly. A typical offer looks like this:
@@ -28,6 +29,11 @@ In Nigerian Telegram groups and WhatsApp channels, Qatar work visa offers appear
 "Qatar Employment Visa (Freelance Visa). Salary: NGN 650,000/month. Payment: NGN 3,200,000. Medical, ID and ticket provided. Visa out in 3-5 days."
 
 Three things in that offer are red flags. Here is what Qatar work visas actually look like.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/xKi-neqPdfE" title="Qatar Work Visa Reality Check" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## Red flag 1 — "Visa out in 3-5 days"
 

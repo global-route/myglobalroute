@@ -30,9 +30,15 @@ lastFactChecked: 2026-11-23
 evidenceStatus: verified
 eligibilityReviewStatus: verified-eligible
 supersededBy: ""
+image: "/assets/blog/china-visa-from-nigeria-2026-student-visa-csc-scho.jpg"
 ---
 
 China has two publishable pathways for Nigerian applicants: the X1 student visa (long-stay) and the Z work visa. China is also notable for the Chinese Government Scholarship (CSC), which provides fully funded study for Nigerian students. The work visa market has significant agent fraud risk — this guide covers what the official process actually requires.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/YSN2nrRpZP4" title="China Student Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## Student visa (X1) — self-funded
 

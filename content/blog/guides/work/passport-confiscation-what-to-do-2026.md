@@ -20,6 +20,7 @@ faqs:
     a: Report it immediately to the relevant labour ministry. In Qatar, call 16008. In UAE, call MOHRE on 800 60. In Saudi Arabia, call 19911. You can also contact the Nigerian embassy or consulate in the destination country. Do not wait — report it as soon as it happens.
   - q: Can I leave the country without my passport?
     a: You need your passport to travel. If your employer has confiscated it, contact the Nigerian embassy immediately. The embassy can issue an emergency travel document that allows you to return to Nigeria. This is a consular service — the embassy exists partly for this purpose.
+image: "/assets/blog/what-to-do-if-your-employer-confiscates-your-passp.jpg"
 ---
 
 Passport confiscation is illegal in every Gulf country. It is also one of the most commonly documented abuses against migrant workers in the region. The ILO, Human Rights Watch, and Amnesty International have all documented cases across Qatar, UAE, Saudi Arabia, Oman, Kuwait and Bahrain.

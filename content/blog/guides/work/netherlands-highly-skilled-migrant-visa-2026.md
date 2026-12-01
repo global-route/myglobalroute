@@ -20,9 +20,15 @@ faqs:
     a: No. There is no Dutch language requirement for the Highly Skilled Migrant permit. The Netherlands has a large English-speaking professional workforce and most tech companies operate in English.
   - q: How long does the Netherlands Highly Skilled Migrant permit take to process?
     a: The IND (Immigration and Naturalisation Service) processes applications from recognised sponsors within 2 weeks. The employer must be a recognised sponsor — most large tech companies and multinationals in the Netherlands are recognised sponsors.
+image: "/assets/blog/netherlands-highly-skilled-migrant-visa-for-africa.jpg"
 ---
 
 The Netherlands Highly Skilled Migrant (kennismigrant) permit is one of the most accessible skilled work routes in Europe for African tech professionals. No points system, no language requirement, fast processing, and a clear path to permanent residence.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/r37Z217WhIg" title="Netherlands Highly Skilled Migrant Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## What the permit is
 

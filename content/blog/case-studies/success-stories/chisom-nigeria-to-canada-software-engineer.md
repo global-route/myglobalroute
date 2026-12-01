@@ -8,7 +8,7 @@ category: "Case Studies"
 country: "Canada"
 keywords: "Nigeria to Canada visa, software engineer Canada, Express Entry success story"
 featured: true
-image: "/public/blog/images/chisom-canada-success.jpg"
+image: "/assets/blog/chisom-canada-success.jpg"
 readTime: "10 min"
 excerpt: "From Lagos to Toronto in 6 months. Here's exactly how Chisom did it-budget, timeline, and lessons learned."
 faqs:
@@ -19,8 +19,8 @@ faqs:
   - q: "What is the most important thing to prepare before applying for Express Entry?"
     a: "Start the credential assessment and language test early - both have long processing times. The WES assessment alone takes 7-10 weeks. Delays here push back your entire timeline."
 postVersion: "v2026.01"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: Immigration, Refugees and Citizenship Canada
+sourceUrl: https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html
 lastFactChecked: 2026-01-22
 evidenceStatus: editorial
 supersededBy: ""
@@ -429,7 +429,7 @@ Here's exactly what Chisom spent:
 ## Watch: How to Apply for Canada PR from Nigeria - Step by Step
 
 <div class="video-embed">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/I01MsQWCK58" title="Canada PR from Nigeria - Step by Step" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/tYOqTs4vZxQ" title="Canada PR from Nigeria - Step by Step" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 *Real walkthrough of the Express Entry process from Nigeria - documents, timeline and costs*

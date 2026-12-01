@@ -22,9 +22,15 @@ faqs:
     a: No. A Croatian residence permit allows you to travel visa-free across Schengen countries but does not give you the right to work in other Schengen countries. To work in Germany after graduating from Croatia, you still need a German work visa.
   - q: What is the risk with university-recommended lenders?
     a: Some universities, including RIT Croatia, reference partner financial institutions for international students who need financing. Taking on USD 48,000-60,000 in debt (4-year degree) to study at a USD 12-15k/year institution in Croatia, with no guaranteed employment outcome, is high financial risk. Verify the loan terms, interest rates, and repayment obligations before signing anything.
+image: "/assets/blog/croatia-study-visa-2026--rit-university-schengen-r.jpg"
 ---
 
 Croatia joined the Schengen Area on 1 January 2023. RIT Croatia is being actively promoted in Nigerian Facebook groups and Telegram channels as a route to a "dual European and USA certificate." Here is what is real and what needs to be corrected.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Patsti8xAQc" title="Croatia Study Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## What Croatia and Schengen membership actually means
 

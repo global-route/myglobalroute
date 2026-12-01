@@ -19,10 +19,11 @@ faqs:
   - q: "Can I apply to multiple Erasmus Mundus programmes?"
     a: "Yes. You can apply to multiple programmes simultaneously. Each programme has its own application process and deadline. There is no central application - you apply directly to each programme consortium. Most applicants apply to 3-5 programmes to maximise their chances."
 postVersion: v2026.11
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: European Commission EACEA
+sourceUrl: https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/erasmus-mundus-scholarships-for-african-students-2.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">
@@ -34,9 +35,13 @@ Application deadline: varies by programme, typically January-February<br>
 Primary source: European Commission (ec.europa.eu/programmes/erasmus-plus)
 </div>
 
-<!-- YOUTUBE_PLACEHOLDER: Replace this comment with a YouTube embed. See docs/sprints/BLOG_POLISH_TASKFILE.md for the embed format and instructions. -->
 
 Erasmus Mundus Joint Master Degrees are among the most valuable scholarships available to African students. Fully funded by the European Commission, they provide tuition, a monthly stipend, travel costs and health insurance - while you study at two or three European universities in different countries.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/s-MfGPNOkAs" title="Erasmus Mundus Scholarships" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## What Erasmus Mundus actually is
 

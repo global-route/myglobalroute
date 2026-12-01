@@ -19,10 +19,11 @@ faqs:
   - q: "What is the development impact requirement?"
     a: "Commonwealth Scholarships prioritise applicants who can demonstrate how their proposed study will contribute to development in their home country. Your application must include a development impact statement explaining how the knowledge and skills you gain will benefit Nigeria. This is weighted heavily in the selection process."
 postVersion: v2026.11
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: Commonwealth Scholarship Commission UK
+sourceUrl: https://cscuk.fcdo.gov.uk/apply/
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/commonwealth-scholarships-2026-uk-funded-masters-a.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">
@@ -34,9 +35,13 @@ Nigeria allocation: approximately 20-30 scholarships/year<br>
 Primary source: Commonwealth Scholarship Commission (cscuk.fcdo.gov.uk)
 </div>
 
-<!-- YOUTUBE_PLACEHOLDER: Replace this comment with a YouTube embed. See docs/sprints/BLOG_POLISH_TASKFILE.md for the embed format and instructions. -->
 
 Commonwealth Scholarships are funded by the UK Foreign, Commonwealth and Development Office (FCDO) and administered by the Commonwealth Scholarship Commission (CSC). They are available to students from Commonwealth countries including Nigeria for postgraduate study at UK universities.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/F2VkLmoLZuw" title="Commonwealth Scholarships" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## Types of Commonwealth Scholarships
 

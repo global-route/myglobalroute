@@ -184,22 +184,24 @@ class BlogLoader {
 
     const featuredPost = this.filteredPosts[0];
     const readTime = this.calculateReadTime(featuredPost.content);
+    const blogUrl = `/blog/${featuredPost.slug}/`;
+    const imageHtml = featuredPost.image ? `<img src="${this.escapeHtml(featuredPost.image)}" alt="${this.escapeHtml(featuredPost.title)}" width="600" height="300" loading="eager">` : `<div class="featured-post-image-fallback">${featuredPost.emoji || '📖'}</div>`;
 
     container.innerHTML = `
       <article class="featured-post">
         <div class="featured-post-image">
-          ${featuredPost.emoji || '📖'}
+          ${imageHtml}
         </div>
         <div class="featured-post-content">
           <span class="post-category">${this.getCategoryLabel(featuredPost.category)}</span>
           <h2>${this.escapeHtml(featuredPost.title)}</h2>
           <p>${this.escapeHtml(featuredPost.excerpt)}</p>
           <div class="featured-post-meta">
-            <span>📅 ${this.formatDate(featuredPost.published_date)}</span>
+            <span>📅 ${this.formatDate(featuredPost.date)}</span>
             <span>⏱️ ${readTime} min read</span>
             <span>✍️ ${this.escapeHtml(featuredPost.author)}</span>
           </div>
-          <a href="${this.escapeHtml(featuredPost.url)}" class="btn btn-primary featured-post-cta">
+          <a href="${blogUrl}" class="btn btn-primary featured-post-cta">
             Read Article
           </a>
         </div>
@@ -232,10 +234,12 @@ class BlogLoader {
 
     container.innerHTML = gridPosts.map(post => {
       const readTime = this.calculateReadTime(post.content);
+      const blogUrl = `/blog/${post.slug}/`;
+      const imageHtml = post.image ? `<img src="${this.escapeHtml(post.image)}" alt="${this.escapeHtml(post.title)}" width="400" height="200" loading="lazy">` : `<div class="blog-post-image-fallback">${post.emoji || '📖'}</div>`;
       return `
         <article class="blog-post-card">
           <div class="blog-post-image">
-            ${post.emoji || '📖'}
+            ${imageHtml}
           </div>
           <div class="blog-post-body">
             <span class="post-category">${this.getCategoryLabel(post.category)}</span>
@@ -243,13 +247,13 @@ class BlogLoader {
             <p>${this.escapeHtml(post.excerpt)}</p>
             <div class="blog-post-meta">
               <div class="blog-post-date">
-                <span>${this.formatDate(post.published_date)}</span>
+                <span>${this.formatDate(post.date)}</span>
               </div>
-              <span class="blog-post-read-time">${readTime}min</span>
+              <span class="blog-post-read-time">${readTime} min</span>
             </div>
           </div>
           <div style="padding: 1rem 1.5rem; border-top: 1px solid #e5e7eb; margin-top: auto;">
-            <a href="${this.escapeHtml(post.url)}" class="blog-post-link">Read Article →</a>
+            <a href="${blogUrl}" class="blog-post-link">Read Article →</a>
           </div>
         </article>
       `;
@@ -274,10 +278,12 @@ class BlogLoader {
 
     const gridHtml = postsToAdd.map(post => {
       const readTime = this.calculateReadTime(post.content);
+      const blogUrl = `/blog/${post.slug}/`;
+      const imageHtml = post.image ? `<img src="${this.escapeHtml(post.image)}" alt="${this.escapeHtml(post.title)}" width="400" height="200" loading="lazy">` : `<div class="blog-post-image-fallback">${post.emoji || '📖'}</div>`;
       return `
         <article class="blog-post-card">
           <div class="blog-post-image">
-            ${post.emoji || '📖'}
+            ${imageHtml}
           </div>
           <div class="blog-post-body">
             <span class="post-category">${this.getCategoryLabel(post.category)}</span>
@@ -285,13 +291,13 @@ class BlogLoader {
             <p>${this.escapeHtml(post.excerpt)}</p>
             <div class="blog-post-meta">
               <div class="blog-post-date">
-                <span>${this.formatDate(post.published_date)}</span>
+                <span>${this.formatDate(post.date)}</span>
               </div>
-              <span class="blog-post-read-time">${readTime}min</span>
+              <span class="blog-post-read-time">${readTime} min</span>
             </div>
           </div>
           <div style="padding: 1rem 1.5rem; border-top: 1px solid #e5e7eb; margin-top: auto;">
-            <a href="${this.escapeHtml(post.url)}" class="blog-post-link">Read Article →</a>
+            <a href="${blogUrl}" class="blog-post-link">Read Article →</a>
           </div>
         </article>
       `;

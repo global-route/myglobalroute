@@ -30,9 +30,15 @@ lastFactChecked: 2026-11-23
 evidenceStatus: verified
 eligibilityReviewStatus: verified-eligible
 supersededBy: ""
+image: "/assets/blog/poland-visa-from-nigeria-2026-study-work-and-the-e.jpg"
 ---
 
 Poland is an EU and Schengen member state with one of the lowest costs of living in the bloc. For Nigerian applicants, it has two publishable pathways: a study residence permit and the Employee Card work permit. Both are issued by the Office for Foreigners (UDSC).
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/6uRWGmlvMOk" title="Poland Work Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## Study residence permit
 

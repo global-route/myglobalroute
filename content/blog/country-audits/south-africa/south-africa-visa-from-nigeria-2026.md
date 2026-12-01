@@ -23,6 +23,7 @@ sourceAuthority: "Department of Home Affairs South Africa"
 sourceUrl: "https://www.dha.gov.za"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/south-africa-visa-from-nigeria-2026-critical-skill.jpg"
 ---
 
 <div style="background:#f8f9fa;border-left:4px solid #0b409c;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem;">
@@ -36,6 +37,11 @@ Primary source: Department of Home Affairs (dha.gov.za)
 
 
 South Africa is the largest economy in Africa and a major destination for skilled African professionals. It has two primary work visa routes: the Critical Skills Visa (no job offer required) and the General Work Visa (employer-sponsored). Here is what the Department of Home Affairs actually requires.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/9OPjL-5TAGA" title="South Africa Critical Skills Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## Critical Skills Visa - no job offer required
 

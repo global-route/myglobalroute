@@ -22,6 +22,7 @@ sourceAuthority: "Irish Immigration Service Delivery"
 sourceUrl: "https://www.irishimmigration.ie"
 evidenceStatus: verified
 supersededBy: ""
+image: "/assets/blog/ireland-visa-from-nigeria-the-2026-reality-check.jpg"
 ---
 
 # Ireland Visa from Nigeria: The 2026 Reality Check
@@ -122,7 +123,7 @@ These are documented process barriers - not approval rate statistics:
 ## Watch: Moving to Ireland - What You Need to Know
 
 <div class="video-embed">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/3Yd7gRFOSGE" title="Moving to Ireland from Nigeria" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/7ecYcJ9mo9I" title="Moving to Ireland from Nigeria" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 *Overview of the Irish immigration system, permit types and what to expect on arrival*

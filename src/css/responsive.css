@@ -330,10 +330,30 @@
     padding: var(--spacing-md);
   }
 
-  /* Footer on small screens */
+  /* Footer on small screens — 2-column stacked layout */
   .footer-content {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
     gap: var(--spacing-lg);
+  }
+
+  .footer-section {
+    padding-bottom: var(--spacing-md);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .footer-section:nth-child(1),
+  .footer-section:nth-child(3) {
+    border-right: 1px solid rgba(255,255,255,0.1);
+    padding-right: var(--spacing-md);
+  }
+
+  .footer-section h4 {
+    font-size: 0.9rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .footer-section ul {
+    font-size: 0.8rem;
   }
 
   .footer-links {

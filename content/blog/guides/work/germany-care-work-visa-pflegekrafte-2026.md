@@ -20,11 +20,17 @@ faqs:
     a: Yes. Both nursing and care work (Altenpflege, Pflegehilfe) are consistently on the German shortage occupation list (Engpassberufe). The shortage is severe — Germany needs an estimated 500,000 additional care workers by 2030.
   - q: Can I use the Chancenkarte for care work?
     a: Yes. The Chancenkarte (Opportunity Card) is available for care workers with a recognised foreign qualification who score enough points on the points system. You come to Germany to look for work, then convert to a work visa once you have a job offer.
+image: "/assets/blog/germany-care-work-visa-2026--the-pflegekräfte-rout.jpg"
 ---
 
 Germany's care sector is in crisis. The country needs an estimated 500,000 additional care workers by 2030. The shortage is more severe than the nursing shortage and the qualification bar is lower.
 
 This is an underserved corridor for African workers with care work experience or qualifications.
+
+<div class="video-embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/b0-acEfkqH8" title="Germany Care Work Visa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 
 ## What care work is in Germany
 
@@ -128,3 +134,11 @@ Some applicants ask about Ausbildung (vocational training) as a route into care 
 **For most Nigerian applicants with care experience:** direct employment is faster and better compensated. Ausbildung makes sense if you have no care background and want to build a German qualification from scratch — but budget for 2-3 years at a low stipend.
 
 Full Ausbildung guide: [Germany Ausbildung for Nigerians — Why Most People Fail](/blog/guides/work/germany-ausbildung-nigerians-honest-guide-2026/)
+
+---
+
+## 📌 Looking for care work roles outside Germany?
+
+The [Work Abroad Agent](/pages/work-abroad-agent.html?skillLevel=semi_skilled&occupation=care_work) shows all countries with documented demand for care workers — Germany, Canada, Austria, UAE and more. Connect with verified agents, compare opportunities by salary and visa route, and avoid fake recruitment agencies.
+
+**[Find care work routes →](/pages/work-abroad-agent.html?skillLevel=semi_skilled&occupation=care_work)**

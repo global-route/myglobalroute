@@ -20,10 +20,11 @@ faqs:
   - q: "Do I need to speak Portuguese to live in Cape Verde?"
     a: "Portuguese is the official language of Cape Verde. Cape Verdean Creole (Kriolu) is widely spoken. English is spoken in tourist areas and by many professionals. You do not need to speak Portuguese to apply for the visa, but it helps for daily life."
 postVersion: "v2026.10"
-sourceAuthority: "MyPathway2Global Editorial"
-sourceUrl: "https://mypathway2global.org.uk"
+sourceAuthority: Cape Verde Immigration Service
+sourceUrl: https://www.smex.cv/en/
 evidenceStatus: editorial
 supersededBy: ""
+image: "/assets/blog/cape-verde-remote-work-visa-2026-atlantic-island-b.jpg"
 ---
 
 Cape Verde is an archipelago of ten islands in the Atlantic Ocean, 570 kilometres off the coast of Senegal. It is politically stable, Portuguese-speaking, and has been actively positioning itself as a destination for remote workers and digital nomads since 2021.
