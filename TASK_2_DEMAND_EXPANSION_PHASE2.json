@@ -1,0 +1,129 @@
+{
+  "phase": "2-expansion",
+  "targetRecords": 10,
+  "targetCountries": ["DE", "CA", "UK", "AU", "UAE", "SA", "NZ", "SG", "IE", "NL"],
+  "records": [
+    {
+      "id": "DE-healthcare-allied-skilled-2026",
+      "countryId": "DE",
+      "occupationCategory": "healthcare",
+      "skillLevel": "skilled",
+      "demandLevel": "high",
+      "visaRoute": "DE-opportunity-card",
+      "sourceUrl": "https://www.make-it-in-germany.com/en/jobs/shortage-occupations",
+      "sourceAuthority": "Make it in Germany / Federal Employment Agency",
+      "effectiveDate": "2026-11-01",
+      "notes": "Allied health professionals (physiotherapists, occupational therapists) on German shortage list. 2+ years experience or relevant qualification required."
+    },
+    {
+      "id": "CA-healthcare-francophone-skilled-2026",
+      "countryId": "CA",
+      "occupationCategory": "healthcare",
+      "skillLevel": "skilled",
+      "demandLevel": "high",
+      "visaRoute": "CA-francophone-pilot",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-settlement/services/francophone.html",
+      "sourceAuthority": "Canada.ca / IRCC",
+      "effectiveDate": "2026-11-01",
+      "notes": "Francophone healthcare workers eligible for Francophone Pilot. French language requirement B2 minimum."
+    },
+    {
+      "id": "GB-engineering-infrastructure-skilled-2026",
+      "countryId": "GB",
+      "occupationCategory": "engineering",
+      "skillLevel": "skilled",
+      "demandLevel": "high",
+      "visaRoute": "GB-skilled-worker",
+      "sourceUrl": "https://www.gov.uk/government/publications/skilled-worker-visa-shortage-occupations-list",
+      "sourceAuthority": "UK Government / UKVI",
+      "effectiveDate": "2026-11-01",
+      "notes": "Infrastructure engineers on UK shortage occupation list. £38,700+ salary threshold applies."
+    },
+    {
+      "id": "AU-healthcare-allied-skilled-2026",
+      "countryId": "AU",
+      "occupationCategory": "healthcare",
+      "skillLevel": "skilled",
+      "demandLevel": "high",
+      "visaRoute": "AU-skilled-189",
+      "sourceUrl": "https://www.immi.homeaffairs.gov.au/visas/skilled-visas/skilled-independent-visa",
+      "sourceAuthority": "Australian Department of Home Affairs",
+      "effectiveDate": "2026-11-01",
+      "notes": "Allied health professionals on AHPRA registry eligible for skilled independent visa. 65+ points typically required."
+    },
+    {
+      "id": "UAE-sales-business-skilled-2026",
+      "countryId": "AE",
+      "occupationCategory": "business_sales",
+      "skillLevel": "skilled",
+      "demandLevel": "high",
+      "visaRoute": "AE-employment-visa",
+      "sourceUrl": "https://www.mohre.gov.ae/en/labour-market-information.html",
+      "sourceAuthority": "UAE Ministry of Human Resources & Emiratisation",
+      "effectiveDate": "2026-11-01",
+      "notes": "Sales and business development roles in UAE private sector. Standard employment visa sponsorship required."
+    },
+    {
+      "id": "SA-healthcare-technician-skilled-2026",
+      "countryId": "SA",
+      "occupationCategory": "healthcare",
+      "skillLevel": "intermediate",
+      "demandLevel": "high",
+      "visaRoute": "SA-employment-visa",
+      "sourceUrl": "https://www.saudivision2030.com/employment",
+      "sourceAuthority": "Saudi Vision 2030 / Ministry of Human Resources",
+      "effectiveDate": "2026-11-01",
+      "notes": "Healthcare technicians in high demand for Saudi Vision 2030 healthcare expansion. Employer sponsorship required."
+    },
+    {
+      "id": "NZ-construction-trades-skilled-2026",
+      "countryId": "NZ",
+      "occupationCategory": "trades",
+      "skillLevel": "skilled",
+      "demandLevel": "high",
+      "visaRoute": "NZ-essential-skills",
+      "sourceUrl": "https://www.immigration.govt.nz/employ-migrants/approved-occupations",
+      "sourceAuthority": "Immigration New Zealand",
+      "effectiveDate": "2026-11-01",
+      "notes": "Construction trades (electricians, plumbers, carpenters) on essential skills list. 3+ years documented experience required."
+    },
+    {
+      "id": "SG-nursing-healthcare-skilled-2026",
+      "countryId": "SG",
+      "occupationCategory": "healthcare",
+      "skillLevel": "skilled",
+      "demandLevel": "high",
+      "visaRoute": "SG-employment-pass",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass",
+      "sourceAuthority": "Singapore Ministry of Manpower",
+      "effectiveDate": "2026-11-01",
+      "notes": "Nurses and healthcare professionals for Singapore hospitals and care facilities. Employment Pass (EP) for skilled roles."
+    },
+    {
+      "id": "IE-care-work-skilled-2026",
+      "countryId": "IE",
+      "occupationCategory": "care_work",
+      "skillLevel": "skilled",
+      "demandLevel": "high",
+      "visaRoute": "IE-critical-skills-visa",
+      "sourceUrl": "https://www.gov.ie/en/service/hire-a-worker-from-outside-the-eea/",
+      "sourceAuthority": "Irish Government / Department of Enterprise",
+      "effectiveDate": "2026-11-01",
+      "notes": "Care workers for elder care sector on Irish critical skills shortage list. €32k+ salary threshold."
+    },
+    {
+      "id": "NL-care-work-intermediate-2026",
+      "countryId": "NL",
+      "occupationCategory": "care_work",
+      "skillLevel": "intermediate",
+      "demandLevel": "high",
+      "visaRoute": "NL-skilled-migrant-visa",
+      "sourceUrl": "https://www.ind.nl/en/work/work-as-a-skilled-migrant",
+      "sourceAuthority": "IND (Immigration and Naturalisation Service)",
+      "effectiveDate": "2026-11-01",
+      "notes": "Care and support workers for Dutch elderly care sector. Employer sponsorship via UWV work permit required."
+    }
+  ],
+  "timeline": "Deploy within 48 hours",
+  "expectedImpact": "Expand from 49 to 59 total records, increase corridor coverage by 100%"
+}

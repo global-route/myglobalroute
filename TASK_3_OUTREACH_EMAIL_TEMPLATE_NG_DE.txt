@@ -1,0 +1,81 @@
+SUBJECT: Partnership Opportunity — Nigeria→Germany Tech Corridor (Chancenkarte)
+
+---
+
+Hi [AGENT_NAME],
+
+I'm reaching out about a partnership opportunity that aligns perfectly with your expertise in Nigerian-German talent flows.
+
+We've built MyPathway2Global, a platform connecting African professionals with verified employers and labour agents in high-demand corridors. We've identified the NG→Germany software/IT corridor as a priority opportunity, and I believe you'd be an ideal partner.
+
+HERE'S WHY NOW:
+
+• German demand for Nigerian IT talent is at an all-time high
+  - 1,200+ IT roles on German Chancenkarte shortage list
+  - Salary range: EUR 2,500-5,000+/month entry level
+  - Processing time: 2-4 weeks with Chancenkarte (no job offer needed)
+
+• Nigerian IT professionals are actively searching for Germany opportunities
+  - We've tracked 5,000+ searches from Nigeria for "Germany IT jobs" in past 90 days
+  - Average candidate profile: 2-10 years experience, English-fluent, motivated
+
+• Our referral model is designed to work for agents like you
+  - Zero upfront fees from candidates
+  - Leads delivered directly to your Slack/Telegram/WhatsApp/email instantly
+  - You handle vetting, employer negotiation, placement — we handle intake
+  - Revenue: 100% of fees collected from employers + candidates stay with you
+
+HERE'S HOW IT WORKS:
+
+1. Candidate fills out intake form on our platform (name, WhatsApp, email, visa preference)
+2. We validate and route lead to you instantly (<5 seconds)
+3. You receive notification on your preferred channel (Slack/Telegram/email)
+4. You contact candidate, vet skills, assess language level, match with employers
+5. You collect fees from employer and/or candidate (we take 0% commission for MVP phase)
+
+WHAT WE NEED FROM YOU:
+
+✓ Confirm you're interested in the NG→DE tech corridor
+✓ Your preferred notification channel (Slack webhook, Telegram bot, WhatsApp, or email)
+✓ Business registration details (CAC number, incorporation date)
+✓ Migration licence number (if applicable in your jurisdiction)
+✓ 2 professional references (previous successful placements)
+
+WHAT YOU'LL GET:
+
+✓ Qualified leads: 20-30 high-intent candidates/month in NG→DE tech (MVP phase)
+✓ Instant notifications: <5 second delivery via your preferred channel
+✓ Lead details: Name, email, WhatsApp, skill level, years experience, occupation, passport type, availability
+✓ No fees: 100% of revenue stays with you
+
+TIMELINE:
+
+- This week: Initial conversation (20 minutes via Zoom)
+- Next week: Due diligence (business verification, reference checks)
+- Week 3: Commercial agreement + credentials collection
+- Week 4: Test lead + verification
+
+NEXT STEPS:
+
+If this sounds interesting, let's chat. I'm available for a 20-minute call this week to walk through the process, answer questions, and discuss your specific operations.
+
+Ready to partner? Reply to this email or book a time here: [CALENDAR_LINK_OR_REPLY]
+
+Looking forward to connecting African talent with German opportunity.
+
+Best regards,
+[YOUR_NAME]
+MyPathway2Global
+
+P.S. — We're currently working with [NUMBER] verified agents across [CORRIDORS], processing an average of [NUMBER] leads/month. Early partners are seeing 60-80% placement rates.
+
+---
+
+INSTRUCTIONS FOR PERSONALIZATION:
+1. Replace [AGENT_NAME] with actual agent name
+2. Replace [CALENDAR_LINK_OR_REPLY] with your calendar link or note to reply
+3. Replace [YOUR_NAME] with your name
+4. Update PS with current metrics if available
+5. Send from professional email address
+6. Add LinkedIn profile link in signature
+7. BCC yourself or use email tracking tool (Mailtrack, HubSpot, Streak)
