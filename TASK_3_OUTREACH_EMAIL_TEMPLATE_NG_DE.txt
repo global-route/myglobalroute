@@ -77,5 +77,5 @@ INSTRUCTIONS FOR PERSONALIZATION:
 3. Replace [YOUR_NAME] with your name
 4. Update PS with current metrics if available
 5. Send from professional email address
-6. Add LinkedIn profile link in signature
-7. BCC yourself or use email tracking tool (Mailtrack, HubSpot, Streak)
+6. BCC yourself or use email tracking tool (Mailtrack, HubSpot, Streak)
+7. Include website URL in signature

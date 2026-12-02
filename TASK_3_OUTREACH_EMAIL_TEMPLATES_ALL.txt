@@ -175,7 +175,7 @@ Before sending each email:
 - [ ] Replace [AGENT_NAME] with actual agent name (look up founder/MD if unsure)
 - [ ] Replace [CALENDAR_LINK] with your calendar link (Calendly, Acuity Scheduling, etc.)
 - [ ] Replace [YOUR_NAME] with your full name
-- [ ] Add your LinkedIn profile to signature
+- [ ] Include website URL in signature
 - [ ] Check for typos and formatting
 - [ ] Verify recipient email is correct
 - [ ] BCC yourself or set up Mailtrack/HubSpot tracking

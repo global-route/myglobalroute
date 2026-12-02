@@ -30,6 +30,9 @@ Best,
 Oghenesuvwe Julius
 MyPathway2Global
 
+Website: https://mypathway2global.org.uk
+Email: support@mypathway2global.org.uk
+
 ---
 
 ===== EMAIL TEMPLATE 4: TEST LEAD DELIVERY =====
@@ -61,11 +64,14 @@ This is a test candidate (not a real lead). No action needed beyond your assessm
 - Week 4: First real candidate
 - Weeks 5+: 15-20 per month ongoing
 
-Questions? Reply directly or book a call.
+Questions? Reply directly or visit our website.
 
 Best,
 Oghenesuvwe Julius
 MyPathway2Global
+
+Website: https://mypathway2global.org.uk
+Email: support@mypathway2global.org.uk
 
 ---
 
@@ -102,7 +108,7 @@ Hi [AGENT_NAME],
    - Set expectations and SLAs
 
 **Quick Start Guide:**
-[link to guide]
+https://mypathway2global.org.uk/resources/agent-guide
 
 **Support Contact:**
 Email: support@mypathway2global.org.uk
@@ -112,6 +118,9 @@ Ready to start? Reply with your notification preferences.
 
 Welcome aboard!
 
-[YOUR_NAME]
+Oghenesuvwe Julius
 MyPathway2Global
+
+Website: https://mypathway2global.org.uk
+Email: support@mypathway2global.org.uk
 
