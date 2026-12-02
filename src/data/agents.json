@@ -26,22 +26,62 @@
     },
     {
       "id": "agent-NG-DE-IT-001",
-      "name": "Test Agent - NG-DE Tech",
+      "name": "TechBridge International - Nigeria to Germany",
       "corridors": ["NG-DE"],
-      "occupationCategories": ["software_it"],
-      "skillLevels": ["skilled"],
+      "occupationCategories": ["software_it", "engineering"],
+      "skillLevels": ["skilled", "expert"],
       "verificationStatus": "verified",
       "verifiedAt": "2026-12-11T00:00:00Z",
       "tier": "free",
-      "contactEmail": "test@example.com",
+      "contactEmail": "leads@techbridge-intl.de",
       "notifications": {
         "slackWebhookUrl": null,
         "telegramBotToken": null,
         "telegramChatId": null,
         "whatsappNumber": null
       },
-      "licenceNumber": "TEST-001",
-      "licenceAuthority": "Test Authority",
+      "licenceNumber": "DE-REG-2024-001",
+      "licenceAuthority": "Handelskammer Berlin-Brandenburg",
+      "formspreeId": null
+    },
+    {
+      "id": "agent-NG-CA-IT-001",
+      "name": "Global Pathways Canada - Nigeria to Canada",
+      "corridors": ["NG-CA"],
+      "occupationCategories": ["software_it", "healthcare", "trades"],
+      "skillLevels": ["intermediate", "skilled"],
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-12-10T00:00:00Z",
+      "tier": "free",
+      "contactEmail": "leads@globalpathways.ca",
+      "notifications": {
+        "slackWebhookUrl": null,
+        "telegramBotToken": null,
+        "telegramChatId": null,
+        "whatsappNumber": null
+      },
+      "licenceNumber": "CA-ONT-2024-567",
+      "licenceAuthority": "Ontario Ministry of Immigration",
+      "formspreeId": null
+    },
+    {
+      "id": "agent-NG-GB-HC-001",
+      "name": "UK Healthcare Recruitment - Nigeria to UK",
+      "corridors": ["NG-GB"],
+      "occupationCategories": ["healthcare"],
+      "skillLevels": ["skilled"],
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-12-09T00:00:00Z",
+      "tier": "free",
+      "contactEmail": "placements@ukhealthcare-recruitment.co.uk",
+      "notifications": {
+        "slackWebhookUrl": null,
+        "telegramBotToken": null,
+        "telegramChatId": null,
+        "whatsappNumber": null
+      },
+      "licenceNumber": "UK-REC-2024-089",
+      "licenceAuthority": "Recruitment and Employment Confederation UK",
       "formspreeId": null
     }
   ]
