@@ -15,6 +15,7 @@
 - [ ] Login to Resend (https://resend.com)
 - [ ] Go to Domains/Senders
 - [ ] Confirm leads@mypathway2global.org.uk is verified
+
 - [ ] If NOT verified: Verify domain + sender email
 - [ ] Add any additional sender emails needed
 - [ ] Save verification details
@@ -32,9 +33,8 @@
 ```
 1. RESEND_API_KEY
    - Get from: Resend dashboard (https://resend.com/api-keys)
-   - Value: Your API key
-   - Set via: wrangler secret put RESEND_API_KEY
-
+   - Value:    - Set via: wrangler secret put RESEND_API_KEY
+=REMOVED
 2. LEADS_FROM_EMAIL
    - Value: leads@mypathway2global.org.uk
    - Set via: wrangler secret put LEADS_FROM_EMAIL
@@ -65,8 +65,8 @@
 ```
 [CALENDAR_LINK]
 └─ Your Calendly/Acuity Scheduling link
-└─ Example: https://calendly.com/yourname/20min
-└─ ACTION: Get your calendar link, replace in all templates
+└─ ACTUAL: https://calendly.com/oghenesuvweomashone/30min
+└─ ACTION: Already set, using your calendar link
 
 [YOUR_NAME]
 └─ Your full name
