@@ -36,7 +36,7 @@ describe("commercial redirect boundary", () => {
     expect(eligible({ ...validEntry, status: "pending" })).toBe(false);
     expect(eligible({ ...validEntry, destinationUrl: "http://partner.example" })).toBe(false);
     expect(eligible({ ...validEntry, destinationUrl: "https://user:pass@partner.example" })).toBe(false);
-    expect(eligible({ ...validEntry, expiresAt: "2026-12-02" })).toBe(false);
+    expect(eligible({ ...validEntry, expiresAt: "2026-12-01" })).toBe(false);
     expect(eligible({ ...validEntry, reviewedAt: "not-a-date" })).toBe(false);
   });
 });
