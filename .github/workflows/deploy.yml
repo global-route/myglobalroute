@@ -12,6 +12,7 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    if: false  # Disabled: Worker already deployed and secrets managed via wrangler
     needs: []
     steps:
       - uses: actions/checkout@v4
