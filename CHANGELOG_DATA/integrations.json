@@ -15,8 +15,8 @@
     {
       "name": "Resend",
       "type": "email",
-      "status": "built_not_deployed",
-      "details": "WAA notification worker (pending account setup)"
+      "status": "live",
+      "details": "WAA lead notifications via worker /api/agent-lead (deployed 2026-12-02)"
     },
     {
       "name": "YouTube Embeds",
@@ -34,7 +34,7 @@
       "name": "Cloudflare Workers",
       "type": "hosting",
       "status": "live",
-      "details": "Production deployment and edge hosting"
+      "details": "Production deployment and edge hosting + WAA agent-lead worker (deployed 2026-12-02)"
     },
     {
       "name": "AdSense",

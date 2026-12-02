@@ -142,10 +142,10 @@ The Work Abroad Agent (WAA) engine has been **thoroughly assessed and documented
 
 **Steps:**
 
-1. **Set Resend secrets:**
+1. **Set Resend secrets (via wrangler):**
    ```bash
    npx wrangler secret put RESEND_API_KEY
-   # Paste your Resend API key (get from https://resend.com)
+   # Follow wrangler prompt to enter your Resend API key securely
    
    npx wrangler secret put LEADS_FROM_EMAIL
    # Type: leads@mypathway2global.org.uk

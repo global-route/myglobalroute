@@ -24,8 +24,8 @@
       "category": "core_tool",
       "versionAdded": "2026-11-09",
       "status": "live",
-      "description": "4-step wizard matching skilled/semi-skilled workers to verified agents",
-      "lastUpdated": "2026-11-23"
+      "description": "4-step wizard matching skilled/semi-skilled workers to verified agents + real-time agent notifications via /api/agent-lead worker",
+      "lastUpdated": "2026-12-02"
     },
     {
       "id": "BUDGET_CALCULATOR",
