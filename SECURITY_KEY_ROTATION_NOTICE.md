@@ -11,7 +11,7 @@ A Resend API key was accidentally committed to git history in commits:
 - `050dbfe` — docs: Update email setup
 - `07eb2b8` — Owner tasks complete
 
-**Key:** `REMOVED` (INVALIDATED)
+**Key:** `INVALIDATED` (old Resend key — rotated 2026-12-02)
 
 ---
 
@@ -70,7 +70,7 @@ Options:
 
 ## References
 
-- **Old Key (INVALIDATED):** `REMOVED`
+- **Old Key:** Rotated and invalidated (2026-12-02)
 - **New Key:** Set via `wrangler secret put RESEND_API_KEY` (not in git)
 - **Commits with old key:** 050dbfe, 07eb2b8
 - **GitHub Secret Scanning Link:** https://github.com/global-route/myglobalroute/security/secret-scanning
