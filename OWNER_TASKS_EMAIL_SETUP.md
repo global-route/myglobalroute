@@ -33,7 +33,8 @@
 ```
 1. RESEND_API_KEY
    - Get from: Resend dashboard (https://resend.com/api-keys)
-   - Value:    - Set via: wrangler secret put RESEND_API_KEY
+   - Set via: wrangler secret put RESEND_API_KEY
+
 2. LEADS_FROM_EMAIL
    - Value: leads@mypathway2global.org.uk
    - Set via: wrangler secret put LEADS_FROM_EMAIL
