@@ -111,7 +111,7 @@ describe('workers/agent-lead.js', () => {
 
     const worker = loadWorker({ fetchImpl: fetchMock });
     const res = await worker.fetch(makeRequest('POST', validLead), {
-      RESEND_API_KEY: 're_test_123',
+      RESEND_API_KEY: 'test_key_placeholder',
       LEADS_FROM_EMAIL: 'leads@mypathway2global.org.uk'
     });
 

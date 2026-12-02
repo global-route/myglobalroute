@@ -81,9 +81,9 @@
 **Steps:**
 1. Create Resend account (10 min): https://resend.com
 2. Verify domain `mypathway2global.org.uk` in Resend (10 min)
-3. Set Cloudflare secrets:
+3. Set Cloudflare Worker secrets via wrangler:
    ```bash
-   npx wrangler secret put RESEND_API_KEY     # Paste Resend API key
+   npx wrangler secret put RESEND_API_KEY     # Follow prompt
    npx wrangler secret put LEADS_FROM_EMAIL   # Type: leads@mypathway2global.org.uk
    ```
 4. Deploy Worker:

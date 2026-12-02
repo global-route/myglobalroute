@@ -19,11 +19,9 @@ This guide covers deploying the agent-lead notification Worker that handles `/ap
 
 ## Prerequisites
 
-### 1. GitHub Secrets Already Set ✅
-The following secrets exist in GitHub Actions:
-- `CLOUDFLARE_ACCOUNT_ID`
-- `CLOUDFLARE_API_TOKEN`
-- `RESEND_API_KEY` ← Your Resend API key
+### 1. Cloudflare Worker Secrets Set ✅
+The following secrets are configured via `wrangler secret put`:
+- `RESEND_API_KEY` ← Configured in Cloudflare Workers
 - `LEADS_FROM_EMAIL` ← Verified sender email
 
 ### 2. Cloudflare Account
@@ -45,10 +43,12 @@ File: `src/data/agents.json`
 ```bash
 cd "/Users/machine/My Drive/Github Projects/mypathway2global.org.uk"
 
-# Using the setup script (easiest)
-export RESEND_API_KEY='your_key_from_github_secrets'
-export LEADS_FROM_EMAIL='leads@mypathway2global.org.uk'
-bash scripts/setup-worker-secrets.sh
+# Using wrangler (recommended)
+npx wrangler secret put RESEND_API_KEY
+# Follow the prompt to enter your Resend API key securely
+
+npx wrangler secret put LEADS_FROM_EMAIL
+# Enter: leads@mypathway2global.org.uk
 ```
 
 Or manually:
