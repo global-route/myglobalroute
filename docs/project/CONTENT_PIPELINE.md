@@ -140,6 +140,22 @@ These 15 evidence records had `reviewAfter` extended to 2027-03-01 for CI only. 
 
 ---
 
+## Sprint G — Language, History & Country Depth (added 2026-12-04)
+
+**25 new posts estimated. Full task file: `docs/project/ACTIVE_SPRINT.md`**
+
+| Phase | Posts | Focus |
+|---|---|---|
+| G-L Language opportunity | 7 | German, French, Japanese, Korean, Portuguese, Spanish, Arabic as visa levers |
+| G-H Work abroad history | 7 | Documented Nigerian/African labour corridors: UK, Gulf, Germany, France, East Africa, China, Canada |
+| G-D Country depth gaps | 11 | Austria, Czechia, Hungary, Bulgaria, Iceland, Sweden, Luxembourg, Malta, Lithuania, Serbia, Guyana |
+| G-B Blocked | 4 | Indonesia, Paraguay SUACE, AU/IE working holiday — owner action required |
+| G-Data Platform enrichment | 0 posts | languageOpportunity + workAbroadHistory + policyTimeline fields in countries.json |
+
+**Current live:** 155 | **Target on completion:** 180
+
+---
+
 ## Coverage gap analysis — posts needed (added 2026-11-25)
 
 Cross-referenced every country audit against supporting playbooks and guides across all four dimensions: work, business, study, nomad. Benchmark is Canada and Germany — each has audit + dedicated route playbooks + supporting guides + budget breakdown. 22 posts identified across 3 phases.
