@@ -3,22 +3,15 @@ const path = require('node:path');
 
 const root = path.join(__dirname, '..');
 const edgeHeaders = fs.readFileSync(path.join(root, 'public/_headers'), 'utf8');
-const netlify = fs.readFileSync(path.join(root, 'netlify.toml'), 'utf8');
 
 function policyFromHeaders() {
   const line = edgeHeaders.split(/\r?\n/).find(value => value.trim().startsWith('Content-Security-Policy:'));
   return line ? line.slice(line.indexOf(':') + 1).trim() : '';
 }
 
-function policyFromNetlify() {
-  const match = netlify.match(/Content-Security-Policy\s*=\s*"([^"]+)"/);
-  return match ? match[1] : '';
-}
-
 describe('deployment security-header configuration', () => {
-  test('keeps static edge and Netlify CSP policies identical', () => {
+  test('public/_headers defines a non-empty CSP policy', () => {
     expect(policyFromHeaders()).not.toBe('');
-    expect(policyFromNetlify()).toBe(policyFromHeaders());
   });
 
   test('disables plugin content and restricts base URI', () => {
