@@ -19,6 +19,53 @@ Three gaps identified from content pipeline audit:
 
 ---
 
+## Phase G-W — Work Abroad Demand Records (data only, no posts)
+
+**Current:** 59 records, 13 countries. WAA wizard cannot match users to 14+ covered countries.
+**Target:** ~120 records, 27 countries.
+
+### G-W1 — Missing countries (priority 7)
+
+| Country | Occupations to add |
+|---|---|
+| FR | Software/IT, Healthcare/nursing, Care work, Engineering |
+| IT | Care work (Pflegekrafte-equivalent), Trades (Decreto Flussi), Healthcare |
+| NO | Skilled worker/engineering, Healthcare, Software/IT |
+| SE | Software/IT, Engineering, Healthcare |
+| FI | Software/IT, Healthcare, Engineering |
+| JP | Engineering/tech, Healthcare, Education |
+| KR | Software/IT (E-7), Manufacturing/trades, Healthcare |
+
+### G-W2 — Missing countries (priority 7)
+
+| Country | Occupations to add |
+|---|---|
+| CH | Software/IT, Engineering, Healthcare |
+| PL | Construction/trades, Manufacturing, Healthcare |
+| ES | Software/IT (nomad), Hospitality, Healthcare |
+| ZA | Critical skills (IT, engineering, healthcare) |
+| KE | Tech/software, Business/finance |
+| RW | Tech/software, Business |
+| MU | Hospitality, Tech, Finance |
+
+### G-W3 — Occupation gaps in existing countries
+
+| Country | Gap |
+|---|---|
+| GB | Teaching/education (Skilled Worker covers teachers) |
+| DE | Agriculture/seasonal worker scheme |
+| CA | SAWP agriculture/seasonal |
+| AE/QA/SA | Semi-skilled Gulf: admin, retail, hospitality (beyond unskilled domestic) |
+
+### Status
+| Phase | Records | Status |
+|---|---|---|
+| G-W1 FR/IT/NO/SE/FI/JP/KR | ~28 | ⬜ Execute |
+| G-W2 CH/PL/ES/ZA/KE/RW/MU | ~21 | ⬜ Execute |
+| G-W3 Occupation gaps | ~12 | ⬜ Execute |
+
+---
+
 ## Phase G-L — Language Opportunity (7 posts)
 
 **Angle:** Language as a visa strategy tool, not a cultural nicety. Each post covers: which exam, which score threshold, what it unlocks on the visa route, where to study from Nigeria (Goethe-Institut Lagos, Alliance Française Lagos, online options), cost in NGN, timeline to target score.
