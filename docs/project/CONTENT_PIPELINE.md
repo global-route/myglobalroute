@@ -1,5 +1,5 @@
 # Content Pipeline
-**Updated:** 2026-11-25 | **Live posts:** 155 | **Sitemap URLs:** 209 | **Commit:** `pending`
+**Updated:** 2026-12-04 | **Live posts:** 180 | **Sitemap URLs:** 209 | **Commit:** `6731bc8`
 
 ---
 

@@ -1,10 +1,10 @@
 # Phase Status — MyPathway2Global
 
-> **Updated:** 2026-11-28 | **Release:** GO — production live
+> **Updated:** 2026-12-04 | **Release:** GO — production live
 > **Production:** `https://mypathway2global.org.uk` | **Tests:** 22/22 suites, 246/246 passing
-> **Commit:** `4dbba38` (O1-05 complete) | **Blog posts:** 166 | **Sitemap URLs:** 209 | **Stale requirements:** 1 (IE-critical-skills — evidence-locked)
+> **Commit:** `6731bc8` (Sprint G complete) | **Blog posts:** 180 | **Sitemap URLs:** 209 | **Stale requirements:** 1 (IE-critical-skills — evidence-locked)
 > **Data validation:** PASSED — 35 countries, 75 pathways (65 publishable), 226 evidence records, 24 demand records
-> **Overhaul Gates:** O0 ✅ PASS, O1 ✅ PASS (O1-05 PNP guarantee fixed), O4 ✅ PASS, O5 ✅ PASS (O5-02 wizard nationality fixed), O7 ✅ PASS
+> **Overhaul Gates:** O0 ✅ PASS, O1 ✅ PASS, O4 ✅ PASS, O5 ✅ PASS, O7 ✅ PASS
 
 ---
 

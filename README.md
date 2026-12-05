@@ -2,11 +2,11 @@
 
 **Evidence-gated migration intelligence for African Students, Professionals & Business Owners**
 
-**Current status (2026-11-25):** Production live. All phases 0-9, B, CP, GOIF, Vertical B, CRS/Tax series, P0, P1, WAA-1 to WAA-4, Sprint B (W1-W22), Sprint A (N-series), Overhaul Gates 0-3 complete. 19/19 test suites passing (228/228 tests). See [active sprint](docs/project/ACTIVE_SPRINT.md), [phase tracker](docs/project/PHASE_STATUS.md).
+**Current status (2026-12-04):** Production live. All phases 0-9, B, CP, GOIF, Vertical B, CRS/Tax series, P0, P1, WAA-1 to WAA-4, Sprint B (W1-W22), Sprint A (N-series), Sprint G (G-L/G-H/G-D), Overhaul Gates 0-7 complete. 22/22 test suites passing (246/246 tests). See [active sprint](docs/project/ACTIVE_SPRINT.md), [phase tracker](docs/project/PHASE_STATUS.md).
 
 **Current data baseline:** 35 countries, 75 pathways (65 publishable), 226+ evidence records, 24 demand records; all publishable pathways have structured requirements[].
 
-**Test status:** 19/19 suites PASS, 228/228 tests PASS. 147 blog posts. 209 sitemap URLs.
+**Test status:** 22/22 suites PASS, 246/246 tests PASS. 180 blog posts. 209 sitemap URLs.
 
 **Live site:** [https://mypathway2global.org.uk](https://mypathway2global.org.uk)
 
@@ -27,11 +27,11 @@ MyPathway2Global is an evidence-gated mobility platform for African passport hol
 - **WorkAbroadAgent:** 4-step wizard matching skilled/semi-skilled workers to verified agents by corridor and occupation
 - **Country Directory:** 35 countries with official source trails, registry-backed comparison metrics and evidence status
 - **Budget Calculator:** Savings-readiness planning aid — shows countries with verified cost data only
-- **Research Blog:** 155 posts across 7 categories — country audits, playbooks, case studies, guides, policy updates
+- **Research Blog:** 180 posts across 7 categories — country audits, playbooks, case studies, guides, policy updates
 
 ---
 
-## 📝 Blog Content (155 posts — selected highlights)
+## 📝 Blog Content (180 posts — selected highlights)
 
 ### Country Audits (15)
 - [Germany Visa from Nigeria 2026](/blog/country-audits/germany/germany-visa-from-nigeria-2026/) — Zero tuition, €11,208 blocked account, 18-month job search visa
@@ -104,7 +104,7 @@ MyPathway2Global is an evidence-gated mobility platform for African passport hol
 │   ├── pages/                         # Static HTML pages (incl. 404.html, visa-wizard.html)
 │   └── templates/                     # Eleventy templates
 ├── content/
-│   └── blog/                          # 147 blog posts (markdown)
+│   └── blog/                          # 180 blog posts (markdown)
 ├── scripts/                           # Validation, build, deploy, stale-audit scripts
 ├── tests/                             # Jest unit tests (19 suites, 228 tests)
 ├── docs/
@@ -145,7 +145,7 @@ npx wrangler deploy
 
 - [Active Sprint](docs/project/ACTIVE_SPRINT.md)
 - [Phase Status](docs/project/PHASE_STATUS.md)
-- [Content Pipeline](docs/project/CONTENT_PIPELINE.md)
+- [Content Pipeline](docs/project/CONTENT_PIPELINE.md) — 180 posts, Sprint G complete
 - [Owner Actions](docs/OWNER_ACTIONS.md)
 - [Design Blueprint](docs/reference/DESIGN_BLUEPRINT.md)
 - [WAA Active Task](docs/engineering/WAA_ACTIVE_TASK.md)
