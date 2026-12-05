@@ -39,6 +39,21 @@ China's CSC (China Scholarship Council) scholarship program is the largest pathw
 - On CSC scholarships: 30,000-40,000
 - Nigeria: 5,000-8,000
 
+## Historical Timeline
+
+**Phase 1: Early Programs (2000s-2010s)**
+- CSC scholarships introduced
+- Estimated 5,000-10,000 African students
+
+**Phase 2: Expansion (2010s-2020)**
+- CSC scholarships increased significantly
+- Estimated 30,000-40,000 African students by 2015
+
+**Phase 3: Current State (2020-2026)**
+- CSC scholarships widely available
+- Estimated 50,000-70,000 African students (2026)
+- Many transitioning to work visas after graduation
+
 ## Student-to-Work Pipeline
 
 **Timeline:**

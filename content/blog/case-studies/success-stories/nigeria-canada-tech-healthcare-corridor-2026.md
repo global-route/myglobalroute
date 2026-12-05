@@ -10,7 +10,7 @@ goal: "work"
 readTime: "10 min"
 featured: false
 excerpt: "The Nigeria-Canada tech and healthcare corridor is one of Africa's most successful migration routes. Estimated 100,000+ Nigerians in Canada."
-keywords: "Nigeria Canada tech healthcare 2026, Canadian Express Entry, Nigerian professionals Canada"
+keywords: "Nigeria Canada tech healthcare 2026, Canadian Express Entry"
 postVersion: "v2026.12"
 sourceAuthority: "Statistics Canada, IRCC"
 sourceUrl: "https://www.canada.ca/en/immigration-refugees-citizenship.html"
