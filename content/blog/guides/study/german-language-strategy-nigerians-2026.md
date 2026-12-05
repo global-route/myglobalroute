@@ -1,4 +1,5 @@
 ---
+layout: blog-post.njk
 title: "German Language Strategy for Nigerians 2026 — Goethe, TestDaF and Chancenkarte Points"
 description: "German language as a direct visa lever: Chancenkarte +5 points at B1, Ausbildung requirement B2, care work B1. Exam costs, study options from Nigeria, realistic timelines."
 lang: en
@@ -7,6 +8,7 @@ updated: 2026-12-04
 author: MyPathway2Global
 category: guides
 subcategory: study
+readTime: "9 min"
 tags: [language, visa, germany, chancenkarte, ausbildung, study]
 postVersion: 2026.12
 evidenceStatus: editorial

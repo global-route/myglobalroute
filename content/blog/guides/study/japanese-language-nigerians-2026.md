@@ -1,4 +1,5 @@
 ---
+layout: blog-post.njk
 title: "Japanese Language for Nigerian Applicants 2026 — JLPT, Engineer Visa and Daily Life"
 description: "Japanese language for visa strategy: Engineer visa (N4 preferred), MEXT scholarship bonus, daily life survival (N5). Exam costs, study options from Nigeria, realistic timelines."
 lang: en
@@ -7,6 +8,7 @@ updated: 2026-12-04
 author: MyPathway2Global
 category: guides
 subcategory: study
+readTime: "6 min"
 tags: [language, visa, japan, engineer-visa, mext, study]
 postVersion: 2026.12
 evidenceStatus: editorial

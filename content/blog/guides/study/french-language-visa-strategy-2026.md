@@ -1,4 +1,5 @@
 ---
+layout: blog-post.njk
 title: "French Language as a Visa Strategy 2026 — DELF, TEF, TCF and What Each Unlocks"
 description: "French language as a direct visa lever: Canada CRS +50 points at CLB 7, France Campus France, Belgium work. Exam costs, study options from Nigeria, realistic timelines."
 lang: en
@@ -7,6 +8,7 @@ updated: 2026-12-04
 author: MyPathway2Global
 category: guides
 subcategory: study
+readTime: "8 min"
 tags: [language, visa, canada, france, express-entry, study]
 postVersion: 2026.12
 evidenceStatus: editorial
