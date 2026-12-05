@@ -5,10 +5,19 @@
 
 ## Quick Brief
 
-**Production:** Live and stable. 155 blog posts, 209 sitemap URLs, 228/228 tests passing.
+**Production:** Live and stable. 162 blog posts (↑7), 209 sitemap URLs, 246/246 tests passing.
 
-**What's ready NOW (no blockers):** 61-93 hrs
-- 25 Sprint G posts (51-77 hrs)
+**Completed (2026-12-04):** 7 posts deployed
+- G-L1: German language strategy ✅
+- G-L2: French language strategy ✅
+- G-L3: Japanese language ✅
+- G-H1: Nigeria→UK healthcare corridor ✅
+- G-H2: Nigeria→Gulf work corridor ✅
+- G-D1: Austria Red-White-Red Card ✅
+- G-D6: Sweden work permit ✅
+
+**What's ready NOW (no blockers):** 44-70 hrs
+- 18 Sprint G posts remaining (36-54 hrs)
 - 5 O-Gates (9-14 hrs)
 - Quarterly audit routine (1-2 hrs per quarter)
 
@@ -16,7 +25,7 @@
 - 4 posts (G-B1 to G-B4) — need verification
 - 8 owner actions — need completion
 
-**Start immediately with:** G-L1 (German language) — 2-3 hrs, highest search volume
+**Next batch:** G-L4-L7 (Korean, Portuguese, Spanish, Arabic) + G-H3-H7 (remaining corridors) + G-D2-D5, G-D7-D11 (remaining countries)
 
 ---
 
