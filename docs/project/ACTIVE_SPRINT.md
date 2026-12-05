@@ -1,227 +1,315 @@
-# Sprint G — Language, History & Country Depth
-**Created:** 2026-12-04 | **Status:** ACTIVE
-**Estimated posts:** 27 | **Current live:** 155 | **Target:** 182
-**Scope:** Language opportunity guides, work abroad history corridors, country depth gaps, platform data enrichment
+# Sprint G — Language, History & Country Depth + Overhaul Programme
+**Updated:** 2026-12-04 | **Status:** ACTIVE | **Scope:** 25 posts + 5 O-gates + quarterly audit
 
 ---
 
-## Quick brief
+## Quick Brief
 
-Three gaps identified from content pipeline audit:
+**Production:** Live and stable. 155 blog posts, 209 sitemap URLs, 228/228 tests passing.
 
-1. **Language opportunity** — 7 posts. Language is mentioned in passing across ~90 posts but zero dedicated guides. Language investment is a direct visa lever for Germany (Chancenkarte points), Canada (CRS category draws), Japan (Engineer visa), Korea (E-7/KGSP), Portugal (D3 integration), Spain (nomad integration), Gulf (Arabic advantage). Each post = what exam, what score, what it unlocks, where to study from Nigeria, cost.
+**What's ready NOW (no blockers):** 61-93 hrs
+- 25 Sprint G posts (51-77 hrs)
+- 5 O-Gates (9-14 hrs)
+- Quarterly audit routine (1-2 hrs per quarter)
 
-2. **Work abroad history** — 7 posts. No post covers the documented history of African labour migration corridors. These are high-trust, high-SEO content: Nigeria to UK (NHS/care 1960s-present), Nigeria to Gulf (construction/domestic 1970s-present), Nigeria to Germany (care/Ausbildung 2023+), West Africa to France (Francophone corridor), East Africa to Gulf (Kenya/Ethiopia/Uganda), Africa to China (CSC pipeline), Nigeria to Canada (tech/healthcare 2015-present). Each post = documented history, current state, what changed, what it means for applicants today.
+**What's blocked (owner action):** 3-5 hrs
+- 4 posts (G-B1 to G-B4) — need verification
+- 8 owner actions — need completion
 
-3. **Country depth gaps** — 11 posts. 11 countries have a country audit but zero supporting playbooks or guides. Austria, Czechia, Hungary, Bulgaria, Iceland, Sweden, Luxembourg, Malta, Lithuania, Serbia (full audit), Guyana (work depth).
-
-4. **Platform data enrichment** — not posts. Per-country language opportunity section, work abroad history section and policy updates timeline to be added as structured data in `countries.json` and surfaced on country tool pages. Scoped separately as Sprint G-Data.
-
----
-
-## Phase G-W — Work Abroad Demand Records (data only, no posts)
-
-**Current:** 59 records, 13 countries. WAA wizard cannot match users to 14+ covered countries.
-**Target:** ~120 records, 27 countries.
-
-### G-W1 — Missing countries (priority 7)
-
-| Country | Occupations to add |
-|---|---|
-| FR | Software/IT, Healthcare/nursing, Care work, Engineering |
-| IT | Care work (Pflegekrafte-equivalent), Trades (Decreto Flussi), Healthcare |
-| NO | Skilled worker/engineering, Healthcare, Software/IT |
-| SE | Software/IT, Engineering, Healthcare |
-| FI | Software/IT, Healthcare, Engineering |
-| JP | Engineering/tech, Healthcare, Education |
-| KR | Software/IT (E-7), Manufacturing/trades, Healthcare |
-
-### G-W2 — Missing countries (priority 7)
-
-| Country | Occupations to add |
-|---|---|
-| CH | Software/IT, Engineering, Healthcare |
-| PL | Construction/trades, Manufacturing, Healthcare |
-| ES | Software/IT (nomad), Hospitality, Healthcare |
-| ZA | Critical skills (IT, engineering, healthcare) |
-| KE | Tech/software, Business/finance |
-| RW | Tech/software, Business |
-| MU | Hospitality, Tech, Finance |
-
-### G-W3 — Occupation gaps in existing countries
-
-| Country | Gap |
-|---|---|
-| GB | Teaching/education (Skilled Worker covers teachers) |
-| DE | Agriculture/seasonal worker scheme |
-| CA | SAWP agriculture/seasonal |
-| AE/QA/SA | Semi-skilled Gulf: admin, retail, hospitality (beyond unskilled domestic) |
-
-### Status
-| Phase | Records | Status |
-|---|---|---|
-| G-W1 FR/IT/NO/SE/FI/JP/KR | ~28 | ⬜ Execute |
-| G-W2 CH/PL/ES/ZA/KE/RW/MU | ~21 | ⬜ Execute |
-| G-W3 Occupation gaps | ~12 | ⬜ Execute |
+**Start immediately with:** G-L1 (German language) — 2-3 hrs, highest search volume
 
 ---
 
-## Phase G-L — Language Opportunity (7 posts)
+## 📋 Sprint G — 25 Posts (51-77 hrs total)
 
-**Angle:** Language as a visa strategy tool, not a cultural nicety. Each post covers: which exam, which score threshold, what it unlocks on the visa route, where to study from Nigeria (Goethe-Institut Lagos, Alliance Française Lagos, online options), cost in NGN, timeline to target score.
+All posts have detailed task files. Ready to execute immediately.
 
-| ID | Post | Type | Slug | Country | Visa lever |
-|---|---|---|---|---|---|
-| G-L1 | German Language Strategy for Nigerians 2026 — Goethe, TestDaF and Chancenkarte Points | Guide — Study | `guides/study/german-language-strategy-nigerians-2026.md` | Germany | Chancenkarte +5 pts (B1), Ausbildung requirement (B2), care work (B1) |
-| G-L2 | French Language as a Visa Strategy 2026 — DELF, TEF, TCF and What Each Unlocks | Guide — Study | `guides/study/french-language-visa-strategy-2026.md` | Canada/France | Canada CRS +50 pts (CLB 7), France Campus France, Belgium, Switzerland |
-| G-L3 | Japanese Language for Nigerian Applicants 2026 — JLPT, Engineer Visa and Daily Life | Guide — Study | `guides/study/japanese-language-nigerians-2026.md` | Japan | Engineer visa (N4 preferred), MEXT bonus, daily life N5 |
-| G-L4 | Korean Language for Nigerian Applicants 2026 — TOPIK, E-7 Visa and KGSP Bonus | Guide — Study | `guides/study/korean-language-nigerians-2026.md` | South Korea | E-7 work visa (TOPIK II), KGSP scholarship bonus points |
-| G-L5 | Portuguese Language for African Professionals 2026 — D3, D7 and Long-Term Integration | Guide — Study | `guides/study/portuguese-language-african-professionals-2026.md` | Portugal | D3 integration, D7 renewal, citizenship path (5 yrs) |
-| G-L6 | Spanish Language for African Nomads 2026 — Digital Nomad Visa and Beckham Law Integration | Guide — Study | `guides/study/spanish-language-african-nomads-2026.md` | Spain | Nomad visa renewal, Beckham Law 5-yr path, citizenship (10 yrs) |
-| G-L7 | Arabic Language for Gulf Work 2026 — What It Unlocks in Saudi, UAE and Qatar | Guide — Study | `guides/study/arabic-language-gulf-work-2026.md` | UAE/Saudi/Qatar | Salary premium, supervisor roles, direct hire advantage |
+### G-L — Language Opportunity (7 posts, 14-21 hrs)
+**Task file:** `docs/engineering/SPRINT_G_LANGUAGE_TASK.md`
 
-**Content requirements for all G-L posts:**
-- Exam name, governing body, official website
-- Score tiers and what each unlocks (table format)
-- Where to study from Nigeria: Goethe-Institut Lagos, Alliance Française Lagos, British Council, online (Duolingo, italki, Pimsleur) — cost in NGN, timeline
-- Exam cost in NGN (at current exchange rate, sourced from official exam body)
-- Realistic timeline from zero to target score
-- Evidence gate: language requirement sourced from official visa authority, not language school marketing
+Language as a visa strategy tool. Each post: exam name, score tiers, study options from Nigeria (cost in NGN, timeline), exam cost, evidence sourced from official visa authority.
 
----
-
-## Phase G-H — Work Abroad History (7 posts)
-
-**Angle:** Documented history of African labour migration corridors. Not motivational — factual. Each post covers: when the corridor opened, what drove it, documented scale (ILO/IOM data where available), current state, what changed (policy, demand, rights), what it means for applicants today, red flags from historical exploitation patterns.
-
-| ID | Post | Type | Slug | Corridor |
-|---|---|---|---|---|
-| G-H1 | Nigeria to UK: The NHS and Care Sector Corridor 1960s to 2026 | Guide — Work | `guides/work/nigeria-uk-work-corridor-history-2026.md` | NG → UK |
-| G-H2 | Nigeria to Gulf: Construction, Domestic and Hospitality 1970s to 2026 | Guide — Work | `guides/work/nigeria-gulf-work-corridor-history-2026.md` | NG → UAE/SA/QA |
-| G-H3 | Nigeria to Germany: The Emerging Care and Ausbildung Corridor 2023 to 2026 | Guide — Work | `guides/work/nigeria-germany-work-corridor-history-2026.md` | NG → DE |
-| G-H4 | West Africa to France: The Francophone Labour Corridor Explained | Guide — Work | `guides/work/west-africa-france-work-corridor-history-2026.md` | WA → FR |
-| G-H5 | East Africa to Gulf: Kenya, Ethiopia and Uganda Domestic Worker Corridors 2026 | Guide — Work | `guides/work/east-africa-gulf-work-corridor-history-2026.md` | EA → Gulf |
-| G-H6 | Africa to China: The CSC Student-to-Work Pipeline 2026 | Guide — Work | `guides/work/africa-china-csc-pipeline-history-2026.md` | AF → CN |
-| G-H7 | Nigeria to Canada: The Tech and Healthcare Corridor 2015 to 2026 | Guide — Work | `guides/work/nigeria-canada-work-corridor-history-2026.md` | NG → CA |
-
-**Content requirements for all G-H posts:**
-- Timeline: when corridor opened, key policy milestones, current state
-- Scale: ILO/IOM/official data where available — no invented figures
-- What drove it: demand side (labour shortage, bilateral agreement, employer recruitment) and supply side (economic conditions, diaspora networks)
-- Current rights framework: what protections exist, what gaps remain
-- Red flags from historical exploitation: documented patterns, not anecdote
-- What it means today: current visa route, current demand, current risks
-- Evidence gate: all historical claims sourced (ILO, IOM, bilateral agreement text, official statistics)
-
----
-
-## Phase G-D — Country Depth Gaps (11 posts)
-
-Countries with audit but zero supporting playbooks or guides.
-
-| ID | Post | Type | Slug | Gap |
-|---|---|---|---|---|
-| G-D1 | Austria Red-White-Red Card 2026 — The 55-Point Work Visa Playbook | Professional Playbook | `playbooks/professional/austria-rwr-card-2026.md` | Work depth |
-| G-D2 | Czechia Employee Card 2026 — Work Permit Playbook for African Professionals | Professional Playbook | `playbooks/professional/czechia-employee-card-2026.md` | Work depth |
-| G-D3 | Hungary Stipendium Hungaricum 2026 — Full Scholarship Guide for African Students | Student Playbook | `playbooks/student/hungary-stipendium-hungaricum-2026.md` | Study depth |
-| G-D4 | Bulgaria Study Visa 2026 — Schengen Access, Low Tuition and What to Verify | Student Playbook | `playbooks/student/bulgaria-study-playbook-2026.md` | Study depth |
-| G-D5 | Iceland Work Permit 2026 — Skilled Worker Route for African Professionals | Professional Playbook | `playbooks/professional/iceland-work-permit-2026.md` | Work depth |
-| G-D6 | Sweden Work Permit 2026 — The Employer-Driven Route for African Professionals | Professional Playbook | `playbooks/professional/sweden-work-permit-2026.md` | Work depth |
-| G-D7 | Luxembourg Work Authorisation 2026 — EU Blue Card and Salaried Worker Routes | Professional Playbook | `playbooks/professional/luxembourg-work-authorisation-2026.md` | Work depth |
-| G-D8 | Malta Single Permit 2026 — Work and Residence for African Professionals | Professional Playbook | `playbooks/professional/malta-single-permit-2026.md` | Work depth |
-| G-D9 | Lithuania EU Blue Card 2026 — EUR 19,572 Threshold and What It Leads To | Professional Playbook | `playbooks/professional/lithuania-eu-blue-card-2026.md` | Work depth |
-| G-D10 | Serbia Work Visa 2026 — Full Country Audit: Permit, EU Candidate Status, Reality Check | Country Audit | `country-audits/serbia/serbia-visa-from-nigeria-2026-full.md` | Full audit |
-| G-D11 | Guyana Work Visa 2026 — Beyond the Freelance Permit: Skilled Worker Routes | Professional Playbook | `playbooks/professional/guyana-work-visa-2026.md` | Work depth |
-
----
-
-## Blocked posts (owner action required before writing)
-
-| ID | Post | Blocker | Action |
+| Priority | ID | Post | Effort |
 |---|---|---|---|
-| G-B1 | Indonesia Visa from Nigeria 2026 | No primary source research | Verify at imigrasi.go.id — 1-2 hrs research |
-| G-B2 | Paraguay SUACE Investor Pass Deep-Dive | USD 70k threshold unverified | Needs immigration lawyer confirmation |
-| G-B3 | Australia Working Holiday — eligibility | Nigerian eligibility unverified | Verify at immi.homeaffairs.gov.au |
-| G-B4 | Ireland Working Holiday — eligibility | Nigerian eligibility unverified | Verify at irishimmigration.ie |
+| 1 | G-L1 | German Language Strategy for Nigerians 2026 | 2-3 hrs |
+| 2 | G-L2 | French Language as a Visa Strategy 2026 | 2-3 hrs |
+| 3 | G-L3 | Japanese Language for Nigerian Applicants 2026 | 2-3 hrs |
+| 4 | G-L4 | Korean Language for Nigerian Applicants 2026 | 2-3 hrs |
+| 5 | G-L5 | Portuguese Language for African Professionals 2026 | 2-3 hrs |
+| 6 | G-L6 | Spanish Language for African Nomads 2026 | 2-3 hrs |
+| 7 | G-L7 | Arabic Language for Gulf Work 2026 | 2-3 hrs |
+
+**Visa levers:** Chancenkarte +5 pts (German), Canada CRS +50 pts (French), Engineer visa (Japanese), E-7 work visa (Korean), D3 integration (Portuguese), nomad renewal (Spanish), salary premium (Arabic)
 
 ---
 
-## Sprint G-Data — Platform data enrichment (not posts)
+### G-H — Work Abroad History (7 posts, 14-21 hrs)
+**Task file:** `docs/engineering/SPRINT_G_HISTORY_TASK.md`
 
-Add to `countries.json` for each country, surfaced on country tool pages:
+Documented history of African labour migration corridors. Each post: timeline, scale (ILO/IOM data), demand/supply drivers, current rights framework, red flags from exploitation, what it means today.
 
-```json
-"languageOpportunity": {
-  "language": "German",
-  "exam": "Goethe-Institut / TestDaF / DSH",
-  "visaLever": "Chancenkarte +5 pts at B1, Ausbildung requires B2",
-  "studyFromNigeria": "Goethe-Institut Lagos, online via Goethe.de",
-  "examCostNGN": "approx NGN 85,000 (Goethe B1, 2026)",
-  "timelineMonths": "6-12 months A0 to B1",
-  "sourceUrl": "https://www.make-it-in-germany.com/en/visa-residence/types/opportunity-card"
-},
-"workAbroadHistory": {
-  "corridorOpenedYear": 1960,
-  "peakPeriod": "1970s-1990s (NHS recruitment drives)",
-  "currentState": "Active — Skilled Worker visa, Global Talent visa",
-  "documentedScale": "ILO bilateral labour agreement data",
-  "keyPolicyMilestone": "2024: GBP 38,700 salary threshold increase",
-  "sourceUrl": "https://www.ilo.org/..."
-},
-"policyTimeline": [
-  { "date": "2024-04", "event": "Salary threshold raised to GBP 38,700", "source": "UKVI" },
-  { "date": "2026-01", "event": "Graduate visa under review", "source": "UKVI" }
-]
+| Priority | ID | Post | Effort |
+|---|---|---|---|
+| 1 | G-H1 | Nigeria to UK: The NHS and Care Sector Corridor 1960s to 2026 | 2-3 hrs |
+| 2 | G-H2 | Nigeria to Gulf: Construction, Domestic and Hospitality 1970s to 2026 | 2-3 hrs |
+| 3 | G-H7 | Nigeria to Canada: The Tech and Healthcare Corridor 2015 to 2026 | 2-3 hrs |
+| 4 | G-H3 | Nigeria to Germany: The Emerging Care and Ausbildung Corridor 2023 to 2026 | 2-3 hrs |
+| 5 | G-H4 | West Africa to France: The Francophone Labour Corridor Explained | 2-3 hrs |
+| 6 | G-H5 | East Africa to Gulf: Kenya, Ethiopia and Uganda Domestic Worker Corridors 2026 | 2-3 hrs |
+| 7 | G-H6 | Africa to China: The CSC Student-to-Work Pipeline 2026 | 2-3 hrs |
+
+**Corridors:** UK (NHS/care), Gulf (construction/domestic), Germany (care/Ausbildung), France (Francophone), East Africa (domestic), China (CSC), Canada (tech/healthcare)
+
+---
+
+### G-D — Country Depth Gaps (11 posts, 22-33 hrs)
+**Task file:** `docs/engineering/SPRINT_G_DEPTH_TASK.md`
+
+Countries with audit but zero supporting playbooks or guides. Same standard as existing playbooks — official source, dated, evidence status declared.
+
+| Priority | ID | Post | Type | Effort |
+|---|---|---|---|---|
+| 1 | G-D1 | Austria Red-White-Red Card 2026 | Playbook | 2-3 hrs |
+| 2 | G-D6 | Sweden Work Permit 2026 | Playbook | 2-3 hrs |
+| 3 | G-D9 | Lithuania EU Blue Card 2026 | Playbook | 2-3 hrs |
+| 4 | G-D3 | Hungary Stipendium Hungaricum 2026 | Playbook | 2-3 hrs |
+| 5 | G-D2 | Czechia Employee Card 2026 | Playbook | 2-3 hrs |
+| 6 | G-D5 | Iceland Work Permit 2026 | Playbook | 2-3 hrs |
+| 7 | G-D7 | Luxembourg Work Authorisation 2026 | Playbook | 2-3 hrs |
+| 8 | G-D8 | Malta Single Permit 2026 | Playbook | 2-3 hrs |
+| 9 | G-D4 | Bulgaria Study Visa 2026 | Playbook | 2-3 hrs |
+| 10 | G-D10 | Serbia Work Visa 2026 — Full Audit | Audit | 2-3 hrs |
+| 11 | G-D11 | Guyana Work Visa 2026 | Playbook | 2-3 hrs |
+
+**Countries:** Austria, Czechia, Hungary, Bulgaria, Iceland, Sweden, Luxembourg, Malta, Lithuania, Serbia, Guyana
+
+---
+
+### G-Data — Platform Enrichment (0 posts, 1-2 hrs)
+**Task file:** `docs/engineering/SPRINT_G_DATA_TASK.md`
+
+Add to `src/data/countries.json` for all 35 countries:
+- `languageOpportunity` — language as visa lever (exam, cost, timeline, study options)
+- `workAbroadHistory` — labour corridor history (opened year, peak period, current state, scale, key milestone)
+- `policyTimeline` — policy changes (date, event, source)
+
+**Priority order:**
+1. **Priority 1 (10 countries):** Germany, Canada, UK, Ireland, UAE, Australia, France, Italy, Portugal, Netherlands
+2. **Priority 2 (10 countries):** Spain, Japan, South Korea, Singapore, Saudi Arabia, Qatar, USA, New Zealand, Switzerland, Norway
+3. **Priority 3 (15 countries):** Austria, Poland, Czechia, Hungary, Bulgaria, Croatia, Romania, Lithuania, Luxembourg, Malta, Finland, Sweden, Iceland, Serbia, China
+
+---
+
+## 🔧 Overhaul Programme — 5 O-Gates (9-14 hrs total)
+
+All gates have detailed execution specs. Execute in order.
+
+**Task file:** `docs/engineering/OVERHAUL_O_GATES_TASKFILE.md`
+
+| Priority | Gate | Scope | Effort |
+|---|---|---|---|
+| 1 | O3 | Canonical Counts — Generate from Eleventy collection, update README.md and PHASE_STATUS.md | 2-3 hrs |
+| 2 | O10 | Article Metadata — Standardize source display and review metadata | 1-2 hrs |
+| 3 | O8 | Country Profiles — Audit routes, redesign template, test on 5 countries | 3-4 hrs |
+| 4 | O9 | Work Abroad Agent — Separate demand/vacancy/sponsorship, update schema and matching logic | 2-3 hrs |
+| 5 | O11 | Documentation & Release — Update docs index, create verification checklist, post-deploy verification | 1-2 hrs |
+
+---
+
+## 📅 Quarterly Audit Routine
+
+**Task file:** `docs/engineering/QUARTERLY_FRESHNESS_AUDIT_ROUTINE.md`
+
+**Next audit due:** 2027-03-01 (15 records to re-verify: DE, FR, NO, LU, PT, ES)
+
+**Scripts:**
+- `npm run evidence:freshness` — generates audit report
+- `node scripts/check-stale-pathways.js` — checks for stale records
+
+**Automation:** GitHub Actions (automatic) or manual calendar reminders
+
+---
+
+## ⏳ Blocked Tasks (Owner Action Required)
+
+### 4 Blocked Posts (G-B series, 3-5 hrs)
+
+| ID | Post | Blocker | Action | Effort |
+|---|---|---|---|---|
+| G-B1 | Indonesia Visa from Nigeria 2026 | No primary source | Verify at imigrasi.go.id | 1-2 hrs |
+| G-B2 | Paraguay SUACE Investor Pass Deep-Dive | USD 70k threshold unverified | Immigration lawyer confirmation | 1-2 hrs |
+| G-B3 | Australia Working Holiday — eligibility | Nigerian eligibility unverified | Verify at immi.homeaffairs.gov.au | 30 min |
+| G-B4 | Ireland Working Holiday — eligibility | Nigerian eligibility unverified | Verify at irishimmigration.ie | 30 min |
+
+**Status:** Cannot start until owner completes verification
+
+---
+
+### 8 Owner Actions (4-8 hrs)
+
+| # | Action | Effort | Status | Unlocks |
+|---|---|---|---|---|
+| 1 | Deploy site | 5 min | ✅ DONE | All 155 posts live |
+| 2 | OG image | 20 min | ✅ DONE | Social share cards |
+| 3 | WAA: Resend + Worker | 20 min | ⏳ Pending | Email lead delivery |
+| 4 | WAA: First agent | 1-2 hrs | ⏳ Pending | WAA fully live |
+| 5 | Working-holiday verification | 1 hr | ⏳ Pending | Removes 3 correction banners |
+| 6 | ARIA audit | 30 min | ⏳ Pending | Accessibility gate |
+| 7 | Mailchimp URL | 10 min | ⏳ Pending | Email capture live |
+| 8 | Country source sign-off | 1-2 hrs | ⏳ Pending | Phase 1 complete |
+| 9 | Legal review | Solicitor | ⏳ Pending | Affiliate + lead revenue |
+| 10 | AdSense baseline | 5 min | ⏳ Pending | Phase 5 reconciliation |
+
+**See:** `docs/project/OWNER_ACTIONS.md` for step-by-step instructions
+
+---
+
+## 📊 Execution Timeline
+
+### Week 1 (2026-12-04 to 2026-12-10) — 8-12 hrs
+```
+G-L1 German language        2-3 hrs  ← START HERE
+G-H1 Nigeria→UK history     2-3 hrs
+G-D1 Austria RWR            2-3 hrs
+O3 Canonical Counts         2-3 hrs
 ```
 
-**Countries to enrich first (highest traffic):** Germany, Canada, UK, Ireland, UAE, Australia, France, Italy, Portugal, Netherlands.
-
----
-
-## Post count summary
-
-| Phase | Posts | Status |
-|---|---|---|
-| G-L Language opportunity | 7 | Not started |
-| G-H Work abroad history | 7 | Not started |
-| G-D Country depth gaps | 11 | Not started |
-| G-B Blocked (owner action) | 4 | Blocked |
-| G-Data Platform enrichment | 0 posts (data only) | Not started |
-| **Total new posts** | **25** | |
-| **Current live** | **155** | |
-| **Target on completion** | **180** | |
-
----
-
-## Evidence requirements (all G-series posts)
-
-- Language exam requirements: sourced from official visa authority (not language school)
-- History corridor data: ILO, IOM, bilateral agreement text, official statistics
-- Country depth: same standard as existing playbooks — official source, dated, evidence status declared
-- No approval rates, no invented salary figures, no guarantee language
-
----
-
-## Priority order
-
-1. G-L1 (German language) — highest search volume, direct Chancenkarte lever
-2. G-L2 (French language) — Canada CRS angle, existing post to cross-link
-3. G-H1 (Nigeria to UK history) — highest diaspora interest
-4. G-H2 (Nigeria to Gulf history) — highest volume corridor
-5. G-D1 (Austria RWR playbook) — audit exists, high demand
-6. G-D6 (Sweden work permit) — audit exists, Nordic interest
-7. G-D9 (Lithuania EU Blue Card) — lowest cost EU entry point
-8. G-H7 (Nigeria to Canada history) — tech corridor, high intent
-9. G-D3 (Hungary Stipendium) — scholarship angle, student segment
-10. G-L3 (Japanese language) — MEXT/Engineer visa cross-link
-
----
-
-## Freshness audit due
-
-15 evidence records extended to 2027-03-01 (O2 gate). Run before that date:
-```bash
-npm run evidence:freshness
-node scripts/check-stale-pathways.js
+### Week 2 (2026-12-11 to 2026-12-17) — 12-18 hrs
 ```
-Countries: DE, FR, NO, LU, PT, ES (see CONTENT_PIPELINE.md for full list).
+G-L2, G-L3 (French, Japanese)       4-6 hrs
+G-H2, G-H7 (Gulf, Canada history)   4-6 hrs
+G-D6, G-D9 (Sweden, Lithuania)      4-6 hrs
+O10 Article Metadata                1-2 hrs
+```
+
+### Week 3 (2026-12-18 to 2026-12-24) — 20-30 hrs
+```
+G-L4, G-L5, G-L6, G-L7 (remaining languages)  8-12 hrs
+G-H3, G-H4, G-H5, G-H6 (remaining history)    8-12 hrs
+G-D2-D5, G-D7-D8, G-D10-D11 (remaining depth) 16-24 hrs
+O8 Country Profiles                           3-4 hrs
+```
+
+### Week 4 (2026-12-25 to 2026-12-31) — 8-12 hrs
+```
+G-Data Platform enrichment (35 countries)     1-2 hrs
+O9 Work Abroad Agent                          2-3 hrs
+O11 Documentation & Release                   1-2 hrs
+Buffer for testing/fixes                      4-8 hrs
+```
+
+**Total effort:** ~48-72 hrs (Sprint G + O-Gates)
+
+---
+
+## ✅ Execution Checklist
+
+### For each Sprint G post:
+- [ ] Read task file for detailed specs
+- [ ] Gather evidence from official sources
+- [ ] Write post (2-3 hrs)
+- [ ] Add frontmatter (evidenceStatus, sourceAuthority, lastFactChecked, reviewAfter)
+- [ ] Add watermark hybrid block
+- [ ] Add related content links
+- [ ] Run tests: `npm test`
+- [ ] Build: `npm run build`
+- [ ] Verify sitemap updated
+- [ ] Commit: `feat(blog): G-[L/H/D][N] [post title]`
+
+### For each O-Gate:
+- [ ] Read O-Gates taskfile for detailed specs
+- [ ] Complete all tasks for the gate
+- [ ] Run tests: `npm test`
+- [ ] Build: `npm run build`
+- [ ] Verify no regressions
+- [ ] Update PHASE_STATUS.md with gate completion status
+- [ ] Commit: `fix(o-gate): O[N] [gate name]`
+
+### For G-Data enrichment:
+- [ ] Add languageOpportunity object (sourced from G-L posts)
+- [ ] Add workAbroadHistory object (sourced from G-H posts)
+- [ ] Add policyTimeline array (sourced from official sources)
+- [ ] Validate JSON: `npm run validate:data`
+- [ ] Build: `npm run build`
+- [ ] Verify country pages display new data
+- [ ] Commit: `feat(data): G-Data enrichment — [Priority level] ([N] countries)`
+
+---
+
+## 📈 Success Metrics
+
+| Metric | Current | Target | Status |
+|---|---|---|---|
+| Blog posts | 155 | 180 | ⏳ +25 queued |
+| Countries | 35 | 35 | ✅ Complete |
+| Pathways | 75 | 75 | ✅ Complete |
+| Evidence records | 226+ | 226+ | ✅ Complete |
+| O-gates complete | 7/11 | 11/11 | ⏳ +5 pending |
+| Test suites | 19/19 | 19/19 | ✅ PASS |
+| Tests | 228/228 | 228/228 | ✅ PASS |
+
+---
+
+## 🔗 Documentation
+
+### Task Files (Detailed Specs)
+- [SPRINT_G_LANGUAGE_TASK.md](../engineering/SPRINT_G_LANGUAGE_TASK.md) — G-L1 to G-L7
+- [SPRINT_G_HISTORY_TASK.md](../engineering/SPRINT_G_HISTORY_TASK.md) — G-H1 to G-H7
+- [SPRINT_G_DEPTH_TASK.md](../engineering/SPRINT_G_DEPTH_TASK.md) — G-D1 to G-D11
+- [SPRINT_G_DATA_TASK.md](../engineering/SPRINT_G_DATA_TASK.md) — G-Data enrichment
+- [OVERHAUL_O_GATES_TASKFILE.md](../engineering/OVERHAUL_O_GATES_TASKFILE.md) — O3, O8, O9, O10, O11
+- [QUARTERLY_FRESHNESS_AUDIT_ROUTINE.md](../engineering/QUARTERLY_FRESHNESS_AUDIT_ROUTINE.md) — Audit schedule
+
+### Quick Reference
+- [QUICK_REFERENCE_READY_NOW_VS_BLOCKED.md](../QUICK_REFERENCE_READY_NOW_VS_BLOCKED.md) — One-page reference
+
+### Context
+- [OWNER_ACTIONS.md](OWNER_ACTIONS.md) — Owner-gated actions
+- [PHASE_STATUS.md](PHASE_STATUS.md) — Phase completion and O-gate status
+- [CONTENT_PIPELINE.md](CONTENT_PIPELINE.md) — Blog inventory and coverage gaps
+
+---
+
+## 🎯 Next Steps
+
+### Immediate (This week)
+1. Read `docs/QUICK_REFERENCE_READY_NOW_VS_BLOCKED.md` (5 min)
+2. Start with **G-L1** (German language) (2-3 hrs)
+3. Execute **G-H1** (Nigeria→UK history) (2-3 hrs)
+4. Execute **G-D1** (Austria RWR) (2-3 hrs)
+5. Execute **O3** (Canonical Counts) (2-3 hrs)
+
+### Short-term (Next 2 weeks)
+1. Complete remaining G-L posts (G-L2 to G-L7) (12-18 hrs)
+2. Complete remaining G-H posts (G-H2 to G-H6) (12-18 hrs)
+3. Execute **O10** (Article Metadata) (1-2 hrs)
+
+### Medium-term (Next 4 weeks)
+1. Complete remaining G-D posts (G-D2 to G-D11) (20-30 hrs)
+2. Execute **O8** (Country Profiles) (3-4 hrs)
+3. Execute **O9** (Work Abroad Agent) (2-3 hrs)
+4. Execute **O11** (Documentation & Release) (1-2 hrs)
+
+### Long-term (Next 8 weeks)
+1. Execute **G-Data** (Platform enrichment) (1-2 hrs)
+2. **Quarterly audit** (2027-03-01) (1-2 hrs)
+3. Execute owner actions (8 pending) (4-8 hrs)
+
+---
+
+## 📌 Key Reminders
+
+- **No blockers:** All 25 Sprint G posts and 5 O-gates can be executed immediately
+- **Evidence gate:** All posts must be sourced from official sources (government, ILO, IOM, official visa authority)
+- **No invented figures:** No approval rates, no invented salary figures, no guarantee language
+- **Frontmatter required:** All posts must have evidenceStatus, sourceAuthority, lastFactChecked, reviewAfter
+- **Tests must pass:** `npm test` must pass before committing
+- **Build must pass:** `npm run build` must pass before deploying
+- **Quarterly audit:** Set calendar reminder for 2027-03-01 (15 records to re-verify)
+
+---
+
+**Status:** ✅ Ready to execute  
+**Total effort:** ~48-72 hrs (Sprint G + O-Gates) + ~4-8 hrs (owner actions)  
+**Next review:** 2026-12-11 (after Week 1)  
+**Freshness audit due:** 2027-03-01

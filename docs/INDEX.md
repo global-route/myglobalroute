@@ -1,17 +1,26 @@
 # MyPathway2Global — Documentation Index
 
-> **Updated:** 2026-11-25  
+> **Updated:** 2026-12-04  
 > **Purpose:** Canonical map for public project documentation. Keep one current source of truth per topic; dated or superseded execution notes belong in `archive/`.
+
+## Current Status (2026-12-04)
+
+**Production:** Live and stable. 155 blog posts, 209 sitemap URLs, 228/228 tests passing.  
+**Sprint:** Sprint G active (25 posts queued: 7 language, 7 work history, 11 country depth).  
+**O-gates:** 7/11 complete (O0, O1, O4, O5, O7 PASS; O2, O6, O10, O11 partial; O3, O8, O9 pending).  
+**Owner actions:** 2/10 complete (deploy, OG image); 8 pending (WAA, verification, audit, sign-off, legal).  
+**Freshness audit due:** 2027-03-01 (15 evidence records to re-verify).
 
 ## Start here
 
 | Need | Canonical document |
 |---|---|
-| Current sprint, priorities and blockers | [Active Sprint](project/ACTIVE_SPRINT.md) |
-| Owner-side actions and external dependencies | [Owner Actions](OWNER_ACTIONS.md) |
-| Phase status, open gates, Phase 6 roadmap | [Phase Status](project/PHASE_STATUS.md) |
-| Blog post inventory and content gaps | [Content Pipeline](project/CONTENT_PIPELINE.md) |
-| Release evidence / deployment state | [Phase Status](project/PHASE_STATUS.md) — production live, 147 posts, 201 sitemap URLs |
+| **Documentation audit & status** | [Documentation Audit 2026-12-04](DOCUMENTATION_AUDIT_2026_12_04.md) — what exists, what's missing, recommendations |
+| Current sprint, priorities and blockers | [Active Sprint](project/ACTIVE_SPRINT.md) — Sprint G (25 posts queued) |
+| Owner-side actions and external dependencies | [Owner Actions](OWNER_ACTIONS.md) — 2/10 complete, 8 pending |
+| Phase status, open gates, Phase 6 roadmap | [Phase Status](project/PHASE_STATUS.md) — 7/11 O-gates complete, production live |
+| Blog post inventory and content gaps | [Content Pipeline](project/CONTENT_PIPELINE.md) — 155 live, 25 queued, all 35 countries covered |
+| Release evidence / deployment state | [Phase Status](project/PHASE_STATUS.md) — production live, 155 posts, 209 sitemap URLs, 228/228 tests PASS |
 | UI redesign findings | [UI/UX Audit & Classic Design Roadmap](product/UI_UX_AUDIT_AND_CLASSIC_DESIGN_ROADMAP.md) |
 | Product corrections and future expansion | [Product Improvement & Implementation Blueprint](product/MYPATHWAY2GLOBAL_PRODUCT_IMPROVEMENT_IMPLEMENTATION_BLUEPRINT.md) |
 | Full assessment and correction register | [Overhaul Assessment](overhaul.md) |
@@ -27,7 +36,7 @@
 
 - [Phase Status](project/PHASE_STATUS.md) — phase completion, open gates, Phase 6 roadmap, product north star. **Canonical source of truth.**
 - [Active Sprint](project/ACTIVE_SPRINT.md) — current priorities, owner actions, Phase C/D/E content sprint queue.
-- [Content Pipeline](project/CONTENT_PIPELINE.md) — 147 live posts, coverage gap analysis, Phase C/D/E plan (22 posts), coverage map for all 35 countries.
+- [Content Pipeline](project/CONTENT_PIPELINE.md) — 155 live posts, coverage gap analysis, Phase C/D/E plan (22 posts), coverage map for all 35 countries.
 - [Owner Actions](OWNER_ACTIONS.md) — owner-managed actions with step-by-step instructions.
 - [Archive](archive/) — historical/superseded planning and execution records. Not current status.
 
