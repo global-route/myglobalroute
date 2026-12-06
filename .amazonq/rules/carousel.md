@@ -38,7 +38,7 @@ At 340px, the full first two headline lines are visible with the wordmark and ca
 
 1. `height` on `.fi-card-img` must always be a fixed px value (320px). Never `auto`, never `%`, never `aspect-ratio` alone.
 2. `object-fit` must always be `cover`. Never `fill` (distorts), never `contain` (leaves gaps), never `none`.
-3. `object-position` must always be `top`. Without it, `cover` defaults to `center` — cropping the headline off the generated 1200×630 images.
+3. `object-position` must always be `top left`. `top` alone defaults horizontal to `center` — cropping left-side text on mobile.
 4. Never add `aspect-ratio` to `.fi-card-img` — it overrides fixed height on some browsers.
 5. Slides 1–3 must have `loading="eager"`. Slides 4+ use `loading="lazy"`.
 6. Never add `height` or `width` HTML attributes to `.fi-card-img` elements — they fight the CSS fixed height.
