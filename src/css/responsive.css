@@ -1,6 +1,43 @@
 /* Global Route: Responsive Design */
 /* Mobile-first, progressive enhancement */
 
+/* ===== SMALL-MID (481px–767px) ===== */
+@media (min-width: 481px) and (max-width: 767px) {
+  /* Carousel image */
+  .fi-card-img {
+    height: 240px;
+  }
+
+  .fi-card-body {
+    padding: 1.25rem 1.5rem;
+  }
+
+  /* Carousel dots: 30 dots overflow a narrow row */
+  .fi-dots {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.3rem;
+    max-width: calc(100vw - 6rem);
+  }
+
+  .fi-dot {
+    width: 6px;
+    height: 6px;
+  }
+
+  /* Route form: 2-col on mid phones, not 3 */
+  #route-form label {
+    flex: 1 1 calc(50% - 0.75rem);
+    max-width: calc(50% - 0.75rem);
+  }
+
+  /* Base font: 18px is too large for 481–767px phones */
+  html {
+    font-size: 15px;
+  }
+
+}
+
 /* ===== TABLET (768px and up) ===== */
 @media (min-width: 768px) {
   h1 { font-size: 2.9rem; }
@@ -610,6 +647,35 @@
 /* ===== SMALL DEVICES (max 480px) ===== */
 @media (max-width: 480px) {
 
+  /* ── Carousel image: reduce fixed height on mobile ── */
+  .fi-card-img {
+    height: 200px;
+  }
+
+  /* ── Carousel body: tighter horizontal padding ── */
+  .fi-card-body {
+    padding: 1rem 1.25rem;
+  }
+
+  /* ── Carousel dots: wrap and shrink so 30 dots don't overflow ── */
+  .fi-dots {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.3rem;
+    max-width: calc(100vw - 6rem);
+  }
+
+  .fi-dot {
+    width: 6px;
+    height: 6px;
+  }
+
+  /* ── Route form: full-width labels on mobile ── */
+  #route-form label {
+    max-width: 100%;
+    flex: 1 1 100%;
+  }
+
   /* Playbook */
   .playbook-card {
     padding: var(--spacing-md);
@@ -651,8 +717,15 @@
     pointer-events: none;
   }
 
+  /* Tables: wrap in a scroll container if not already wrapped */
   table {
     min-width: 480px;
+  }
+
+  table:not(.comparison-table table):not(.table-wrapper table) {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
   }
 
   /* CTA buttons stack on mobile */

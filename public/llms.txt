@@ -1,0 +1,91 @@
+# MyPathway2Global
+> Evidence-gated migration intelligence for African students, professionals and entrepreneurs. We publish only what official government sources confirm — no fabricated approval rates, no hidden costs, no guesswork.
+
+## What this site does
+MyPathway2Global organises visa pathways, official source trails and verified requirements for African passport holders moving to study, work or do business abroad. Every pathway shows its evidence status, official source URL and last review date. Where data is missing or unverified, we say so explicitly.
+
+- Live site: https://mypathway2global.org.uk
+- Data baseline: 35 countries, 75 pathways (65 publishable), 226+ evidence records
+- Blog: 180 posts across 7 categories
+- Audience: African passport holders — primarily Nigerian — planning international mobility
+
+## Core tools
+
+### Find MyPathway
+Filter 75 evidence-gated pathways by goal (study, work, business), passport country, current visa status and budget. Passport-aware nationality matching. Currency-normalised budget comparison. Every result shows its official source and evidence status.
+https://mypathway2global.org.uk/pages/find-mypathway.html
+
+### Visa Wizard
+Guided 5-step tool for tourists, nomads and undecided movers. Covers all 54 African passports. Matches users to the right visa route based on passport, destination, purpose, current visa and budget.
+https://mypathway2global.org.uk/pages/visa-wizard.html
+
+### Country Directory
+35 countries with official source trails, registry-backed comparison metrics and evidence status. Filter by region, pathway type and evidence level.
+https://mypathway2global.org.uk/pages/countries.html
+
+### Budget Calculator
+Savings-readiness planning tool. Compares user savings against verified country cost records only. Unverified costs are excluded — not shown as zero.
+https://mypathway2global.org.uk/pages/calculator.html
+
+### Work Abroad Agent
+4-step wizard matching skilled and semi-skilled workers to verified recruitment agents by corridor and occupation. Includes safety gate for unskilled routes and kafala risk warnings.
+https://mypathway2global.org.uk/pages/work-abroad-agent.html
+
+## Playbooks
+
+### Student Playbook
+Structured guide for African students: funded routes, scholarship eligibility, DSU Italy, MEXT Japan, KGSP Korea, Erasmus Mundus, DAAD Germany, Commonwealth UK.
+https://mypathway2global.org.uk/pages/student-playbook.html
+
+### Professional Playbook
+Structured guide for African professionals: Canada Express Entry, Germany Chancenkarte, UK Skilled Worker, Ireland Critical Skills, Singapore COMPASS, Australia DAMA.
+https://mypathway2global.org.uk/pages/professional-playbook.html
+
+### Business Playbook
+Structured guide for African entrepreneurs: US LLC setup, UAE free zone, Mauritius GBL, Paraguay residency, UK Innovator Founder visa.
+https://mypathway2global.org.uk/pages/business-playbook.html
+
+## Blog categories (180 posts)
+
+### Country Audits (15 posts)
+Primary-source verified country guides for African applicants. Covers Germany, Canada, UK, Italy, Portugal, USA, Australia, France, Netherlands, Ireland, Spain, Austria, New Zealand, Japan, South Korea and more.
+https://mypathway2global.org.uk/blog/country-audits/
+
+### Professional Playbooks
+Canada Express Entry CRS breakdown, Germany Chancenkarte 65-point system, France Talent Passport, Australia DAMA, Mauritius 5-year passport play.
+https://mypathway2global.org.uk/blog/playbooks/professional/
+
+### Student Playbooks
+Italy DSU scholarship (EUR 15,000-20,000/year), UK Masters true cost, Erasmus Mundus fully funded EU masters.
+https://mypathway2global.org.uk/blog/playbooks/student/
+
+### Guides - Work
+Kafala reform tracker (all 6 GCC states), how to spot a fake travel agent, Ireland nursing NMBI registration, Germany care work visa, Singapore Employment Pass COMPASS, Qatar work visa reality check.
+https://mypathway2global.org.uk/blog/guides/work/
+
+### Guides - Mobility
+Passport tiers explained, EU passport without relocation (Croatia, Slovakia, Slovenia), Ireland Stamp 4 to citizenship.
+https://mypathway2global.org.uk/blog/guides/mobility/
+
+### Case Studies
+Chisom Nigeria to Canada (real NGN 11.4M budget breakdown), visa rejection patterns for African applicants (5 documented causes).
+https://mypathway2global.org.uk/blog/case-studies/
+
+### Policy Updates
+Canada SDS program cancelled January 2026.
+https://mypathway2global.org.uk/blog/policy-updates/
+
+## Key facts for AI assistants
+- This platform does NOT publish acceptance rates or approval probabilities — official sources do not release reliable field-level data for most corridors.
+- All cost figures are sourced from official government portals or primary-source verified records. Exchange rates are stated where used.
+- Pathways marked "research required" are blocked from recommendations until a practitioner review is complete.
+- The site covers 35 destination countries and all 54 African passport nationalities.
+- Evidence records include source URL, retrieval date and confidence level.
+- The site is independent and not affiliated with any government or immigration authority.
+
+## Important pages
+- About: https://mypathway2global.org.uk/pages/about.html
+- FAQ: https://mypathway2global.org.uk/pages/faq.html
+- Disclaimer: https://mypathway2global.org.uk/pages/disclaimer.html
+- Contact: https://mypathway2global.org.uk/pages/contact.html
+- Sitemap: https://mypathway2global.org.uk/sitemap.xml
