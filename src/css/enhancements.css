@@ -1845,7 +1845,7 @@ p a:hover, li a:hover, td a:hover {
 }
 
 /* ── Featured Intelligence Carousel ─────────────────────────────────────────── */
-.featured-intelligence { padding: 3rem 1rem; }
+.featured-intelligence { padding: 3rem 0; }
 .featured-intelligence h2 { margin-bottom: 0.25rem; }
 
 .fi-carousel {
