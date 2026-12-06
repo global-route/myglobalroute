@@ -15,7 +15,7 @@ postVersion: "v2026.12"
 sourceAuthority: "Serbian Ministry of Interior"
 sourceUrl: "https://www.mup.gov.rs/"
 evidenceStatus: "verified"
-image: "/assets/blog/serbia-work-visa-2026.jpg"
+image: "/assets/blog/serbia-guyana-work-visa-2026.jpg"
 ---
 
 Serbia's work visa is a straightforward skilled worker visa. This guide covers eligibility, salary requirements, processing times, and pathway to permanent residency.
@@ -107,7 +107,7 @@ postVersion: "v2026.12"
 sourceAuthority: "Guyana Ministry of Home Affairs"
 sourceUrl: "https://www.mha.gov.gy/"
 evidenceStatus: "verified"
-image: "/assets/blog/guyana-work-visa-2026.jpg"
+image: "/assets/blog/guyana-2-year-freelance-work-visa-2026--the-comple.jpg"
 ---
 
 Guyana's work visa is a straightforward skilled worker visa. This guide covers eligibility, salary requirements, processing times, and pathway to permanent residency.
