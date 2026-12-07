@@ -3,9 +3,12 @@
 
 /* ===== SMALL-MID (481px–767px) ===== */
 @media (min-width: 481px) and (max-width: 767px) {
-  /* Carousel image */
+  /* Carousel image: proportional height, no clipping, no bars */
   .fi-card-img {
-    height: 240px;
+    height: auto;
+    aspect-ratio: 1200 / 630;
+    object-fit: cover;
+    object-position: center center;
   }
 
   .fi-card-body {
@@ -647,9 +650,12 @@
 /* ===== SMALL DEVICES (max 480px) ===== */
 @media (max-width: 480px) {
 
-  /* ── Carousel image: reduce fixed height on mobile ── */
+  /* ── Carousel image: proportional height on small mobile ── */
   .fi-card-img {
-    height: 200px;
+    height: auto;
+    aspect-ratio: 1200 / 630;
+    object-fit: cover;
+    object-position: center center;
   }
 
   /* ── Carousel body: tighter horizontal padding ── */
