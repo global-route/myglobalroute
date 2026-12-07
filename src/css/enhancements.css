@@ -2136,3 +2136,13 @@ p a:hover, li a:hover, td a:hover {
 .video-card-content a:hover {
   text-decoration: underline;
 }
+
+/* ── Mobile carousel image: must live here (enhancements loads after responsive.css) ── */
+@media (max-width: 767px) {
+  .fi-card-img {
+    height: auto;
+    aspect-ratio: 1200 / 630;
+    object-fit: contain;
+    object-position: center center;
+  }
+}
