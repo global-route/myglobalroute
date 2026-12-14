@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="monetag" content="bf3acf8a2e969422432a5d4862152fa2">
   <title>{{ title }} | MyPathway2Global</title>
   <meta name="description" content="{{ excerpt }}">
   <meta name="keywords" content="{{ keywords }}">
@@ -29,8 +30,8 @@
   }
   </script>
   
-  <link rel="stylesheet" href="/css/styles.css?v=4">
-  <link rel="stylesheet" href="/css/enhancements.css?v=18">
+  <link rel="stylesheet" href="/css/styles.css?v=3">
+  <link rel="stylesheet" href="/css/enhancements.css?v=9">
   <link rel="stylesheet" href="/css/blog-post.css?v=3">
 </head>
 <body>
@@ -76,10 +77,16 @@
         <p class="article-lead">{{ excerpt }}</p>
       </header>
 
+      <!-- Ad: article top -->
+      <aside data-ad-slot="ad_article_top" hidden aria-label="Advertisement"></aside>
+
       <!-- Article Body -->
       <div class="article-body" id="article-content">
         {{ article_body }}
       </div>
+
+      <!-- Ad: article end -->
+      <aside data-ad-slot="ad_article_end" hidden aria-label="Advertisement"></aside>
 
       <!-- Article Footer -->
       <footer class="article-end">
@@ -136,6 +143,11 @@
     </div>
   </footer>
 
+  <script src="/js/monetization.js" defer></script>
+  <script src="/js/monetag-adapter.js" defer></script>
+  <script src="/js/admob-loader.js" defer></script>
+  <script src="/js/analytics.js" defer></script>
   <script src="/js/blog-post.js"></script>
-<script src="/js/search-modal.js"></script></body>
+  <script src="/js/search-modal.js"></script>
+</body>
 </html>

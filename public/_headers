@@ -3,7 +3,7 @@
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: geolocation=(), microphone=(), camera=()
-  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://www.googletagmanager.com https://www.google-analytics.com https://www.sabilytics.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' https:; frame-src https://www.youtube.com; connect-src 'self' https://www.google-analytics.com https://pagead2.googlesyndication.com https://www.sabilytics.com https://api.resend.com https://formspree.io; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://www.googletagmanager.com https://www.google-analytics.com https://www.sabilytics.com https://cdn.jsdelivr.net https://cdn.monetag.com https://5gvci.com https://quge5.com https://3nbf4.com https://al5sm.com https://nap5k.com https://n6wxm.com https://uplcm.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' https:; frame-src https://www.youtube.com https://cdn.monetag.com; connect-src 'self' https://www.google-analytics.com https://pagead2.googlesyndication.com https://www.sabilytics.com https://api.resend.com https://formspree.io https://cdn.monetag.com https://5gvci.com https://quge5.com https://3nbf4.com https://al5sm.com https://nap5k.com https://n6wxm.com https://uplcm.com; frame-ancestors 'none'
 
 /*.html
   Cache-Control: public, max-age=0, must-revalidate
@@ -19,7 +19,3 @@
 
 /data/*
   Cache-Control: public, max-age=3600
-
-/llms.txt
-  Cache-Control: public, max-age=86400
-  Content-Type: text/plain; charset=utf-8

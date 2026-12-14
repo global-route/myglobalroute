@@ -1,1 +1,2 @@
 google.com, pub-8077583188666813, DIRECT, f08c47fec0942fa0
+monetag.com, 3620465, DIRECT

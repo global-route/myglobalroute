@@ -44,8 +44,8 @@
   }
   </script>
 
-  <link rel="stylesheet" href="/css/styles.css?v=4">
-  <link rel="stylesheet" href="/css/enhancements.css?v=18">
+  <link rel="stylesheet" href="/css/styles.css?v=3">
+  <link rel="stylesheet" href="/css/enhancements.css?v=9">
 </head>
 <body data-page-type="pathway-landing">
   <a href="#main" class="skip-link">Skip to main content</a>
@@ -101,15 +101,18 @@
       <!-- Official source -->
       {% if officialSourceUrl %}
       <div class="evidence-note">
-        <strong>Official source:</strong> <a href="{{ officialSourceUrl }}" target="_blank" rel="noopener noreferrer">{{ officialSourceAuthority }}</a> - always verify requirements directly before submitting an application.
+        <strong>Official source:</strong> <a href="{{ officialSourceUrl }}" target="_blank" rel="noopener noreferrer">{{ officialSourceAuthority }}</a> &mdash; always verify requirements directly before submitting an application.
       </div>
       {% endif %}
+
+      <!-- Ad: pathway -->
+      <aside data-ad-slot="ad_pathway_after_core" hidden aria-label="Advertisement" style="margin-top:var(--spacing-2xl);"></aside>
 
     </div>
   </main>
 
   <div class="disclaimer-bar">
-    <p>General information only - not legal or immigration advice. Always verify current requirements with the relevant authority before paying fees or submitting an application. <a href="/pages/disclaimer.html">Full disclaimer</a></p>
+    <p>General information only &mdash; not legal or immigration advice. Always verify current requirements with the relevant authority before paying fees or submitting an application. <a href="/pages/disclaimer.html">Full disclaimer &rarr;</a></p>
   </div>
 
   <footer class="footer">
@@ -121,7 +124,11 @@
     <div class="footer-bottom"><p>&copy; 2026 MyPathway2Global. All rights reserved.</p></div>
   </footer>
 
+  <script src="/js/monetization.js" defer></script>
+  <script src="/js/monetag-adapter.js" defer></script>
+  <script src="/js/admob-loader.js" defer></script>
+  <script src="/js/analytics.js" defer></script>
   <script src="/js/app.js" defer></script>
-<script src="/js/search-modal.js" defer></script>
+  <script src="/js/search-modal.js" defer></script>
 </body>
 </html>
