@@ -130,6 +130,7 @@
       ${renderEvidenceTrail(match.pathway)}
       ${renderNextAction(match.pathway, match.country)}
       <a href="${esc(match.pathway.sourceUrl)}" rel="noopener noreferrer">Review official source - ${esc(match.pathway.sourceAuthority || match.country.name)}</a>
+      ${match.pathway.type === 'work' ? `<div class="waa-card-cta"><a href="/pages/work-abroad-agent.html" class="btn btn-secondary btn-small" style="margin-top:0.75rem;display:inline-block;">Find a verified agent for this route &rarr;</a></div>` : ''}
     </article>`;
   }
 

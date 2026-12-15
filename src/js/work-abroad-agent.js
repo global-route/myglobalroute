@@ -336,6 +336,7 @@
     return `<div style="padding:2rem 0;">
       <p>No demand records found for <strong>${esc(occupation.replace(/_/g, ' '))}</strong> at <strong>${esc(skillLevel.replace(/_/g, ' '))}</strong> level yet. We are expanding the demand registry.</p>
       <p style="margin-top:0.75rem;">In the meantime, try <a href="/pages/find-mypathway.html">Find MyPathway</a> to browse all verified work routes, or <a href="/blog/">read our work visa guides</a>.</p>
+      <p style="margin-top:0.75rem;">Or email us directly and we will try to point you to the right resource: <a href="mailto:hello@mypathway2global.org.uk?subject=Work%20abroad%20enquiry%20%E2%80%94%20${encodeURIComponent(occupation.replace(/_/g,' '))}%20(${encodeURIComponent(skillLevel.replace(/_/g,' '))})">hello@mypathway2global.org.uk</a></p>
       <p style="margin-top:0.75rem;font-size:0.85rem;color:var(--color-neutral-500);">If an agent has suggested a country not shown here, research it carefully before paying any fees. Some countries are promoted by agents without any documented labour demand for your occupation.</p>
     </div>`;
   }

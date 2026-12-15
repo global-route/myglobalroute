@@ -8,9 +8,9 @@
   <meta name="description" content="Employer-sponsored pathways in regional areas with concessions on age, English and occupation lists - verified from official government sources.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://mypathway2global.org.uk/pages/pathways-regional-skilled.html">
-  <link rel="stylesheet" href="/css/styles.css?v=4">
-  <link rel="stylesheet" href="/css/responsive.css?v=6">
-  <link rel="stylesheet" href="/css/enhancements.css?v=18">
+  <link rel="stylesheet" href="/css/styles.css?v=3">
+  <link rel="stylesheet" href="/css/responsive.css?v=3">
+  <link rel="stylesheet" href="/css/enhancements.css?v=9">
   <script type="application/ld+json" id="itemlist-ld"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Regional Skilled Gap Routes for African Professionals 2026","description":"Employer-sponsored pathways in regional areas with concessions on age, English and occupation lists - verified from official government sources.","url":"https://mypathway2global.org.uk/pages/pathways-regional-skilled.html","isPartOf":{"@type":"WebSite","name":"MyPathway2Global","url":"https://mypathway2global.org.uk"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://mypathway2global.org.uk"},{"@type":"ListItem","position":2,"name":"Regional Skilled Routes","item":"https://mypathway2global.org.uk/pages/pathways-regional-skilled.html"}]}}</script>
   <a href="#main" class="skip-link">Skip to main content</a>
@@ -50,7 +50,7 @@
       </div>
     </section>
   </main>
-  <div class="disclaimer-bar"><p>General information only - not legal or immigration advice. Always verify current requirements with the relevant authority before paying fees or submitting an application. <a href="/pages/disclaimer.html">Full disclaimer</a></p></div>
+  <div class="disclaimer-bar"><p>General information only - not legal or immigration advice. Always verify current requirements with the relevant authority before paying fees or submitting an application. <a href="/pages/disclaimer.html">Full disclaimer &rarr;</a></p></div>
   <footer id="footer" class="footer">
     <div class="footer-content">
       <div class="footer-section"><h4>MyPathway2Global</h4><p>Evidence-gated global mobility intelligence.</p></div>
@@ -101,6 +101,7 @@
             + renderConcessions(p)
             + '<p style="color:var(--color-neutral-500);font-size:0.875rem;margin-bottom:0.75rem;">' + esc(p.sourceAuthority || '') + '</p>'
             + '<a href="' + esc(p.sourceUrl) + '" rel="noopener noreferrer" class="btn btn-secondary btn-small">Official source &rarr;</a>'
+            + '<a href="/pages/work-abroad-agent.html?skillLevel=skilled" class="btn btn-primary btn-small" style="margin-top:0.5rem;display:inline-block;">Find a verified agent &rarr;</a>'
             + '</article>';
         }).join('');
         document.getElementById('itemlist-ld').textContent = JSON.stringify({
