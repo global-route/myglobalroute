@@ -7,6 +7,8 @@
 **Resend:** Configured and tested working
 **Ads:** Monetag wired, verified, zones active — serving after advertising consent
 
+Full phased coverage plan: `docs/project/COUNTRY_COVERAGE_PHASES.md`
+
 ---
 
 ## COMPLETED THIS SESSION — 2026-12-15
@@ -17,86 +19,96 @@
 | MON-02 | CSP updated with Monetag CDN domains in `public/_headers` | ✅ LIVE |
 | MON-03 | `ads.txt` updated with monetag.com entry | ✅ LIVE |
 | MON-04 | Monetag SW files added for push notifications | ✅ LIVE |
-| EM-01 | Em dashes restored on find-mypathway, countries, visa-wizard, blog, professional-playbook, student-playbook, index.html | ✅ LIVE |
+| EM-01 | Em dashes restored across all pages | ✅ LIVE |
 | TEST-01 | `commercial-redirect.test.js` stale expiry date fixed | ✅ LIVE |
-| REACH-01 | WAA agent CTA injected into every work pathway card on Find MyPathway | ✅ LIVE |
-| REACH-02 | WAA callout block added to all 155 blog posts via template | ✅ LIVE |
-| REACH-03 | WAA callout added to Visa Wizard results section | ✅ LIVE |
-| REACH-04 | Agent CTA on all 8 Professional Playbook pathway cards | ✅ LIVE |
-| REACH-05 | Agent CTA on Regional Skilled pathway cards | ✅ LIVE |
-| REACH-06 | Agent CTA on Funded Study pathway cards | ✅ LIVE |
-| REACH-07 | Email fallback on WAA no-match state — leads no longer lost | ✅ LIVE |
-| REACH-08 | Em dash fix on contact.html disclaimer bar | ✅ LIVE |
-| DEPLOY-01 | `npm run build` — 362 files built clean | ✅ DONE |
-| DEPLOY-02 | `wrangler deploy` — main site live | ✅ DONE |
-| DEPLOY-03 | `wrangler deploy --config wrangler-leads.jsonc` — leads Worker live | ✅ DONE |
+| REACH-01–08 | WAA CTAs wired to all high-intent pages | ✅ LIVE |
+| DEPLOY-01–03 | Build + wrangler deploy (main site + leads Worker) | ✅ DONE |
 
 ---
 
-## PRIORITY 0 — Active tasks (next to execute)
+## ACTIVE PHASES — all concurrent
 
-### Agent corridors — highest revenue impact
+See `docs/project/COUNTRY_COVERAGE_PHASES.md` for full task register.
 
-| ID | Task | Status |
-|---|---|---|
-| AG-01 | Add NG-AE (UAE) verified agent to `agents.json` | 🔴 BLOCKED — owner vetting |
-| AG-02 | Add NG-QA (Qatar) verified agent to `agents.json` | 🔴 BLOCKED — owner vetting |
-| AG-03 | Add NG-AU (Australia) verified agent to `agents.json` | 🔴 BLOCKED — owner vetting |
-| AG-04 | Add NG-IE (Ireland) general agent — beyond healthcare | 🔴 BLOCKED — owner vetting |
-| AG-05 | Add NG-SA (Saudi Arabia) verified agent | 🔴 BLOCKED — owner vetting |
-| AG-06 | Wire Slack/Telegram/WhatsApp on existing 3 agents | 🔴 BLOCKED — agent provides credentials |
+### Phase 1 — Agent corridors (9 tasks)
+**Owner vets, dev deploys each agent as vetted.**
 
-### Mailchimp blog signup
-
-| ID | Task | Status |
-|---|---|---|
-| MC-01 | Replace stub URL in `blog.html` sidebar with real Mailchimp audience signup URL | 🔴 BLOCKED — owner |
-
----
-
-## PRIORITY 1 — Content gaps (no deep-dive playbook)
-
-| Country | Missing | Priority |
-|---|---|---|
-| New Zealand | AEWV employer-sponsored playbook | High — 4 posts exist, no work playbook |
-| France | Talent Passport standalone playbook | High — country audit only |
-| Spain | Digital nomad standalone playbook | Medium |
-| Portugal | D7 passive income standalone | Medium |
-| Switzerland | Work permit playbook | Medium |
-| Finland / Sweden / Norway | Work permit playbooks | Medium |
-| Luxembourg | Work authorisation playbook | Low |
-| China | Work visa standalone | Low |
-
----
-
-## PRIORITY 2 — Overhaul gates still open
-
-| Gate | Task | Status |
-|---|---|---|
-| O2 | Re-verify 15 stale evidence records at official sources | BLOCKED — owner |
-| O3-04 | Align homepage/About/directory/FMP counts | PENDING |
-| O6-03 | Fix missing-vs-zero cost values in calculator | PENDING |
-| O6-05 | Suppress unsupported affordability ranking | PENDING |
-| O8-03 | Add server-visible fallback to country directory | PENDING |
-| O8-04 | Add pathway/article cross-links to country profiles | PENDING |
-
----
-
-## PRIORITY 3 — Performance issues (filed)
-
-| ID | Page | Issue | Status |
+| ID | Corridor | Occupations | Status |
 |---|---|---|---|
-| PERF-01 | `/pages/find-mypathway` | LCP 5.4s — pathways.json + blog-posts.json blocking | OPEN |
-| PERF-02 | South Africa critical skills post | Slowest blog page — large table, no image preload | OPEN |
+| P1-AG-01 | NG → AU | trades, healthcare, engineering, software_it | 🔴 Owner vetting |
+| P1-AG-02 | NG → IE (general) | software_it, healthcare, engineering, trades | 🔴 Owner vetting |
+| P1-AG-03 | NG → AE | hospitality, construction, software_it, healthcare | 🔴 Owner vetting |
+| P1-AG-04 | NG → QA | domestic_worker, trades, engineering | 🔴 Owner vetting |
+| P1-AG-05 | NG → SA | domestic_worker, software_it | 🔴 Owner vetting |
+| P1-AG-06 | NG → OM | trades, healthcare | 🔴 Owner vetting |
+| P1-AG-07 | NG → SG | software_it, healthcare | 🔴 Owner vetting |
+| P1-AG-08 | NG → GB (expand to IT + trades) | software_it, trades, care_work, logistics | 🟡 Medium |
+| P1-AG-09 | Wire Slack/TG/WA on existing 3 agents | — | 🔴 Agent provides credentials |
 
-**PERF-01 fix (3 changes):**
-1. `<link rel="preload" as="fetch" href="/data/pathways.json" crossorigin>` — already done ✅
-2. Defer `related-content.js` fetch until after first interaction
-3. Lazy-load Fuse.js until search is triggered
+### Phase 2 — Job route playbooks (6 posts)
+**Dev writes. Start with NZ and Singapore — highest search volume.**
+
+| ID | Post | Status |
+|---|---|---|
+| P2-C-01 | New Zealand AEWV Employer-Sponsored Work Visa 2026 | 🔲 PENDING |
+| P2-C-02 | Singapore Employment Pass & S Pass 2026 | 🔲 PENDING |
+| P2-C-03 | Netherlands Highly Skilled Migrant 2026 | 🔲 PENDING |
+| P2-C-04 | Portugal Work Visa 2026 — D3 and Employer-Sponsored | 🔲 PENDING |
+| P2-C-05 | Ireland Critical Skills 2026 — Software, Engineering, Trades | 🔲 PENDING |
+| P2-C-06 | Australia Skilled Migration 2026 — DAMA, 189, 190, 491 | 🔲 PENDING |
+
+### Phase 3 — Nomad/remote playbooks (7 posts)
+**Dev writes. Start with Portugal D7 and Spain — most searched.**
+
+| ID | Post | Status |
+|---|---|---|
+| P3-N-01 | Portugal D7 Passive Income Visa 2026 | 🔲 PENDING |
+| P3-N-02 | Spain Digital Nomad Visa 2026 — Beckham Law | 🔲 PENDING |
+| P3-N-03 | France Talent Passport 2026 — All 10 Tracks | 🔲 PENDING |
+| P3-N-04 | Switzerland Work Permit 2026 — Permit B | 🔲 PENDING |
+| P3-N-05 | Finland Work Permit 2026 | 🔲 PENDING |
+| P3-N-06 | Sweden Work Permit 2026 | 🔲 PENDING |
+| P3-N-07 | Norway Skilled Worker Permit 2026 | 🔲 PENDING |
+
+### Phase 4 — Demand records (14 new records)
+**Dev adds to `occupation-demand.json`. One commit, no risk.**
+
+Countries: France (2), Switzerland (1), Sweden (2), Norway (2), Finland (1),
+Spain (1), Japan (2), South Korea (1), South Africa (2)
+
+| Status |
+|---|
+| 🔲 PENDING — all 14 in one commit |
+
+### Phase 5 — Platform fixes (7 tasks)
+**Dev executes. Start with PERF-01 + Mailchimp.**
+
+| ID | Task | Status |
+|---|---|---|
+| P5-PERF-01 | Defer `related-content.js` until after first interaction | 🔲 PENDING |
+| P5-PERF-02 | Lazy-load Fuse.js until search focused | 🔲 PENDING |
+| P5-PERF-03 | Blog post hero image preload | 🔲 PENDING |
+| P5-O3 | Align counts across homepage/About/FMP/directory | 🔲 PENDING |
+| P5-O6 | Fix calculator missing-vs-zero cost display | 🔲 PENDING |
+| P5-O8 | Server-visible fallback on country directory | 🔲 PENDING |
+| P5-MC | Replace Mailchimp stub URL in blog sidebar | 🔴 BLOCKED — owner |
 
 ---
 
-## PRIORITY 4 — Quality gates (run before every deploy)
+## Phase totals
+
+| Phase | Tasks | Owner needed | Dev only |
+|---|---|---|---|
+| 1 — Agents | 9 | ✅ Yes (vetting) | Deploy after vetting |
+| 2 — Job playbooks | 6 | ❌ | ✅ |
+| 3 — Nomad playbooks | 7 | ❌ | ✅ |
+| 4 — Demand records | 14 | ❌ | ✅ |
+| 5 — Platform fixes | 7 | 1 (Mailchimp URL) | 6 ✅ |
+| **Total** | **43** | | |
+
+---
+
+## Quality gates (run before every deploy)
 
 | Gate | Command | Status |
 |---|---|---|
@@ -109,18 +121,13 @@
 
 ---
 
-## PLATFORM STATE — 2026-12-15
+## Platform state — 2026-12-15
 
-| Metric | Value |
-|---|---|
-| Blog posts | 155+ |
-| Countries | 35 |
-| Pathways | 75 |
-| Demand records | 49 |
-| Evidence records | 226 |
-| Verified agents | 3 (NG-DE, NG-CA, NG-GB) |
-| Active corridors missing agents | 6 (AE, QA, AU, IE, SA, SG) |
-| Cloudflare Workers live | 2 |
-| Tests | 246/246 |
-| Ads | Monetag wired — serving after consent |
-| Email | Resend configured + tested |
+| Metric | Now | After all phases |
+|---|---|---|
+| Verified agents | 3 | 11 |
+| Agent corridors | 3 | 11 |
+| Job playbooks | partial | complete for all 13 demand countries |
+| Nomad playbooks | partial | complete for all nomad routes |
+| Demand records | 49 | 63 |
+| WAA "coming soon" corridors | 8 | 0 |
