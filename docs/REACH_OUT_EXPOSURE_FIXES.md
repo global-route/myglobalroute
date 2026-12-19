@@ -1,10 +1,9 @@
 # Reach-Out Exposure Fixes
 
 **Status:** DEPLOYED
-**Main site version:** `24bb2c92` — `mypathway2global.org.uk`
-**Leads Worker version:** `f18bdf3d` — `mypathway2global.org.uk/api/agent-lead`
-**Deployed:** 2026-12-15
-**Tests:** 246/246 pass
+**Main site:** `globalroute` v`24bb2c92` — `mypathway2global.org.uk`
+**Leads Worker:** `globalroute-leads` v`f18bdf3d` — `mypathway2global.org.uk/api/agent-lead`
+**Deployed:** 2026-12-15 | **Tests:** 246/246 pass
 
 ---
 
@@ -34,7 +33,7 @@ had no way to connect with an agent or send an email.
 
 ## Where Forms and CTAs Now Appear
 
-### The intake form — submits to `/api/agent-lead` → Resend
+### Intake form — submits to `/api/agent-lead` → Resend
 
 Renders **only on** `/pages/work-abroad-agent.html` inside matched agent cards
 after the user completes the 4-step wizard. Fields: name, email, WhatsApp, two
@@ -74,7 +73,7 @@ User submits WAA intake form
   → validates: name, email, whatsapp, agentId, corridor, checkboxes
   → looks up agent in /data/agents.json by agentId (verified only)
   → fan-out:
-      Resend API        → agent.contactEmail          (always-on)
+      Resend API        → agent.contactEmail          (always-on, confirmed working)
       Slack webhook     → agent.notifications.slackWebhookUrl  (if set)
       Telegram          → agent.notifications.telegramBotToken + chatId (if set)
       WhatsApp Cloud    → agent.notifications.whatsappNumber   (if set)
@@ -98,9 +97,9 @@ User submits WAA intake form
 | `globalroute` (main site) | `24bb2c92-fc08-4938-9735-01f45ffb7e4a` | `mypathway2global.org.uk` |
 | `globalroute-leads` (API) | `f18bdf3d-ce89-4e00-9ae7-d3a1cabe510a` | `mypathway2global.org.uk/api/agent-lead` |
 
-Secrets required on `globalroute-leads`:
+Secrets on `globalroute-leads`:
 - `RESEND_API_KEY` — confirmed working
-- `LEADS_FROM_EMAIL` — `leads@mypathway2global.org.uk` (verified sender in Resend)
+- `LEADS_FROM_EMAIL` — `leads@mypathway2global.org.uk`
 
 ---
 
