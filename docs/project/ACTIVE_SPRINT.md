@@ -54,3 +54,8 @@ See the [detailed coverage and platform task checklist](COUNTRY_COVERAGE_PHASES.
 - [x] Production smoke check passed against `https://mypathway2global.org.uk`: 125 routes checked; deployed country and pathway registries match source (35 countries, 75 pathways).
 
 Automated local verification and the recorded production smoke check pass. Remaining work includes resolving the six editorial metadata conflicts, measuring production performance, completing owner-controlled actions, and deciding whether to address the existing lint warnings.
+
+## Release status
+
+- [x] Sprint implementation and checklist updates committed locally as `89f781a`.
+- [ ] Push to `origin/main` after GitHub profile authentication is available; the session could not open a credential prompt.
