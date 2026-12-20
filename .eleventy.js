@@ -2,24 +2,7 @@ const fs = require("fs");
 const path = require("path");
 const markdownIt = require("markdown-it");
 const markdownItAnchor = require("markdown-it-anchor");
-
-function loadMigrationEvidence() {
-  const evidenceDir = path.join(__dirname, "src", "data", "evidence");
-  const records = [];
-  const primaryPath = path.join(evidenceDir, "primary-source-verified.json");
-  if (fs.existsSync(primaryPath)) {
-    const primary = JSON.parse(fs.readFileSync(primaryPath, "utf8"));
-    records.push(...(primary.records || []));
-  }
-  const addendaDir = path.join(evidenceDir, "addenda");
-  if (fs.existsSync(addendaDir)) {
-    for (const filename of fs.readdirSync(addendaDir).filter(name => name.endsWith(".json")).sort()) {
-      const addendum = JSON.parse(fs.readFileSync(path.join(addendaDir, filename), "utf8"));
-      records.push(...(addendum.records || []));
-    }
-  }
-  return { records };
-}
+const { getProductCounts, loadMigrationEvidence, renderProductCountTokens } = require("./src/data/product-counts");
 
 module.exports = function(eleventyConfig) {
   // Public HTML references these assets from root-relative /css and /js URLs.
@@ -31,7 +14,30 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/data": "/data" });
   eleventyConfig.addPassthroughCopy({ "src/pages": "/pages" });
 
-  eleventyConfig.addGlobalData("migrationEvidence", loadMigrationEvidence);
+  eleventyConfig.addGlobalData("migrationEvidence", () => loadMigrationEvidence(__dirname));
+
+  eleventyConfig.on("eleventy.after", ({ directories }) => {
+    const counts = getProductCounts(__dirname);
+    const pages = {
+      "index.html": ["countryCount", "pathwayCount", "publishablePathwayCount", "evidenceRecordCount", "articleCount"],
+      "pages/about.html": ["countryCount", "pathwayCount", "publishablePathwayCount", "researchRequiredPathwayCount", "evidenceRecordCount", "articleCount", "occupationDemandRecordCount"],
+      "pages/faq.html": ["countryCount"],
+      "pages/404.html": ["countryCount", "publishablePathwayCount"],
+      "pages/find-mypathway.html": ["pathwayCount", "publishablePathwayCount", "researchRequiredPathwayCount"]
+    };
+
+    for (const [relativePath, keys] of Object.entries(pages)) {
+      const outputPath = path.join(__dirname, directories.output, relativePath);
+      let html = fs.readFileSync(outputPath, "utf8");
+      for (const key of keys) {
+        if (!html.includes(`%%${key}%%`)) {
+          throw new Error(`Missing product count token %%${key}%% in ${relativePath}`);
+        }
+      }
+      html = renderProductCountTokens(html, counts);
+      fs.writeFileSync(outputPath, html, "utf8");
+    }
+  });
 
   let markdownLibrary = markdownIt({ html: true, breaks: true, linkify: true }).use(markdownItAnchor);
   eleventyConfig.setLibrary("md", markdownLibrary);

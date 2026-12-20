@@ -12,8 +12,7 @@
   <link rel="stylesheet" href="/css/enhancements.css?v=9">
   <!-- Preload critical data fetches to unblock LCP -->
   <link rel="preload" href="/data/pathways.json" as="fetch" crossorigin="anonymous">
-  <link rel="preload" href="/data/blog-posts.json" as="fetch" crossorigin="anonymous">
-  <link rel="preload" href="https://cdn.jsdelivr.net/npm/fuse.js@7/dist/fuse.min.js" as="script">
+  <!-- Fuse.js loaded lazily on search focus, not on page load -->
   <link rel="canonical" href="https://mypathway2global.org.uk/pages/find-mypathway">
   <meta property="og:url" content="https://mypathway2global.org.uk/pages/find-mypathway">
 </head>
@@ -34,7 +33,7 @@
       <div class="container">
         <p class="page-header-category">Route Finder</p>
         <h1>Find MyPathway</h1>
-        <p class="page-header-subtitle">Filter 69 evidence-gated pathways by goal, region and route type. Official requirements only &mdash; no invented approval rates.</p>
+        <p class="page-header-subtitle">Explore %%pathwayCount%% evidence-gated pathways by goal, region and route type. Official requirements only &mdash; no invented approval rates.</p>
       </div>
     </div>
     <section class="container" aria-labelledby="route-title" style="padding-top: var(--spacing-2xl); padding-bottom: var(--spacing-3xl);">
@@ -48,7 +47,7 @@
         <div class="problem-card">
           <h3>What this tool does</h3>
           <ul>
-            <li>Filters 63 publishable pathways by goal, region and route type</li>
+            <li>Filters %%publishablePathwayCount%% publishable pathways (%%researchRequiredPathwayCount%% research-required) by goal, region and route type</li>
             <li>Scores by budget, income and experience where declared</li>
             <li>Shows official requirements from government portals</li>
             <li>Surfaces nearby routes with documented blockers shown</li>
@@ -218,7 +217,7 @@
   <script src="/js/monetag-adapter.js" defer></script>
   <script src="/js/analytics.js" defer></script>
   <script src="/js/route-engine.js" defer></script>
-  <script src="/js/related-content.js" defer></script>
+  <script src="/js/interaction-loader.js" defer data-src="/js/related-content.js"></script>
   <script src="/js/find-mypathway.js" defer></script>
   <script src="/js/search-modal.js" defer></script></body>
 </html>

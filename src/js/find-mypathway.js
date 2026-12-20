@@ -440,8 +440,7 @@
 
       document.getElementById('sort-select')?.addEventListener('change', sortAndRender);
 
-      // Related content — inject per card after results render
-      if (window.MP2G && window.MP2G.RelatedContent) {
+      const injectRelated = () => {
         fetch('/data/blog-posts.json').then(r => r.json()).then(function(posts) {
           currentMatches.forEach(function(match) {
             var cards = document.querySelectorAll('#pathway-cards article');
@@ -464,6 +463,11 @@
             card.insertAdjacentHTML('beforeend', html);
           });
         }).catch(function() {});
+      };
+      if (window.MP2G && window.MP2G.RelatedContent) {
+        injectRelated();
+      } else {
+        window.addEventListener('mp2g:related-content-loaded', injectRelated, { once: true });
       }
 
       // Show export button when results exist

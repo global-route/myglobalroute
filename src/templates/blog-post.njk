@@ -90,7 +90,7 @@
   <link rel="stylesheet" href="/css/styles.css?v=4">
   <link rel="stylesheet" href="/css/enhancements.css?v=18">
   <link rel="stylesheet" href="/css/blog-post.css?v=3">
-  {% if image %}<link rel="preload" href="{{ image }}" as="image">{% endif %}
+  {% if image %}<link rel="preload" href="{{ image }}" as="image" fetchpriority="high">{% endif %}
 </head>
 <body data-page-type="blog-post">
   <a href="#main" class="skip-link">Skip to main content</a>
@@ -276,7 +276,7 @@
 
   <script src="/js/app.js" defer></script>
   <script src="/js/search-modal.js" defer></script>
-  <script src="/js/related-content.js" defer></script>
+  <script src="/js/interaction-loader.js" defer data-src="/js/related-content.js"></script>
   <script>
     // Reading progress bar
     var prog = document.getElementById('reading-progress');
@@ -355,11 +355,10 @@
           })
           .catch(function () {});
       }
-      // Run at idle — does not block LCP or FID
-      if ('requestIdleCallback' in window) {
-        requestIdleCallback(loadRelated, { timeout: 4000 });
+      if (window.MP2G && window.MP2G.RelatedContent) {
+        loadRelated();
       } else {
-        setTimeout(loadRelated, 2000);
+        window.addEventListener('mp2g:related-content-loaded', loadRelated, { once: true });
       }
     }());
   </script>

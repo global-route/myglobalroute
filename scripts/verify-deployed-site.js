@@ -69,8 +69,8 @@ const countries = await checkRegistry('/data/countries.json', sourceCountries, '
 const pathways = await checkRegistry('/data/pathways.json', sourcePathways, 'pathways');
 
 const requiredRoutes = [
-  ['/', 'text/html', 'Global Route - African Global Mobility Intelligence'],
-  ['/pages/find-my-route', 'text/html', 'Find My Route'],
+  ['/', 'text/html', 'MyPathway2Global - African Global Mobility Intelligence'],
+  ['/pages/find-mypathway', 'text/html', 'Find MyPathway'],
   ['/pages/countries', 'text/html', 'Countries'],
   ['/pages/calculator', 'text/html', 'Budget Calculator'],
   ['/pages/blog', 'text/html', 'Blog'],

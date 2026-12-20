@@ -1,11 +1,14 @@
+---
+permalink: "pages/countries.html"
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <script async src="https://www.sabilytics.com/script.js" data-site="atsngkb78nmt" data-domain="org.uk"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="MyPathway2Global 30-country directory: evidence-gated migration pathways, official source trails and clearly labelled data status.">
-  <title>30-Country Directory | MyPathway2Global</title>
+  <meta name="description" content="MyPathway2Global {{ countries.countries.length }}-country directory: evidence-gated migration pathways, official source trails and clearly labelled data status.">
+  <title>{{ countries.countries.length }}-Country Directory | MyPathway2Global</title>
   <link rel="stylesheet" href="/css/styles.css?v=3">
   <link rel="stylesheet" href="/css/responsive.css?v=3">
   <link rel="stylesheet" href="/css/enhancements.css?v=9">
@@ -38,7 +41,7 @@
   <main id="main" class="main">
     <div class="page-header">
       <div class="container">
-        <span class="page-header-badge">30 Countries</span>
+        <span class="page-header-badge">{{ countries.countries.length }} Countries</span>
         <h1>Country Directory</h1>
         <p class="page-header-subtitle">Evidence-gated country intelligence. Unsupported approval rates, costs and timelines are shown as unavailable &mdash; not estimated as fact.</p>
       </div>
@@ -72,7 +75,16 @@
           <div class="loading-skeleton loading-skeleton-card"></div>
           <div class="loading-skeleton loading-skeleton-card"></div>
           <div class="loading-skeleton loading-skeleton-card"></div>
-          <noscript><p>JavaScript is required to load country data. Please enable JavaScript to use this feature.</p></noscript>
+          <noscript>
+            <div class="country-server-fallback" role="region" aria-label="Country directory fallback">
+              <p><strong>{{ countries.countries.length }}-country directory:</strong> JavaScript is unavailable, so live filters and cards cannot be loaded. Browse the country registry with these direct routes:</p>
+              <ul>
+                {% for country in countries.countries %}
+                <li><a href="/pages/countries/{{ country.id }}/">{{ country.name }}</a></li>
+                {% endfor %}
+              </ul>
+            </div>
+          </noscript>
         </div>
 
         <!-- Ad: country mid -->
