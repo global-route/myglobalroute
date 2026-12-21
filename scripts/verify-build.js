@@ -53,7 +53,9 @@ if (routeFinder) {
 }
 if (calculator) {
   if (!/<title>.*Calculator/i.test(calculator)) errors.push('calculator.html is missing the expected title');
-  if (!calculator.includes('ca-pub-8077583188666813')) errors.push('calculator.html is missing verified AdSense publisher ID');
+  if (!calculator.includes('/js/admob-loader.js')) errors.push('calculator.html is missing the consent-aware AdSense adapter');
+  const admobLoader = read('js/admob-loader.js');
+  if (!admobLoader.includes('ca-pub-8077583188666813')) errors.push('AdSense adapter is missing the verified publisher ID');
 }
 if (countriesPage) {
   if (!/<title>.*(?:Country Directory|Countries)/i.test(countriesPage)) errors.push('countries.html is missing the expected title');
