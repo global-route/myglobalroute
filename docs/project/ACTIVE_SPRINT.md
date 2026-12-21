@@ -41,6 +41,12 @@ The agent registry contains 3 verified agents and 1 pending template. All three 
 - [ ] **New verified corridors:** P1-AG-01 through P1-AG-08 remain open, dependent on owner vetting. Current verified coverage is NG→DE, NG→CA, and NG→GB healthcare.
 - [~] **Lead notification code:** Slack, Telegram, and email-fallback dispatch have automated Worker tests. Actual notification channels are not configured for the 3 verified agents; credentials/channel details remain an owner action.
 
+## Data-preserving release candidate
+
+- The release candidate includes the blog image-ratio fix, article tag/back-to-top fixes, lazy Fuse.js loading, and blog CSS cache busting.
+- It excludes blog Markdown, blog metadata, and public image changes; no live article or image data is removed or replaced.
+- Clean-worktree `npm run verify` passed: 26 suites / 260 tests, build integrity, SEO/accessibility across 419 HTML files, and lint with 0 errors / 21 warnings.
+
 See the [detailed coverage and platform task checklist](COUNTRY_COVERAGE_PHASES.md). Owner-controlled actions, including Resend confirmation, agent vetting, evidence/source review, and external accessibility/legal/monetization reviews, remain in [Owner Actions](../OWNER_ACTIONS.md).
 
 ## Local verification — 2026-12-20

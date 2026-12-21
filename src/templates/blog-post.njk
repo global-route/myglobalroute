@@ -294,9 +294,11 @@
     // Back to top visibility
     var btt = document.getElementById('back-to-top');
     if (btt) {
-      window.addEventListener('scroll', function() {
+      var updateBackToTop = function() {
         btt.classList.toggle('visible', window.scrollY > 600);
-      });
+      };
+      window.addEventListener('scroll', updateBackToTop, { passive: true });
+      updateBackToTop();
     }
     // Auto table of contents
     var body = document.getElementById('article-content');
@@ -335,7 +337,7 @@
           country: '{{ country }}',
           goal: '{{ goal }}',
           category: '{{ category }}',
-          tags: {{ tags | dump | safe }},
+          tags: {{ tags | default([], true) | dump | safe }},
           excludeUrl: window.location.pathname
         };
         fetch('/data/blog-posts.json')

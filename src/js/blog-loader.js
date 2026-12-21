@@ -45,6 +45,26 @@ class BlogLoader {
     const searchBtn = document.querySelector('.blog-search-btn');
     
     if (searchInput) {
+      let fuseLoading = null;
+      const loadFuseOnFocus = () => {
+        if (typeof Fuse !== 'undefined' || fuseLoading) return fuseLoading;
+        fuseLoading = new Promise((resolve, reject) => {
+          const script = document.createElement('script');
+          script.src = 'https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js';
+          script.async = true;
+          script.onload = () => {
+            this.initializeSearch();
+            resolve();
+          };
+          script.onerror = () => reject(new Error('Unable to load Fuse.js'));
+          document.head.appendChild(script);
+        }).catch((error) => {
+          console.warn('Unable to load Fuse.js; using basic search.', error);
+        });
+        return fuseLoading;
+      };
+      searchInput.addEventListener('focus', loadFuseOnFocus, { once: true });
+      searchInput.addEventListener('pointerdown', loadFuseOnFocus, { once: true });
       searchInput.addEventListener('input', (e) => this.handleSearch(e));
       searchBtn?.addEventListener('click', () => this.handleSearch({ target: searchInput }));
     }

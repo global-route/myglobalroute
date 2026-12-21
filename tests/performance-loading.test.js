@@ -134,3 +134,17 @@ describe('conditional article hero preload', () => {
     expect(nunjucks.renderString(preload[0], { image: '' })).not.toContain('rel="preload"');
   });
 });
+
+describe('article inline tag fallback', () => {
+  test('uses an empty array when tags are omitted', () => {
+    const template = fs.readFileSync(
+      path.join(projectRoot, 'src', 'templates', 'blog-post.njk'),
+      'utf8'
+    );
+    const tagsLine = template.match(/tags:\s*\{\{[^}]+\}\},/);
+
+    expect(tagsLine).not.toBeNull();
+    const renderedTags = nunjucks.renderString(tagsLine[0], {});
+    expect(vm.runInNewContext(`({${renderedTags}})`).tags).toEqual([]);
+  });
+});
