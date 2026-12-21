@@ -135,8 +135,59 @@ describe('conditional article hero preload', () => {
   });
 });
 
-describe('article inline tag fallback', () => {
-  test('uses an empty array when tags are omitted', () => {
+describe('decorative blog icon cleanup', () => {
+  const blogCategoryPages = fs.readdirSync(path.join(projectRoot, 'src', 'pages'))
+    .filter((fileName) => /^blog-category-.*\.html$/.test(fileName))
+    .map((fileName) => path.join(projectRoot, 'src', 'pages', fileName));
+  const templates = [
+    path.join(projectRoot, 'src', 'pages', 'blog.html'),
+    path.join(projectRoot, 'src', 'templates', 'blog-post.njk'),
+    path.join(projectRoot, 'content', 'blog', 'index.njk'),
+    ...blogCategoryPages
+  ];
+
+  test.each(templates)('%s removes decorative SVG while retaining controls', (filePath) => {
+    const template = fs.readFileSync(filePath, 'utf8');
+
+    expect(template).not.toMatch(/<svg\b/i);
+    expect(template).not.toContain('search-trigger-icon');
+    expect(template).not.toContain('logo-mark');
+    expect(template).toContain('>Home</a>');
+    expect(template).toContain('>Search</button>');
+    expect(template).toMatch(/<button class="nav-toggle"[^>]*>[\s\S]*?<span><\/span>/);
+  });
+
+  test('blog card labels omit emojis and retain arrow affordances', () => {
+    const loader = fs.readFileSync(
+      path.join(projectRoot, 'src', 'js', 'blog-loader.js'),
+      'utf8'
+    );
+
+    expect(loader).not.toMatch(/[📅⏱️✍️🌍🎓💼📊📖📰📚⚠️]/u);
+    expect(loader).toContain('Read Article →');
+    expect(loader).toContain("'professional-playbooks': 'Professional Playbooks'");
+  });
+
+  test('category loader omits decorative emoji labels and fallbacks', () => {
+    const loader = fs.readFileSync(
+      path.join(projectRoot, 'src', 'js', 'category-loader.js'),
+      'utf8'
+    );
+
+    expect(loader).not.toMatch(/[📖🌍🎓💼📊📰📚⚠️]/u);
+  });
+
+  test('article controls keep their scrolling and link arrows', () => {
+    const template = fs.readFileSync(
+      path.join(projectRoot, 'src', 'templates', 'blog-post.njk'),
+      'utf8'
+    );
+
+    expect(template).toContain('&#8593; Top');
+    expect(template).toContain('Current edition &rarr;');
+  });
+
+  test('article inline script receives an empty array when tags are omitted', () => {
     const template = fs.readFileSync(
       path.join(projectRoot, 'src', 'templates', 'blog-post.njk'),
       'utf8'
@@ -146,5 +197,19 @@ describe('article inline tag fallback', () => {
     expect(tagsLine).not.toBeNull();
     const renderedTags = nunjucks.renderString(tagsLine[0], {});
     expect(vm.runInNewContext(`({${renderedTags}})`).tags).toEqual([]);
+  });
+});
+
+describe('blog loader service-worker cache busting', () => {
+  test('versions the loader script while leaving Fuse.js deferred', () => {
+    const blogPage = fs.readFileSync(
+      path.join(projectRoot, 'src', 'pages', 'blog.html'),
+      'utf8'
+    );
+
+    expect(blogPage).toMatch(/<script src="\/js\/blog-loader\.js\?v=\d+"><\/script>/);
+    expect(blogPage).not.toContain(
+      '<script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js"></script>'
+    );
   });
 });

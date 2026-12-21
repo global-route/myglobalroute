@@ -52,9 +52,7 @@ class CategoryArchiveLoader {
     container.innerHTML = postsToShow.map(post => {
       return `
         <article class="blog-post-card">
-          <div class="blog-post-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 3em;">
-            📖
-          </div>
+          <div class="blog-post-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
           <div class="blog-post-body">
             <span class="post-category">${this.getCategoryLabel(post.category)}</span>
             <h3>${this.escapeHtml(post.title)}</h3>
@@ -103,9 +101,7 @@ class CategoryArchiveLoader {
     const gridHtml = postsToAdd.map(post => {
       return `
         <article class="blog-post-card">
-          <div class="blog-post-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 3em;">
-            📖
-          </div>
+          <div class="blog-post-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
           <div class="blog-post-body">
             <span class="post-category">${this.getCategoryLabel(post.category)}</span>
             <h3>${this.escapeHtml(post.title)}</h3>
@@ -134,13 +130,13 @@ class CategoryArchiveLoader {
 
   getCategoryLabel(category) {
     const labels = {
-      'country-audits': '🌍 Country Audits',
-      'student-playbooks': '🎓 Student Playbooks',
-      'professional-playbooks': '💼 Professional Playbooks',
-      'business-playbooks': '📊 Business Playbooks',
-      'case-studies': '📖 Case Studies',
-      'policy-updates': '📰 Policy Updates',
-      'guides': '📚 Guides'
+      'country-audits': 'Country Audits',
+      'student-playbooks': 'Student Playbooks',
+      'professional-playbooks': 'Professional Playbooks',
+      'business-playbooks': 'Business Playbooks',
+      'case-studies': 'Case Studies',
+      'policy-updates': 'Policy Updates',
+      'guides': 'Guides'
     };
     return labels[category] || category;
   }
@@ -160,18 +156,29 @@ class CategoryArchiveLoader {
     e.preventDefault();
     const form = e.target;
     const button = form.querySelector('button');
-    button.disabled = true;
-    button.textContent = 'Not yet available';
+    const email = form.elements.EMAIL?.value?.trim();
+    const consent = form.elements.newsletter_consent?.checked === true;
     const note = document.createElement('p');
     note.className = 'evidence-note';
-    note.textContent = 'Newsletter sign-up is not yet active. No data has been submitted.';
-    form.after(note);
-    setTimeout(() => {
+    button.disabled = true;
+    button.textContent = 'Subscribing...';
+    try {
+      const response = await fetch('/api/newsletter', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, newsletter_consent: consent }),
+      });
+      const payload = await response.json();
+      if (!response.ok) throw new Error(payload.error || 'Subscription failed');
+      note.textContent = 'Subscribed. You can unsubscribe using the link in any newsletter email.';
+      form.reset();
+    } catch (error) {
+      note.textContent = error.message || 'Subscription failed. Please try again.';
+    } finally {
       button.disabled = false;
       button.textContent = 'Subscribe';
-      note.remove();
-      form.reset();
-    }, 4000);
+      form.after(note);
+    }
   }
 
   showError(message) {
@@ -179,7 +186,7 @@ class CategoryArchiveLoader {
     if (container) {
       container.innerHTML = `
         <div class="blog-empty-state" style="grid-column: 1 / -1;">
-          <h3>⚠️ Error</h3>
+          <h3>Error</h3>
           <p>${message}</p>
         </div>
       `;

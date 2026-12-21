@@ -4,11 +4,13 @@
 
 ## Latest production deployment
 
-The latest production deploy commit is `16e0ac2d2fec4a09e0a4121cf05ff357a80a3e0b` (`Fix consent-aware AdSense loading`). GitHub Actions Deploy run [#170](https://github.com/global-route/myglobalroute/actions/runs/50733218219) completed successfully. Wrangler reports a newer deployment at `2026-12-21T05:11:15Z`, following the successful run. Wrangler's version metadata does not include the Git SHA, so run success and deployment timing are the correlation evidence.
+The latest deployed production commit is `2ac9d46db6ee48eedf5b5731e51db9dc4e310599` (`Fix consent-aware build verification`). GitHub Deploy runs [#172](https://github.com/global-route/myglobalroute/actions/runs/50883001438) and [#173](https://github.com/global-route/myglobalroute/actions/runs/50883013733) completed successfully. Browser Smoke [#876](https://github.com/global-route/myglobalroute/actions/runs/50882911734) and Lint [#879](https://github.com/global-route/myglobalroute/actions/runs/50882912124) also succeeded for this SHA.
+
+Local commit `18ac184c7b30d5c1bf68d88c3a0923482b17b6f1` contains blog emoji cleanup and task-document reconciliation, but is ahead of `origin/main` and not live yet.
 
 The live homepage, `/blog/`, and calculator no longer contain the direct AdSense script tag; they reference the consent-aware `/js/admob-loader.js`. The live `/pages/blog` route returns HTTP 200 and now references `/js/blog-loader.js?v=2`, while `/css/blog.css?v=4` remains in use.
 
-Targeted local validation passed: 34 monetization/performance tests and the production build. Lint passed for the commit. The GitHub Browser Smoke run for this commit failed because build verification required a publisher ID directly in `calculator.html`; that verifier assumption was incompatible with the consent-aware adapter. It now checks the calculator's adapter reference and the adapter's publisher ID instead, and `npm run test:e2e` passes locally.
+Targeted local validation passed: monetization/performance tests and the production build. Browser Smoke and lint pass for deployed commit `2ac9d46`.
 
 ## Current platform snapshot
 
@@ -19,23 +21,16 @@ Targeted local validation passed: 34 monetization/performance tests and the prod
 | Evidence records | 226 |
 | Overdue evidence records | 80 |
 | Occupation-demand records | 106 |
-| Markdown articles | 203 |
+| Markdown articles | 183 |
 | Verified agents | 3 |
 
-Blog metadata still needs reconciliation: 189 records cover 183 unique paths, with 6 duplicate path groups, 10 metadata paths whose article files are missing, and 30 Markdown articles without metadata. Preserve all article files until the path and URL review is complete.
+Blog metadata is reconciled in the current repository: 183 Markdown articles and 183 `src/data/blog-posts.json` records, with no missing metadata, missing files, or duplicate slugs.
 
-## Current blocker
+## Open work
 
-The live page now serves `/js/blog-loader.js?v=2`, and the focused cache-bust regression is covered. Existing service-worker clients still need browser verification because a previously cached unversioned loader may remain. Do not close this task until an existing service-worker client requests the versioned URL and lazy-loads Fuse.js correctly.
-
-### Walkthrough to clear the blocker
-
-1. The versioned URL and regression assertion are now in `main`.
-2. Deploy run #170 completed successfully and the live `/pages/blog` HTML serves `?v=2`.
-3. In a browser profile that already has the service worker, navigate to `/pages/blog`, reload, and focus or click search. Confirm the page requests `/js/blog-loader.js?v=2`, does not request Fuse.js before interaction, and requests Fuse.js once after interaction. Repeat in a fresh profile.
-4. Record the SHA, Wrangler version, browser result, and date in this sprint. Then close P2-PERF-02 in the [engineering checklist](COUNTRY_COVERAGE_PHASES.md); only then run P2-PERF-04's production measurements.
-
-See the [remaining development checklist](COUNTRY_COVERAGE_PHASES.md) for open engineering work and [Owner Actions](../OWNER_ACTIONS.md) for external work. Local, uncommitted changes are not part of the production snapshot.
+- Release and verify the remaining decorative emoji cleanup, then live-check `/pages/blog` and category routes.
+- Complete owner-dependent partner, eligibility, evidence, source-review, accessibility, legal, newsletter, and Search Console actions in [Owner Actions](../OWNER_ACTIONS.md).
+- See [COUNTRY_COVERAGE_PHASES.md](COUNTRY_COVERAGE_PHASES.md) for open engineering work.
 
 ## Sitemap and SEO recovery (2026-12-21)
 
@@ -46,21 +41,6 @@ Google Search Console's **Sitemaps** report is for `https://mypathway2global.org
 - `/robots.txt` — HTTP 200 and declares `Sitemap: https://mypathway2global.org.uk/sitemap.xml`
 
 Owner action: in Google Search Console, remove `/public/sitemap.xml` from Sitemaps and submit `https://mypathway2global.org.uk/sitemap.xml` (or submit `sitemap.xml` in the property-level Sitemaps input). Request a refresh/re-fetch, then verify the general HTTP error clears and Search Console reports discovered URLs. Do not create a public `/public/` sitemap copy; the source-to-root passthrough is intentional.
-
-Repository/live mirroring should be reconciled before relying on Search Console coverage:
-
-- The repository sitemap previously had 215 URLs and the live sitemap 209; the repository-only URLs were six 2026-12-19 professional posts.
-- Confirm whether the six pages and URLs are deployed and then publish a matching sitemap, or remove stale repository entries only after confirming the intended canonical pages.
-- The sitemap should be generated from build/page/post data instead of maintained manually.
-- Audit all sitemap entries against canonical, indexable, 200-status pages; exclude noindex, duplicate, redirecting, 404, parameterized, or thin pages.
-- Include eligible posts missing from the sitemap only after an indexability/content-quality audit. Do not blindly include every metadata record.
-- Set `lastmod` to the date of meaningful page content change, reconcile it with source page/post update fields, and add missing `lastmod` values rather than setting every entry to today's date.
-- Treat `changefreq` and `priority` as optional cleanup; they are not a strong SEO ranking signal.
-- Use a sitemap index only if URL volume or partitioning requirements justify it.
-- Validate XML and build output; fail validation for missing, duplicate, redirecting, noncanonical, or non-200 sitemap URLs.
-- Keep `robots.txt` aligned and monitor Search Console submitted-versus-indexed/excluded counts and crawl/indexing reports.
-
-The sitemap is not a ranking mechanism by itself. The immediate fix is to submit the root `/sitemap.xml` URL; the longer-term fix is accurate canonical coverage and generated freshness data.
 
 
 

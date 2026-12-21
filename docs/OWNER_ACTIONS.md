@@ -1,6 +1,6 @@
 # Active Owner Blockers
 
-**Updated:** 2026-12-20
+**Updated:** 2026-12-21
 
 Only open owner-side actions that block a named security, engineering, evidence, accessibility, or commercial task belong here. Remove an item once its evidence is supplied. Keep implementation steps in the engineering checklist. Never put credentials or private partner details in this repository or chat.
 
@@ -29,3 +29,7 @@ Only open owner-side actions that block a named security, engineering, evidence,
 
 - [ ] Run axe DevTools on the production [homepage](https://mypathway2global.org.uk/), [Find MyPathway](https://mypathway2global.org.uk/pages/find-mypathway.html), [Visa Wizard](https://mypathway2global.org.uk/pages/visa-wizard.html), and [Calculator](https://mypathway2global.org.uk/pages/calculator.html). Send each finding with its page and severity.
 - [ ] Ask a solicitor to review the [privacy policy](../src/pages/privacy.html), [disclaimer](../src/pages/disclaimer.html), [terms](../src/pages/terms.html), and [partner framework](monetization/PARTNER_FRAMEWORK.md). Keep paid referrals and commercial partner activation blocked until review is complete.
+
+## Search and indexing
+
+- [ ] In Google Search Console, remove the `/public/sitemap.xml` submission and submit `https://mypathway2global.org.uk/sitemap.xml`. Request a refresh/re-fetch and confirm the general HTTP error clears and discovered URLs are reported.

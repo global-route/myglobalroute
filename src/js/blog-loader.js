@@ -26,7 +26,7 @@ class BlogLoader {
       const response = await fetch('/data/blog-posts.json');
       this.posts = await response.json();
       this.filteredPosts = [...this.posts];
-      console.log(`✅ Loaded ${this.posts.length} blog posts`);
+      console.log(`Loaded ${this.posts.length} blog posts`);
     } catch (error) {
       console.error('Error loading blog posts:', error);
       this.showError('Unable to load blog posts. Please try again later.');
@@ -175,7 +175,7 @@ class BlogLoader {
     };
 
     this.searchIndex = new Fuse(this.posts, fuseOptions);
-    console.log('✅ Fuse.js search initialized');
+    console.log('Fuse.js search initialized');
   }
 
   // Update search results display
@@ -183,7 +183,7 @@ class BlogLoader {
     if (!query) return;
     
     const resultCount = this.filteredPosts.length;
-    console.log(`🔍 Search for "${query}": ${resultCount} results found`);
+    console.log(`Search for "${query}": ${resultCount} results found`);
     
     // Optional: Display search indicator in UI
     const container = document.getElementById('blog-posts-grid');
@@ -205,7 +205,7 @@ class BlogLoader {
     const featuredPost = this.filteredPosts[0];
     const readTime = this.calculateReadTime(featuredPost.content);
     const blogUrl = `/blog/${featuredPost.slug}/`;
-    const imageHtml = featuredPost.image ? `<img src="${this.escapeHtml(featuredPost.image)}" alt="${this.escapeHtml(featuredPost.title)}" width="600" height="300" loading="eager">` : `<div class="featured-post-image-fallback">${featuredPost.emoji || '📖'}</div>`;
+    const imageHtml = featuredPost.image ? `<img src="${this.escapeHtml(featuredPost.image)}" alt="${this.escapeHtml(featuredPost.title)}" width="600" height="300" loading="eager">` : '<div class="featured-post-image-fallback"></div>';
 
     container.innerHTML = `
       <article class="featured-post">
@@ -217,9 +217,9 @@ class BlogLoader {
           <h2>${this.escapeHtml(featuredPost.title)}</h2>
           <p>${this.escapeHtml(featuredPost.excerpt)}</p>
           <div class="featured-post-meta">
-            <span>📅 ${this.formatDate(featuredPost.date)}</span>
-            <span>⏱️ ${readTime} min read</span>
-            <span>✍️ ${this.escapeHtml(featuredPost.author)}</span>
+            <span>${this.formatDate(featuredPost.date)}</span>
+            <span>${readTime} min read</span>
+            <span>${this.escapeHtml(featuredPost.author)}</span>
           </div>
           <a href="${blogUrl}" class="btn btn-primary featured-post-cta">
             Read Article
@@ -255,7 +255,7 @@ class BlogLoader {
     container.innerHTML = gridPosts.map(post => {
       const readTime = this.calculateReadTime(post.content);
       const blogUrl = `/blog/${post.slug}/`;
-      const imageHtml = post.image ? `<img src="${this.escapeHtml(post.image)}" alt="${this.escapeHtml(post.title)}" width="400" height="200" loading="lazy">` : `<div class="blog-post-image-fallback">${post.emoji || '📖'}</div>`;
+      const imageHtml = post.image ? `<img src="${this.escapeHtml(post.image)}" alt="${this.escapeHtml(post.title)}" width="400" height="200" loading="lazy">` : '<div class="blog-post-image-fallback"></div>';
       return `
         <article class="blog-post-card">
           <div class="blog-post-image">
@@ -299,7 +299,7 @@ class BlogLoader {
     const gridHtml = postsToAdd.map(post => {
       const readTime = this.calculateReadTime(post.content);
       const blogUrl = `/blog/${post.slug}/`;
-      const imageHtml = post.image ? `<img src="${this.escapeHtml(post.image)}" alt="${this.escapeHtml(post.title)}" width="400" height="200" loading="lazy">` : `<div class="blog-post-image-fallback">${post.emoji || '📖'}</div>`;
+      const imageHtml = post.image ? `<img src="${this.escapeHtml(post.image)}" alt="${this.escapeHtml(post.title)}" width="400" height="200" loading="lazy">` : '<div class="blog-post-image-fallback"></div>';
       return `
         <article class="blog-post-card">
           <div class="blog-post-image">
@@ -332,24 +332,34 @@ class BlogLoader {
     }
   }
 
-  // Handle newsletter signup
-  // No live provider is configured. The form is present for future use only.
-  handleNewsletterSignup(e) {
+  // Handle newsletter signup through the Resend-backed Worker.
+  async handleNewsletterSignup(e) {
     e.preventDefault();
     const form = e.target;
     const button = form.querySelector('button');
-    button.disabled = true;
-    button.textContent = 'Not yet available';
+    const email = form.elements.EMAIL?.value?.trim();
+    const consent = form.elements.newsletter_consent?.checked === true;
     const note = document.createElement('p');
     note.className = 'evidence-note';
-    note.textContent = 'Newsletter sign-up is not yet active. No data has been submitted.';
-    form.after(note);
-    setTimeout(() => {
+    button.disabled = true;
+    button.textContent = 'Subscribing...';
+    try {
+      const response = await fetch('/api/newsletter', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, newsletter_consent: consent }),
+      });
+      const payload = await response.json();
+      if (!response.ok) throw new Error(payload.error || 'Subscription failed');
+      note.textContent = 'Subscribed. You can unsubscribe using the link in any newsletter email.';
+      form.reset();
+    } catch (error) {
+      note.textContent = error.message || 'Subscription failed. Please try again.';
+    } finally {
       button.disabled = false;
       button.textContent = 'Subscribe';
-      note.remove();
-      form.reset();
-    }, 4000);
+      form.after(note);
+    }
   }
 
   // Calculate read time (words / 200 = minutes)
@@ -361,13 +371,13 @@ class BlogLoader {
   // Get category label
   getCategoryLabel(category) {
     const labels = {
-      'country-audits': '🌍 Country Audits',
-      'student-playbooks': '🎓 Student Playbooks',
-      'professional-playbooks': '💼 Professional Playbooks',
-      'business-playbooks': '📊 Business Playbooks',
-      'case-studies': '📖 Case Studies',
-      'policy-updates': '📰 Policy Updates',
-      'guides': '📚 Guides'
+      'country-audits': 'Country Audits',
+      'student-playbooks': 'Student Playbooks',
+      'professional-playbooks': 'Professional Playbooks',
+      'business-playbooks': 'Business Playbooks',
+      'case-studies': 'Case Studies',
+      'policy-updates': 'Policy Updates',
+      'guides': 'Guides'
     };
     return labels[category] || category;
   }
@@ -391,7 +401,7 @@ class BlogLoader {
     if (container) {
       container.innerHTML = `
         <div class="blog-empty-state" style="grid-column: 1 / -1;">
-          <h3>⚠️ Error</h3>
+          <h3>Error</h3>
           <p>${message}</p>
         </div>
       `;
