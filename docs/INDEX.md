@@ -5,6 +5,7 @@ This index links to maintained documentation. Repository code, tests, and config
 ## Current work
 
 - [Active sprint](project/ACTIVE_SPRINT.md) — verified deployment state and the walkthrough for the current blocker.
+- [Traffic growth tasks](project/TRAFFIC_GROWTH_TASKS.md) — unresolved traffic-growth, analytics, internal-link, refresh, distribution, and sitemap actions.
 - [Country coverage tasks](project/COUNTRY_COVERAGE_PHASES.md) — open engineering tasks only.
 - [Owner actions](OWNER_ACTIONS.md) — active owner-side blockers only.
 

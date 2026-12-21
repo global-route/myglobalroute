@@ -114,3 +114,4 @@ Your spouse or civil partner can apply for a Stamp 1G, which allows them to work
 - [Ireland Visa from Nigeria 2026](/blog/country-audits/ireland/ireland-visa-from-nigeria-2026/) — full country audit
 - [Ireland Nursing Visa — NMBI Registration 2026](/blog/guides/work/ireland-nursing-visa-nmbi-registration-2026/) — healthcare route
 - [Netherlands Highly Skilled Migrant Visa 2026](/blog/guides/work/netherlands-highly-skilled-migrant-visa-2026/) — comparable EU tech route
+- [Back to the full Europe Work Visa Hub](/blog/guides/work/europe-work-visas-africa-2026/)

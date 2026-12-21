@@ -149,3 +149,5 @@ Before working in the Gulf, check our [safety checklist](/pages/work-abroad-agen
 - ✓ Learn worker rights for each country
 
 **[Review verified Gulf work routes →](/pages/work-abroad-agent.html)**
+
+[Back to the full Middle East Work Visa Hub](/blog/guides/work/middle-east-work-visas-africa-2026/)

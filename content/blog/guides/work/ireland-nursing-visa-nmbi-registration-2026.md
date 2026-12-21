@@ -114,3 +114,5 @@ Nigerian nurses with degree-level qualifications and current NMCN registration a
 The [Work Abroad Agent](/pages/work-abroad-agent.html?skillLevel=skilled&occupation=healthcare) shows all countries with documented demand for nurses — Ireland, Germany, Canada, UK, Australia and more. Connect with verified agents, compare opportunities by salary and visa route, and avoid fake recruitment agencies.
 
 **[Find nursing routes →](/pages/work-abroad-agent.html?skillLevel=skilled&occupation=healthcare)**
+
+[Back to the full Europe Work Visa Hub](/blog/guides/work/europe-work-visas-africa-2026/)

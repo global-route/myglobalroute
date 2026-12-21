@@ -238,3 +238,5 @@ Breakdown: rent EUR 400–700, food EUR 200–300, transport EUR 50–100, insur
 ---
 
 *Found an error? [Report it →](/pages/contact.html)*
+
+[Back to the full Europe Work Visa Hub](/blog/guides/work/europe-work-visas-africa-2026/)

@@ -1,12 +1,18 @@
 # Active Sprint
 
+## Adsterra setup
+
+Adsterra native and SocialBar code is implemented locally through the consent-aware [adsterra-adapter.js](../../src/js/adsterra-adapter.js). It loads only after advertising consent is granted. Native and SocialBar are source-complete locally and have not been live-verified or deployed.
+
+The Adsterra Smartlink is not activated automatically. It should be placed only as an explicit, labeled user-facing link; automatic navigation or a hidden redirect is not configured.
+
 **Updated:** 2026-12-21
 
 ## Latest production deployment
 
 The latest deployed production commit is `2ac9d46db6ee48eedf5b5731e51db9dc4e310599` (`Fix consent-aware build verification`). GitHub Deploy runs [#172](https://github.com/global-route/myglobalroute/actions/runs/50883001438) and [#173](https://github.com/global-route/myglobalroute/actions/runs/50883013733) completed successfully. Browser Smoke [#876](https://github.com/global-route/myglobalroute/actions/runs/50882911734) and Lint [#879](https://github.com/global-route/myglobalroute/actions/runs/50882912124) also succeeded for this SHA.
 
-Local commit `18ac184c7b30d5c1bf68d88c3a0923482b17b6f1` contains blog emoji cleanup and task-document reconciliation, but is ahead of `origin/main` and not live yet.
+Local commits ahead of `origin/main` contain blog emoji cleanup, task-document reconciliation, Phase 2–4 traffic work, blocking consent changes, and Adsterra source setup. They are not live until pushed and deployed.
 
 The live homepage, `/blog/`, and calculator no longer contain the direct AdSense script tag; they reference the consent-aware `/js/admob-loader.js`. The live `/pages/blog` route returns HTTP 200 and now references `/js/blog-loader.js?v=2`, while `/css/blog.css?v=4` remains in use.
 
@@ -28,6 +34,8 @@ Blog metadata is reconciled in the current repository: 183 Markdown articles and
 
 ## Open work
 
+- Deploy and live-verify Adsterra native/SocialBar placements and blocking analytics consent.
+- Live-verify CTA mobile layout and named analytics event delivery.
 - Release and verify the remaining decorative emoji cleanup, then live-check `/pages/blog` and category routes.
 - Complete owner-dependent partner, eligibility, evidence, source-review, accessibility, legal, newsletter, and Search Console actions in [Owner Actions](../OWNER_ACTIONS.md).
 - See [COUNTRY_COVERAGE_PHASES.md](COUNTRY_COVERAGE_PHASES.md) for open engineering work.

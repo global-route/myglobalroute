@@ -36,6 +36,9 @@ GBL corporate tax: approximately 3% effective on foreign income<br>
 Primary source: Economic Development Board Mauritius (edbmauritius.org)
 </div>
 
+<div style="background:#eef4ff;border:1px solid #b8cae9;padding:1rem 1.25rem;margin:1.5rem 0;">
+<strong>Looking at remote work or long-stay residency?</strong> See the <a href="/blog/playbooks/professional/mauritius-all-visas-nomad-guide-2026/">full Mauritius Nomad and Visa Playbook</a> for Premium Visa, Occupation Permit, investor, student, retirement, and residency comparisons.
+</div>
 
 Mauritius is the most developed financial centre in Africa and one of the most accessible destinations for African professionals. It has three distinct routes depending on your profile: remote worker, employed professional, or investor/business owner.
 
@@ -109,3 +112,5 @@ For a full breakdown, see the [Mauritius Global Business Licence guide](/blog/pl
 ## Evidence note
 
 All figures sourced from the Economic Development Board Mauritius at `https://www.edbmauritius.org/` and the Financial Services Commission Mauritius at `https://www.fscmauritius.org/`, retrieved October 2026. Verify current requirements before applying.
+
+**Long-stay and remote-work comparison:** For Premium Visa, Occupation Permit, investor, student, retirement, and residency-route comparisons, see the [Mauritius Nomad and Visa Playbook](/blog/playbooks/professional/mauritius-all-visas-nomad-guide-2026/).

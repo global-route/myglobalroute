@@ -28,6 +28,10 @@ supersededBy: ""
 image: "/assets/blog/japan-visa-from-nigeria-2026-student-visa-mext-sch.jpg"
 ---
 
+<div class="route-cta" style="background:#eef4ff;border:1px solid #b8cae9;padding:1rem 1.25rem;margin:1.5rem 0;">
+<strong>Budget check:</strong> Compare savings and visa-cost readiness before choosing a route. <a href="/pages/calculator.html" style="display:inline-flex;align-items:center;min-height:44px;font-weight:700;">Open the Budget Calculator →</a>
+</div>
+
 Japan offers two evidence-gated pathways for Nigerian applicants: the student visa and the Engineer/Specialist in Humanities/International Services visa. Both require a Certificate of Eligibility (CoE) filed by your institution or employer before you apply at the embassy.
 
 ## Quick summary

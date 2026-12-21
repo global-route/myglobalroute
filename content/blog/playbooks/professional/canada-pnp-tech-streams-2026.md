@@ -113,4 +113,6 @@ The 600-point addition means your base CRS score becomes largely irrelevant once
 
 - [Canada Express Entry 2026](/blog/playbooks/professional/canada-express-entry-2026/)
 - [Canada Tech Visa 2026 — The Honest Version](/blog/playbooks/professional/canada-tech-express-entry-honest-guide-2026/)
+
+Before engaging a recruitment agent or paying any fee, review [How to Spot a Fake Travel Agent in Nigeria](/blog/guides/work/how-to-spot-fake-travel-agent-nigeria-2026/).
 - [Canada French Language PR Strategy 2026](/blog/playbooks/professional/canada-french-language-express-entry-strategy-2026/)

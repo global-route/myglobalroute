@@ -124,3 +124,4 @@ Start the German language preparation and recognition application in parallel wi
 - [Germany Care Work Visa (Pflegekräfte) 2026](/blog/guides/work/germany-care-work-visa-pflegekrafte-2026/)
 - [Germany Chancenkarte Visa 2026](/blog/playbooks/professional/germany-chancenkarte-visa-2026/)
 - [Germany Visa from Nigeria 2026](/blog/country-audits/germany/germany-visa-from-nigeria-2026/)
+- [Back to the full Europe Work Visa Hub](/blog/guides/work/europe-work-visas-africa-2026/)

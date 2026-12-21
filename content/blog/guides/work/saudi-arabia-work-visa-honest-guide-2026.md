@@ -117,3 +117,7 @@ If an agent is charging NGN 500,000+ for a Saudi work visa, ask for the employer
 3. Confirm your visa number on Absher before paying any agent
 4. Confirm the job title, salary, accommodation and working hours match what you were told
 5. Do not surrender your passport to your employer on arrival — passport confiscation is illegal in Saudi Arabia
+
+[Back to the full Middle East Work Visa Hub](/blog/guides/work/middle-east-work-visas-africa-2026/)
+
+For recruitment-risk checks, also read [How to Spot a Fake Travel Agent in Nigeria](/blog/guides/work/how-to-spot-fake-travel-agent-nigeria-2026/).

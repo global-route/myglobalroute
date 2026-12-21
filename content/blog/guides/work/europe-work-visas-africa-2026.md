@@ -30,6 +30,21 @@ Europe offers the most structured and verifiable work visa routes for African pr
 
 This post covers the five most relevant European work visa routes for African applicants in 2026 - with verified figures from official sources.
 
+<div class="route-cta" style="background:#eef4ff;border:1px solid #b8cae9;padding:1rem 1.25rem;margin:1.5rem 0;">
+<strong>Check your route:</strong> Narrow broad work-route options against your profile. <a href="/pages/visa-wizard.html" style="display:inline-flex;align-items:center;min-height:44px;font-weight:700;">Open the Visa Wizard →</a>
+</div>
+
+<div style="background:#eef4ff;border:1px solid #b8cae9;padding:1rem 1.25rem;margin:1.5rem 0;">
+<strong>Continue with a route-specific guide</strong>
+<ul>
+<li><a href="/blog/guides/work/ireland-critical-skills-software-engineers-2026/">Ireland Critical Skills for software engineers</a></li>
+<li><a href="/blog/guides/work/ireland-nursing-visa-nmbi-registration-2026/">Ireland nursing visa and NMBI registration</a></li>
+<li><a href="/blog/guides/work/germany-care-work-finding-employers-2026/">Germany care-work employer search</a></li>
+<li><a href="/blog/country-audits/bulgaria/bulgaria-visa-from-nigeria-2026/">Bulgaria visa from Nigeria</a></li>
+<li><a href="/blog/guides/study/france-campus-france-application-2026/">France Campus France application</a></li>
+</ul>
+</div>
+
 ## Germany - Two routes, two different profiles
 
 ### Route 1: Opportunity Card (Chancenkarte) - no job offer required

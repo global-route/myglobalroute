@@ -33,6 +33,19 @@ The market is also full of unverified claims. "Visa out in 3-5 days." "Salary 65
 
 This post covers what official sources actually confirm for each country - and what to watch out for.
 
+<div class="route-cta" style="background:#eef4ff;border:1px solid #b8cae9;padding:1rem 1.25rem;margin:1.5rem 0;">
+<strong>Check your route:</strong> Compare broad Gulf-route options against your profile. <a href="/pages/visa-wizard.html" style="display:inline-flex;align-items:center;min-height:44px;font-weight:700;">Open the Visa Wizard →</a>
+</div>
+
+<div style="background:#eef4ff;border:1px solid #b8cae9;padding:1rem 1.25rem;margin:1.5rem 0;">
+<strong>Continue with a route-specific guide</strong>
+<ul>
+<li><a href="/blog/guides/work/saudi-arabia-work-visa-honest-guide-2026/">Saudi Arabia work visa guide</a></li>
+<li><a href="/blog/guides/work/kafala-reform-tracker-2026/">Kafala reform tracker</a></li>
+<li><a href="/blog/guides/work/oman-freelance-visa-vs-employment-visa-2026/">Oman freelance visa vs employment visa</a></li>
+</ul>
+</div>
+
 ## The fundamental rule for all Gulf work visas
 
 **You cannot apply for a Gulf work visa independently. Every Gulf work visa requires employer sponsorship.**

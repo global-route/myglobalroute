@@ -114,6 +114,10 @@ Processing time: 4-8 weeks
 
 After arrival, you apply for a Bulgarian residence permit at the local Migration Directorate within 3 months.
 
+[Back to the full Europe Work Visa Hub](/blog/guides/work/europe-work-visas-africa-2026/)
+
+Before engaging a recruitment agent or paying any fee, review [How to Spot a Fake Travel Agent in Nigeria](/blog/guides/work/how-to-spot-fake-travel-agent-nigeria-2026/).
+
 ## Installment payments — what is true
 
 Some Bulgarian universities do offer semester-based payment — you pay per semester rather than the full annual tuition upfront. This is true for some institutions. It is not universal. Verify the payment terms directly with the specific university before relying on this.

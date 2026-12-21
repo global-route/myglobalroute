@@ -26,6 +26,10 @@ evidenceStatus: verified
 supersededBy: ""
 ---
 
+<div class="route-cta" style="background:#eef4ff;border:1px solid #b8cae9;padding:1rem 1.25rem;margin:1.5rem 0;">
+<strong>Budget check:</strong> Compare funds and savings readiness for the Opportunity Card. <a href="/pages/calculator.html" style="display:inline-flex;align-items:center;min-height:44px;font-weight:700;">Open the Budget Calculator →</a>
+</div>
+
 # Germany Chancenkarte Visa 2026: Europe's New Opportunity Card
 
 ## Quick Summary

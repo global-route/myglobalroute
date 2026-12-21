@@ -100,7 +100,6 @@
 
 html {
   scroll-behavior: smooth;
-  overflow-x: hidden;
 }
 
 body {
@@ -112,8 +111,6 @@ body {
   background-color: var(--color-page-bg);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden;
-  max-width: 100%;
 }
 
 /* Typography */
@@ -786,13 +783,21 @@ a:hover {
 
 /* Consent controls: persistent access to change or withdraw the stored choice. */
 #analytics-consent[hidden],
+#analytics-consent-backdrop[hidden],
 #analytics-consent-settings[hidden] {
   display: none !important;
 }
 
+#analytics-consent-backdrop {
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  background: rgb(15 23 42 / 72%);
+}
+
 #analytics-consent {
   position: fixed;
-  z-index: 10000;
+  z-index: 10001;
   inset-inline: 1rem;
   bottom: 1rem;
   max-width: 42rem;

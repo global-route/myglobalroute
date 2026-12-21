@@ -83,6 +83,7 @@
     } catch (_) {}
     if (storedAnalytics && ['granted', 'denied'].includes(storedAnalytics)) setConsent(storedAnalytics);
     if (storedAdvertising && ['granted', 'denied'].includes(storedAdvertising)) setAdvertisingConsent(storedAdvertising);
+    if (storedAdvertising === 'granted') loadAdsterraAdapter();
 
     const mount = document.body;
     if (!mount) return;
@@ -101,6 +102,9 @@
           syncConsentInputs(panel);
           panel.hidden = false;
           settings.hidden = true;
+          document.body?.classList.add('analytics-consent-required');
+          updateConsentBackdrop(true);
+          updateConsentPageBlocking(true);
           panel.querySelector('[data-consent-option="analytics"]')?.focus();
         }
       });
@@ -113,7 +117,7 @@
       banner.setAttribute('role', 'region');
       banner.setAttribute('aria-label', 'Analytics and advertising preferences');
       banner.setAttribute('aria-live', 'polite');
-      banner.innerHTML = '<p>Choose independently whether to allow analytics measurement and advertising storage. Your choice does not affect access to migration information.</p><div class="consent-options"><label><input type="checkbox" data-consent-option="analytics"> Allow analytics measurement</label><label><input type="checkbox" data-consent-option="advertising"> Allow advertising storage and eligible ad placements</label></div><div class="consent-actions"><button type="button" data-save-consent>Save choices</button><button type="button" data-reject-consent>Reject all optional measurement and advertising</button></div>';
+      banner.innerHTML = '<p>Allow analytics measurement to continue. Advertising storage is optional and can remain off.</p><div class="consent-options"><label><input type="checkbox" data-consent-option="analytics"> Allow analytics measurement</label><label><input type="checkbox" data-consent-option="advertising"> Allow advertising storage and eligible ad placements</label></div><p id="analytics-consent-error" role="alert" hidden>Analytics consent is required to continue.</p><div class="consent-actions"><button type="button" data-save-consent>Allow and continue</button></div>';
       mount.appendChild(banner);
     }
 
@@ -123,24 +127,56 @@
     if (saveButton && saveButton.dataset.consentBound !== 'true') {
       saveButton.dataset.consentBound = 'true';
       saveButton.addEventListener('click', () => {
-        const analyticsChoice = banner.querySelector('[data-consent-option="analytics"]')?.checked ? 'granted' : 'denied';
+        const analyticsAllowed = banner.querySelector('[data-consent-option="analytics"]')?.checked;
+        const error = banner.querySelector('#analytics-consent-error');
+        if (!analyticsAllowed) {
+          if (error) error.hidden = false;
+          banner.querySelector('[data-consent-option="analytics"]')?.focus();
+          return;
+        }
+        if (error) error.hidden = true;
+        const analyticsChoice = 'granted';
         const advertisingChoice = banner.querySelector('[data-consent-option="advertising"]')?.checked ? 'granted' : 'denied';
         persistConsentChoices(analyticsChoice, advertisingChoice, analyticsKey, advertisingKey, banner, settings);
       });
     }
 
-    const rejectButton = banner.querySelector('[data-reject-consent]');
-    if (rejectButton && rejectButton.dataset.consentBound !== 'true') {
-      rejectButton.dataset.consentBound = 'true';
-      rejectButton.addEventListener('click', () => {
-        syncConsentInputs(banner, false, false);
-        persistConsentChoices('denied', 'denied', analyticsKey, advertisingKey, banner, settings);
-      });
-    }
-
-    banner.hidden = consentState !== 'unknown' && advertisingConsentState !== 'unknown';
-    settings.hidden = !banner.hidden;
+    const requiresChoice = consentState !== 'granted';
+    banner.hidden = !requiresChoice;
+    settings.hidden = requiresChoice;
     settings.setAttribute('aria-label', `Privacy settings; analytics ${consentState}, advertising ${advertisingConsentState}`);
+    document.body?.classList.toggle('analytics-consent-required', requiresChoice);
+    updateConsentBackdrop(requiresChoice);
+    updateConsentPageBlocking(requiresChoice);
+  }
+
+  function updateConsentBackdrop(required) {
+    if (typeof document === 'undefined') return;
+    let backdrop = document.getElementById('analytics-consent-backdrop');
+    if (required && !backdrop) {
+      backdrop = document.createElement('div');
+      backdrop.id = 'analytics-consent-backdrop';
+      backdrop.setAttribute('aria-hidden', 'true');
+      document.body.appendChild(backdrop);
+    }
+    if (backdrop) backdrop.hidden = !required;
+  }
+
+  function updateConsentPageBlocking(required) {
+    if (typeof document === 'undefined' || !document.body) return;
+    [...document.body.children].forEach(element => {
+      if (['SCRIPT', 'STYLE', 'LINK'].includes(element.tagName)) return;
+      if (['analytics-consent', 'analytics-consent-backdrop', 'analytics-consent-settings'].includes(element.id)) return;
+      if (required) {
+        if (!element.inert) {
+          element.dataset.analyticsConsentInert = 'true';
+          element.inert = true;
+        }
+      } else if (element.dataset.analyticsConsentInert === 'true') {
+        element.inert = false;
+        delete element.dataset.analyticsConsentInert;
+      }
+    });
   }
 
   function syncConsentInputs(panel, analyticsGranted = consentState === 'granted', advertisingGranted = advertisingConsentState === 'granted') {
@@ -160,8 +196,22 @@
     banner.hidden = true;
     settings.hidden = false;
     settings.setAttribute('aria-label', `Privacy settings; analytics ${analyticsChoice}, advertising ${advertisingChoice}`);
+    document.body?.classList.remove('analytics-consent-required');
+    updateConsentBackdrop(false);
+    updateConsentPageBlocking(false);
     root.GlobalRoute?.Monetization?.refreshAfterConsent?.();
+    if (advertisingChoice === 'granted') loadAdsterraAdapter();
     settings.focus();
+  }
+
+  function loadAdsterraAdapter() {
+    if (typeof document === 'undefined') return;
+    if (document.querySelector('script[data-adsterra-adapter]')) return;
+    const script = document.createElement('script');
+    script.defer = true;
+    script.dataset.adsterraAdapter = '1';
+    script.src = '/js/adsterra-adapter.js';
+    document.head.appendChild(script);
   }
 
   function setConsent(state) {

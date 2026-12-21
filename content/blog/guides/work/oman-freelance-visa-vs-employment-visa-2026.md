@@ -77,3 +77,7 @@ Ask the agent: "Who is my employer in Oman?"
 If they can name a specific employer with a registered business, you are looking at an employment visa. The employer should pay for it.
 
 If they cannot name a specific employer, you are being asked to pay for a visa to travel to Oman without a confirmed job. That is a different risk entirely.
+
+[Back to the full Middle East Work Visa Hub](/blog/guides/work/middle-east-work-visas-africa-2026/)
+
+For recruitment-risk checks, also read [How to Spot a Fake Travel Agent in Nigeria](/blog/guides/work/how-to-spot-fake-travel-agent-nigeria-2026/).

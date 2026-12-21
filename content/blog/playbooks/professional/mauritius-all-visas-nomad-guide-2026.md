@@ -41,6 +41,14 @@ Mauritius passport: visa-free to ~156 countries including EU Schengen and UK<br>
 Primary source: Economic Development Board Mauritius (edbmauritius.org)
 </div>
 
+<div class="route-cta" style="background:#eef4ff;border:1px solid #b8cae9;padding:1rem 1.25rem;margin:1.5rem 0;">
+<strong>Check your route:</strong> Compare your profile against documented pathway options. <a href="/pages/visa-wizard.html" style="display:inline-flex;align-items:center;min-height:44px;font-weight:700;">Open the Visa Wizard →</a>
+</div>
+
+<div style="background:#eef4ff;border:1px solid #b8cae9;padding:1rem 1.25rem;margin:1.5rem 0;">
+<strong>Applying with a Nigerian passport?</strong> Read the <a href="/blog/country-audits/mauritius/mauritius-visa-from-nigeria-2026/">Nigeria-specific entry and proof-of-funds audit</a> for arrival, document, and refusal-risk guidance.
+</div>
+
 Mauritius is the only African country with a passport that opens the EU Schengen area, the UK, Singapore and most of Asia without a prior visa appointment. It is also the only African country with a dedicated remote work visa, a holding company structure used by global private equity, and a retirement permit that requires no employment at all.
 
 Most guides cover one route. This post covers all six — and explains the 5-year residence play that most people miss.
@@ -196,6 +204,8 @@ After 3 continuous years on an Occupation Permit, apply for the 10-year permit. 
 Mauritius citizenship by naturalisation requires a period of continuous legal residence and is at the discretion of the Minister of Home Affairs. The exact qualifying period is not fixed by statute in the same way as some countries — it is assessed on a case-by-case basis. Genuine residence, economic contribution, and clean record are the key factors.
 
 **The honest caveat:** Mauritian citizenship is not a guaranteed outcome of 5 years' residence. It is a discretionary process. The 10-year permit is the realistic target for most applicants — it provides stable long-term residence and the practical benefits of living in Mauritius without the uncertainty of a citizenship application.
+
+**Nigeria-specific entry guidance:** If you are applying with a Nigerian passport, read the [Mauritius visa from Nigeria audit](/blog/country-audits/mauritius/mauritius-visa-from-nigeria-2026/) for visa-free entry, required documents, proof of funds, arrival preparation, and refusal-risk guidance.
 
 ---
 

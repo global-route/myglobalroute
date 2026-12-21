@@ -27,6 +27,10 @@ supersededBy: ""
 image: "/assets/blog/australia-dama-regional-stream-2026-the-employer-s.jpg"
 ---
 
+<div class="route-cta" style="background:#eef4ff;border:1px solid #b8cae9;padding:1rem 1.25rem;margin:1.5rem 0;">
+<strong>Budget check:</strong> Compare relocation savings and cost readiness for a regional route. <a href="/pages/calculator.html" style="display:inline-flex;align-items:center;min-height:44px;font-weight:700;">Open the Budget Calculator →</a>
+</div>
+
 Australia's standard skilled migration pathways - the 189, 190 and 491 points-tested visas - are competitive, quota-driven and increasingly difficult for African applicants to access without high CRS scores or state nomination. The Designated Area Migration Agreement (DAMA) system is different. It is employer-driven, regionally focused, and carries concessions that do not exist anywhere else in the Australian migration system.
 
 
