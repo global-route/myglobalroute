@@ -1,46 +1,43 @@
-# Deployed Site Verification
+# Deployed-Site Verification
 
-> **Updated 2026-11-05:** Production origin is confirmed: `https://mypathway2global.org.uk` on Cloudflare Workers. The "do not use until verified" note below is historical. The route `/pages/find-my-route.html` is now `/pages/find-mypathway.html`.
+Production origin: `https://mypathway2global.org.uk` on Cloudflare Workers.
 
-## Purpose
+## Automated check
 
-Verify an authoritative deployed Global Route origin without guessing a hostname or restoring stale production metadata.
-
-## Required input
-
-Set `PRODUCTION_URL` to the verified deployment origin, for example:
-
-```bash
-PRODUCTION_URL=https://verified.example npm run deploy:verify
+```powershell
+$env:PRODUCTION_URL = "https://mypathway2global.org.uk"
+npm run deploy:verify
 ```
 
-Do not use `myglobalroute.com` until DNS/deployment ownership has been independently verified. Historical `*.netlify.app` references are documentation hints only, not proof of the active deployment.
+The verifier checks the configured origin and rejects unexpected redirects. A successful build or CI deployment alone does not prove that the expected revision is live.
 
-## Routes checked
+## Browser smoke check
+
+After deployment, verify:
 
 - `/`
-- `/pages/find-my-route.html`
 - `/pages/countries.html`
 - `/pages/calculator.html`
+- `/pages/find-mypathway.html`
+- `/pages/visa-wizard.html`
+- `/pages/work-abroad-agent.html`
+- `/blog/`
+- `/sitemap.xml`
 - `/data/countries.json`
 - `/data/pathways.json`
-- `/robots.txt`
-- `/sitemap.xml`
 
-The verifier rejects non-2xx/3xx responses and unexpected cross-origin redirects.
+Check page rendering, mobile layout, key interactions, official-source links, browser-console errors, and the deployed revision. Record failures in the active task rather than creating a separate completion report.
 
-## Release use
+## Advertising consent and AdSense preview
 
-This check is intentionally not part of the normal offline pm run verify` command because the authoritative origin is not yet known. Once the deployment is verified, run it as a release gate and then regenerate canonical, Open Graph, robots and sitemap URLs from the same origin source of truth.
+- With advertising consent denied, visit the homepage, blog, calculator, and playbook pages. In the Network panel, confirm there are no requests to `adsbygoogle.js` and no AdSense ad frames.
+- Grant advertising consent and reload an ad-enabled page. Confirm the consent-aware adapter loads AdSense once and mounts only eligible manual ad slots.
+- The “can't preview this area ... in an IFRAME” message belongs to AdSense's settings preview; it was not present in the live page DOM. Do not remove site iframe content to clear a preview-only message.
 
+## Blog release checks
 
-## Evidence refresh and CSP hardening — 2026-10-11
-
-Official source review completed for four evidence claims across Canada, Australia and Sweden. Canada study-finance records now explicitly reflect the living-funds schedule effective 2026-09-01 (CAD 23,448 for one person outside Quebec, excluding tuition/transportation; Quebec has separate rules). Australia SkillSelect EOI guidance was rechecked; the processing-priority claim was corrected from the superseded Direction 119 to Directions 121/122 effective 2026-09-19. Sweden salary guidance was rechecked: SEK 34,470/month is the current 90%-of-median threshold for covered cases, with transitional/exempt categories retained. Two duplicate Canada finance records were refreshed consistently. Only these checked records had retrieval/review metadata changed.
-
-CSP config in `public/_headers` and etlify.toml` now includes `base-uri 'self'`, `object-src 'none'` and `upgrade-insecure-requests`; a regression test is added to enforce parity. Cloudflare reports a successful production build check on the previous head, but public origin/deployed-content equality remains unverified. Repository visibility is public; branch protection could not be inspected due integration permissions, so issue #2 remains open.
-
-
-## Origin validation hardening — 2026-10-11
-
-The deployed-site verifier now rejects HTTP origins and requires HTTPS before making any network requests. This aligns the manual production check with the project's HTTPS-only security baseline. An origin must still be independently confirmed; a successful Cloudflare production build check alone does not prove the public hostname or deployed registry equality.
+- [ ] On `/pages/blog`, confirm the blog stylesheet uses a new `?v=` value and Fuse.js is not requested at initial load.
+- [ ] Focus or click the blog search field. Confirm the versioned `/js/blog-loader.js` is loaded and Fuse.js is requested only after interaction. Test with an existing service-worker client as well as a fresh browser profile.
+- [ ] Confirm a blog-card image keeps its source aspect ratio rather than cropping the artwork.
+- [ ] On an article page, scroll past 600px; confirm `↑ Top` appears and clicking it returns the page to the top.
+- [ ] Confirm article pages with omitted tags still render valid inline JavaScript (`tags: []`).

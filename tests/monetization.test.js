@@ -1,4 +1,16 @@
 const Monetization = require('../src/js/monetization');
+const fs = require('fs');
+const path = require('path');
+
+const adEnabledTemplates = [
+  'src/index.html',
+  'content/blog/index.njk',
+  'src/pages/blog.html',
+  'src/pages/calculator.html',
+  'src/pages/student-playbook.html',
+  'src/pages/professional-playbook.html',
+  'src/pages/business-playbook.html'
+];
 
 describe('monetization configuration', () => {
   test('keeps ad inventory configuration-driven', () => {
@@ -37,4 +49,16 @@ describe('monetization configuration', () => {
     expect(Monetization.canRenderAd('ad_homepage_secondary', 'home', true)).toBe(true);
   });
 
+  test.each(adEnabledTemplates)(
+    '%s loads AdSense only through the consent-aware adapter',
+    (templatePath) => {
+      const source = fs.readFileSync(
+        path.join(__dirname, '..', templatePath),
+        'utf8'
+      );
+
+      expect(source).not.toContain('pagead/js/adsbygoogle.js');
+      expect(source).toContain('/js/admob-loader.js');
+    }
+  );
 });

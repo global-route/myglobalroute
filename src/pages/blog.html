@@ -31,7 +31,6 @@
   }
   </script>
   <meta property="og:url" content="https://mypathway2global.org.uk/pages/blog">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8077583188666813" crossorigin="anonymous"></script>
 </head>
 <body data-page-type="blog">
   <a href="#main" class="skip-link">Skip to main content</a>
@@ -51,9 +50,9 @@
           <span></span>
           <span></span>
         </button>
-        <ul class="nav-menu"><li><a href="/" aria-label="Home"><svg class="nav-home-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10.707 2.293a1 1 0 0 0-1.414 0l-7 7A1 1 0 0 0 3 11h1v6a1 1 0 0 0 1 1h4v-4h2v4h4a1 1 0 0 0 1-1v-6h1a1 1 0 0 0 .707-1.707l-7-7z"/></svg></a></li><li><a href="/pages/countries.html">Countries</a></li><li><a href="/pages/find-mypathway.html">Find MyPathway</a></li><li><a href="/pages/visa-wizard.html" class="nav-cta">Visa Wizard</a></li><li><a href="/pages/work-abroad-agent.html">Work Abroad</a></li>    <li><a href="/pages/calculator.html">Calculator</a></li><li><a href="/blog/">Blog</a></li><li><a href="/pages/about.html">About</a></li></ul>
+        <ul class="nav-menu"><li><a href="/">Home</a></li><li><a href="/pages/countries.html">Countries</a></li><li><a href="/pages/find-mypathway.html">Find MyPathway</a></li><li><a href="/pages/visa-wizard.html" class="nav-cta">Visa Wizard</a></li><li><a href="/pages/work-abroad-agent.html">Work Abroad</a></li>    <li><a href="/pages/calculator.html">Calculator</a></li><li><a href="/blog/">Blog</a></li><li><a href="/pages/about.html">About</a></li></ul>
       </nav>
-      <button class="search-trigger" id="search-trigger" aria-label="Search (⌘K)" title="Search (⌘K)"><span class="search-trigger-icon">⎕</span><span class="search-trigger-label">Search</span><kbd>⌘K</kbd></button>
+      <button class="search-trigger" id="search-trigger" aria-label="Search" title="Search">Search</button>
     </div>
   </header>
 
@@ -93,8 +92,12 @@
         <!-- Email capture -->
         <div class="ns_callout">
           <p><strong>New guides by email.</strong> Country audits and policy updates, when published.</p>
-          <form class="email-capture-form" action="https://assets.mailchimpusercontent.com/signup" method="post" target="_blank" rel="noopener" aria-label="Email signup">
+          <form id="blog-newsletter-form" class="email-capture-form" action="/api/newsletter" method="post" aria-label="Email signup">
             <input type="email" name="EMAIL" placeholder="your@email.com" required aria-label="Email address" class="email-capture-input">
+            <label style="display:block;font-size:0.75rem;margin-top:0.5rem;">
+              <input type="checkbox" name="newsletter_consent" value="true" required>
+              I agree to receive MyPathway2Global email updates.
+            </label>
             <button type="submit" class="btn btn-primary" style="width:100%;margin-top:0.5rem;">Notify me</button>
             <p style="font-size:0.75rem;margin-top:0.5rem;opacity:0.8;">No spam. Unsubscribe any time. See <a href="/pages/privacy.html">privacy policy</a>.</p>
           </form>
@@ -143,6 +146,6 @@
   <script src="/js/admob-loader.js" defer></script>
   <script src="/js/analytics.js" defer></script>
   <script src="/js/app.js" defer></script>
-  <script src="/js/blog-loader.js"></script>
+  <script src="/js/blog-loader.js?v=2"></script>
 <script src="/js/search-modal.js" defer></script></body>
 </html>
