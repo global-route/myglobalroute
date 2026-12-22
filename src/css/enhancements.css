@@ -2273,6 +2273,13 @@ p a:hover, li a:hover, td a:hover {
   }
 }
 
+/* Override carousel media query padding at 768px+ */
+@media (min-width: 768px) {
+  .fi-grid .fi-card {
+    padding: 0; /* must re-declare inside media query to beat carousel @768px rule */
+  }
+}
+
 /* 3 col at 1024px+ */
 @media (min-width: 1024px) {
   .fi-grid .fi-card {
