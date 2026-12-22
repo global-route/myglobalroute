@@ -2263,6 +2263,31 @@ p a:hover, li a:hover, td a:hover {
   border: 1px solid var(--color-neutral-200);
   border-radius: 6px;
   background: white;
+  overflow: hidden; /* clips the image to the card's border-radius */
+}
+
+/* Reset the carousel bleed-margin so the image sits cleanly inside the card */
+.fi-grid .fi-card .fi-card-img {
+  margin: 0 !important;
+  width: 100% !important;
+  height: 180px;
+  border-radius: 0; /* card overflow:hidden handles the top corners */
+  display: block;
+}
+
+@media (min-width: 768px) {
+  .fi-grid .fi-card .fi-card-img {
+    height: 200px;
+  }
+}
+
+/* Keep card-body padding tidy — the image is no longer a bleed element */
+.fi-grid .fi-card .fi-card-body {
+  padding: 1.25rem 1.25rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  flex: 1;
 }
 
 .fi-browse-link {
