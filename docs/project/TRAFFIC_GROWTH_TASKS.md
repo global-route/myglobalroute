@@ -8,7 +8,7 @@ This document contains only unresolved traffic-growth work. Completed URL checks
 
 - [x] Choose and activate a JS analytics provider, or document why the existing Sabilytics implementation satisfies the measurement requirement. **Repository evidence:** Sabilytics is the existing eager JS analytics provider.
 - [ ] Confirm analytics consent/CSP behavior and verify live firing in a real browser and private/incognito session. **Repository implementation:** blocking analytics consent, optional advertising, and no reject/close control are implemented locally; live Sabilytics and CSP verification remains. **Caution:** 32 source templates/pages still contain eager Sabilytics tags, so blocking consent content alone does not prevent analytics firing without consent.
-- [ ] Configure and live-verify Adsterra placements. Native and SocialBar source is implemented locally and load only after advertising consent; Smartlink remains a manual link placement and should not redirect automatically.
+- [ ] Configure and live-verify Adsterra placements. Native and SocialBar source is in pushed commit `3e8f3e3` and loads only after advertising consent; Smartlink remains a manual link placement and should not redirect automatically.
 - [ ] Export 30–90 days of Google Search Console Pages and Queries data.
 - [ ] Record baseline Top 15 pages, striking-distance queries at positions 8–20, and the four named high-traffic pages.
 - [ ] Audit Cloudflare AI Crawl Control and identify/document the source of the 2026-12-09–17 US desktop spike.
