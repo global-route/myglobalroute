@@ -8,17 +8,24 @@ The Adsterra Smartlink is not activated automatically. It should be placed only 
 
 **Updated:** 2026-12-21
 
+## Next task
+
+**UP NEXT — Analytics consent/Sabilytics live verification**
+
+Before other traffic work: verify analytics consent/CSP behavior and `/api/e` firing in fresh/private and existing service-worker profiles. Sabilytics tags are still eager in source; if eager capture is intentional, record that policy instead of claiming consent-gated analytics.
+
+1. Fresh/incognito page load: record Sabilytics script, `/api/e` requests, statuses, and consent state.
+2. Existing `mp2g-v3` profile: hard refresh/unregister stale workers and repeat.
+3. Record Cloudflare Insights CSP blocks separately from Sabilytics failures.
+4. After analytics is verified, Adsterra native/SocialBar becomes the next live placement check.
+
 ## Latest production deployment
 
-The latest pushed/deployed commit is `3e8f3e3a7b637f39a11a45d991d5aaccf4a83f9e` (`Add consent-aware Adsterra and traffic growth updates`). GitHub Deploy runs #174 and #175 and Browser Smoke #877 succeeded. Wrangler recorded 100%-traffic deployments after those runs.
-
-Existing `mp2g-v1` service-worker clients may still show cached older consent UI; the cache name is now bumped to `mp2g-v2` so new installations/updated workers replace the old static-JS cache.
-
-The `mp2g-v2` bump is currently local and not deployed. Until it is pushed and deployed, existing service-worker profiles may continue to run the older analytics/consent implementation even though GitHub/Wrangler deploy `3e8f3e3`.
+The latest cache-busting commit is `e967f2639b5fefbaae96df3c0900530139f11eb4` (`Version consent and Adsterra assets`). GitHub Deploy runs #186 and #187 and Browser Smoke #883 and Lint #886 succeeded. Live versioned assets and `mp2g-v3` are deployed.
 
 The live homepage, `/blog/`, and calculator no longer contain the direct AdSense script tag; they reference the consent-aware `/js/admob-loader.js`. The live `/pages/blog` route returns HTTP 200 and now references `/js/blog-loader.js?v=2`, while `/css/blog.css?v=4` remains in use.
 
-Targeted local validation passed: monetization/performance tests and the production build. Browser Smoke and lint pass for deployed commit `2ac9d46`.
+Focused consent/performance tests pass locally, `test:e2e` passed, and live versioned analytics/Adsterra assets return HTTP 200.
 
 ## Current platform snapshot
 
@@ -36,7 +43,7 @@ Blog metadata is reconciled in the current repository: 183 Markdown articles and
 
 ## Open work
 
-- Live-verify Adsterra native/SocialBar placements and blocking analytics consent. Existing clients may need a service-worker update/reload.
+- Live-verify Adsterra native/SocialBar placements after analytics/Sabilytics verification.
 - Live-verify CTA mobile layout and named analytics event delivery.
 - Release and verify the remaining decorative emoji cleanup, then live-check `/pages/blog` and category routes.
 - Complete owner-dependent partner, eligibility, evidence, source-review, accessibility, legal, newsletter, and Search Console actions in [Owner Actions](../OWNER_ACTIONS.md).
