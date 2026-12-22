@@ -210,7 +210,7 @@
     const script = document.createElement('script');
     script.defer = true;
     script.dataset.adsterraAdapter = '1';
-    script.src = '/js/adsterra-adapter.js';
+    script.src = '/js/adsterra-adapter.js?v=2';
     document.head.appendChild(script);
   }
 

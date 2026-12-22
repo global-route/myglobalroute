@@ -1,5 +1,5 @@
 /* MyPathway2Global — Service Worker (CP-4-T1) */
-const CACHE = 'mp2g-v2';
+const CACHE = 'mp2g-v3';
 const PRECACHE = [
   '/data/pathways.json',
   '/data/countries.json',

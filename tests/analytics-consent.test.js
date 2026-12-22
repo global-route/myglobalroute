@@ -30,6 +30,6 @@ describe('blocking analytics consent', () => {
     );
 
     expect(source).toContain("if (advertisingChoice === 'granted') loadAdsterraAdapter();");
-    expect(source).toContain("script.src = '/js/adsterra-adapter.js';");
+    expect(source).toContain("script.src = '/js/adsterra-adapter.js?v=2';");
   });
 });
