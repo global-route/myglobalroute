@@ -2242,46 +2242,59 @@ p a:hover, li a:hover, td a:hover {
 }
 
 /* -- FEATURED INTELLIGENCE GRID (replaces 30-slide carousel) -- */
+/* Flexbox + justify-content:center so the last row of cards stays centered */
 .fi-grid {
-  display: grid;
-  grid-template-columns: 1fr;
+  display: flex;
+  flex-wrap: wrap;
   gap: 1.5rem;
+  justify-content: center;
 }
 
-@media (min-width: 640px) {
-  .fi-grid { grid-template-columns: repeat(2, 1fr); }
-}
-
-@media (min-width: 1024px) {
-  .fi-grid { grid-template-columns: repeat(3, 1fr); }
-}
-
-/* Override carousel flex-sizing when cards are inside the static grid */
+/* 1 col by default (< 640px) */
 .fi-grid .fi-card {
-  flex: unset;
+  flex: 1 1 100%;
+  max-width: 100%;
   min-height: 0;
   border: 1px solid var(--color-neutral-200);
   border-radius: 6px;
   background: white;
-  overflow: hidden; /* clips the image to the card's border-radius */
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
 }
 
-/* Reset the carousel bleed-margin so the image sits cleanly inside the card */
-.fi-grid .fi-card .fi-card-img {
-  margin: 0 !important;
-  width: 100% !important;
-  height: 180px;
-  border-radius: 0; /* card overflow:hidden handles the top corners */
-  display: block;
-}
-
-@media (min-width: 768px) {
-  .fi-grid .fi-card .fi-card-img {
-    height: 200px;
+/* 2 col at 640px+ */
+@media (min-width: 640px) {
+  .fi-grid .fi-card {
+    flex: 1 1 calc(50% - 0.75rem);
+    max-width: calc(50% - 0.75rem);
   }
 }
 
-/* Keep card-body padding tidy — the image is no longer a bleed element */
+/* 3 col at 1024px+ */
+@media (min-width: 1024px) {
+  .fi-grid .fi-card {
+    flex: 0 0 calc(33.33% - 1rem);
+    max-width: calc(33.33% - 1rem);
+  }
+}
+
+/* -- FI-GRID IMAGE — independent of carousel .fi-card-img -- */
+/* Separate class used only inside .fi-grid; zero cascade conflict with carousel CSS */
+.fi-grid-img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  object-position: left center; /* OG thumbnails have title text on the LEFT side */
+  flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  .fi-grid-img { height: 200px; }
+}
+
+/* Card body padding — image no longer uses a bleed technique */
 .fi-grid .fi-card .fi-card-body {
   padding: 1.25rem 1.25rem 1rem;
   display: flex;
