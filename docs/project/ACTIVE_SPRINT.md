@@ -36,11 +36,16 @@ Blog metadata is reconciled in the current repository: 183 Markdown articles and
 
 ## Open work
 
-- Deploy and live-verify Adsterra native/SocialBar placements and blocking analytics consent. Existing clients may need a service-worker update/reload.
+- Live-verify Adsterra native/SocialBar placements and blocking analytics consent. Existing clients may need a service-worker update/reload.
 - Live-verify CTA mobile layout and named analytics event delivery.
 - Release and verify the remaining decorative emoji cleanup, then live-check `/pages/blog` and category routes.
 - Complete owner-dependent partner, eligibility, evidence, source-review, accessibility, legal, newsletter, and Search Console actions in [Owner Actions](../OWNER_ACTIONS.md).
 - See [COUNTRY_COVERAGE_PHASES.md](COUNTRY_COVERAGE_PHASES.md) for open engineering work.
+
+## Recently completed
+
+- Visa Wizard navigation is live across deployed pages.
+- Sweden and Switzerland professional guides are deployed and return HTTP 200.
 
 ## Sitemap and SEO recovery (2026-12-21)
 

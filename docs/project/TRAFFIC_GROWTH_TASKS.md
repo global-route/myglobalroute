@@ -84,6 +84,11 @@ This document contains only unresolved traffic-growth work. Completed URL checks
 - [ ] Prepare two or more shareable country/checklist assets for WhatsApp/Telegram.
 - [ ] Confirm social/messaging traffic is measurable in analytics; WhatsApp/Telegram may appear as direct traffic.
 
+## Recently completed repository/live checks
+
+- [x] Visa Wizard navigation is live on deployed pages.
+- [x] Sweden and Switzerland professional guides are live and return HTTP 200.
+
 ## Acceptance still open
 
 - [ ] Human traffic is isolated from bots and verified through JS analytics.
