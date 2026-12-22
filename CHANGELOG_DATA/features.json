@@ -24,8 +24,8 @@
       "category": "core_tool",
       "versionAdded": "2026-11-09",
       "status": "live",
-      "description": "4-step wizard matching skilled/semi-skilled workers to verified agents + real-time agent notifications via /api/agent-lead worker",
-      "lastUpdated": "2026-12-02"
+      "description": "Four-step wizard matching users to verified agents with Cloudflare Worker lead routing",
+      "lastUpdated": "2026-12-19"
     },
     {
       "id": "BUDGET_CALCULATOR",
@@ -51,8 +51,17 @@
       "category": "content",
       "versionAdded": "2026-09-01",
       "status": "live",
-      "description": "166 posts across 7 categories with verified evidence trails",
-      "lastUpdated": "2026-11-28"
+      "description": "203 Markdown articles across 7 categories; blog search metadata reconciliation remains open",
+      "lastUpdated": "2026-12-20"
+    },
+    {
+      "id": "NEWSLETTER_SIGNUP",
+      "name": "Newsletter signup",
+      "category": "platform",
+      "versionAdded": "2026-12-19",
+      "status": "verification_pending",
+      "description": "Explicit-consent signup through the Resend-backed Cloudflare Worker; positive production signup check remains open",
+      "lastUpdated": "2026-12-19"
     }
   ]
 }

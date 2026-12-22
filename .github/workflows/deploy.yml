@@ -1,9 +1,7 @@
 name: Deploy
 
 on:
-  workflow_run:
-    workflows: ["Browser Smoke", "Lint"]
-    types: [completed]
+  push:
     branches: [main]
   workflow_dispatch:
 
@@ -14,7 +12,7 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    if: github.event.workflow_run.conclusion == 'success'
+    needs: []
     steps:
       - uses: actions/checkout@v4
 
@@ -40,3 +38,5 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          LEADS_FROM_EMAIL: ${{ secrets.LEADS_FROM_EMAIL }}

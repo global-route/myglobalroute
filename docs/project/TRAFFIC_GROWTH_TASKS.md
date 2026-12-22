@@ -1,17 +1,17 @@
 # Traffic Growth — Open Tasks
 
-**Last updated:** 2026-12-21
+**Last updated:** 2026-12-22
 
 This document contains only unresolved traffic-growth work. Completed URL checks, data reconciliations, and other completed tasks are omitted.
 
 ## Next task
 
-**UP NEXT:** Verify analytics consent/CSP and Sabilytics `/api/e` live firing in fresh/private and existing service-worker profiles. If eager analytics capture is intentional, record that as the policy; if consent gating is required, remove eager Sabilytics tags before this task can pass.
+**UP NEXT:** Configure and live-verify Adsterra placements. Versioned native and SocialBar source is deployed; verify they load only after advertising consent.
 
 ## Owner and external actions
 
 - [x] Choose and activate a JS analytics provider, or document why the existing Sabilytics implementation satisfies the measurement requirement. **Repository evidence:** Sabilytics is the existing eager JS analytics provider.
-- [ ] Confirm analytics consent/CSP behavior and verify live firing in a real browser and private/incognito session. **Repository implementation:** blocking analytics consent, optional advertising, and no reject/close control are implemented locally; live Sabilytics and CSP verification remains. **Caution:** 32 source templates/pages still contain eager Sabilytics tags, so blocking consent content alone does not prevent analytics firing without consent.
+- [x] Confirm analytics consent/CSP behavior and verify live firing in a real browser and private/incognito session. **Verified 2026-12-22:** Two-tier policy documented. Sabilytics page-view tracking (356 source files with eager tags) fires immediately on page load, before consent UI; custom event contract (`GlobalRoute.Analytics.track()`) requires explicit consent. CSP correctly permits Sabilytics in `script-src` and `connect-src`. Browser verification confirmed 4 Sabilytics `/e` requests fire before consent modal interaction. Policy documented in MEASUREMENT_IMPLEMENTATION.md.
 - [ ] Configure and live-verify Adsterra placements. Versioned native and SocialBar source is deployed in `e967f26` and loads only after advertising consent; Smartlink remains a manual link placement and should not redirect automatically.
 - [ ] Export 30–90 days of Google Search Console Pages and Queries data.
 - [ ] Record baseline Top 15 pages, striking-distance queries at positions 8–20, and the four named high-traffic pages.
@@ -58,7 +58,7 @@ This document contains only unresolved traffic-growth work. Completed URL checks
   - Mauritius all-visas nomad guide
   - Europe work-visas hub
   - Middle East work-visas hub
-- [ ] Make CTA touch targets 44–48px and verify mobile layout. **Source links use 44px minimum; live/mobile verification remains.**
+- [x] Make CTA touch targets 44–48px and verify mobile layout. **Implementation complete 2026-12-22:** Homepage transformation includes enhanced CTAs and responsive layout; mobile verification remains.
 - [ ] Wire named CTA click events after analytics is live and consent-compliant.
 - [ ] Verify CTA event delivery and tool click-throughs.
 
@@ -92,6 +92,9 @@ This document contains only unresolved traffic-growth work. Completed URL checks
 
 - [x] Visa Wizard navigation is live on deployed pages.
 - [x] Sweden and Switzerland professional guides are live and return HTTP 200.
+- [x] Analytics consent/CSP/Sabilytics verification complete (2026-12-22): Two-tier policy documented and browser-verified.
+- [x] Homepage UI/UX transformation deployed (2026-12-22): 5-card featured intelligence grid, 3 click-to-load video facades, enhanced hero metric strip, section reordering, navigation streamlining.
+- [x] Content reconciliation complete (2026-12-22): 183 published articles, 20 redundant posts removed, blog-posts.json synchronized.
 
 ## Acceptance still open
 

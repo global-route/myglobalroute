@@ -2,12 +2,14 @@ const fs = require('fs');
 const path = require('path');
 
 describe('blocking analytics consent', () => {
-  test('requires analytics consent and has no reject or close control', () => {
+  test('requires analytics consent for custom events and has no reject or close control', () => {
     const source = fs.readFileSync(
       path.join(__dirname, '..', 'src', 'js', 'analytics.js'),
       'utf8'
     );
 
+    // Note: This consent UI gates custom event tracking via GlobalRoute.Analytics.track().
+    // Sabilytics page-view tracking (Tier 1) fires before this UI appears - see MEASUREMENT_IMPLEMENTATION.md
     expect(source).toContain('Analytics consent is required to continue.');
     expect(source).toContain("const analyticsAllowed = banner.querySelector('[data-consent-option=\"analytics\"]')?.checked;");
     expect(source).not.toContain('data-reject-consent');

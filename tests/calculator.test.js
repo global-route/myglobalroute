@@ -115,4 +115,17 @@ describe('CalculatorModule', () => {
     expect(calc.getAffordabilityIndex({ dataStatus: 'publishable', trueCost: { total: 4000, currency: 'USD' } })).toBe(10);
     expect(calc.getAffordabilityIndex({ dataStatus: 'publishable', trueCost: { total: 70000, currency: 'USD' } })).toBe(1);
   });
+
+  test('getCostBreakdown preserves missing values instead of rendering them as zero', () => {
+    const missing = calc.getCostBreakdown({ trueCost: { total: 10000, tuition: null, blockedAccount: 7000 } });
+    expect(missing.total).toBe(10000);
+    expect(missing.breakdown).toEqual([
+      { label: 'Tuition', amount: null, percentage: null },
+      { label: 'Blocked Account', amount: 7000, percentage: '70.0' },
+      { label: 'Fees', amount: null, percentage: null }
+    ]);
+
+    const zero = calc.getCostBreakdown({ trueCost: { total: 10000, tuition: 0, blockedAccount: 7000, fees: 3000 } });
+    expect(zero.breakdown[0]).toEqual({ label: 'Tuition', amount: 0, percentage: '0.0' });
+  });
 });

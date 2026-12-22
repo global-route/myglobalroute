@@ -2,30 +2,37 @@
 
 ## Adsterra setup
 
-Adsterra native and SocialBar code is included in pushed/deployed commit `3e8f3e3` through the consent-aware [adsterra-adapter.js](../../src/js/adsterra-adapter.js). It loads only after advertising consent is granted. Native and SocialBar still require live placement verification.
+Adsterra native and SocialBar code is included in deployed commit `e967f26` through the consent-aware [adsterra-adapter.js](../../src/js/adsterra-adapter.js). It loads only after advertising consent is granted. Native and SocialBar require live placement verification.
 
 The Adsterra Smartlink is not activated automatically. It should be placed only as an explicit, labeled user-facing link; automatic navigation or a hidden redirect is not configured.
 
-**Updated:** 2026-12-21
+**Status:** Awaiting live verification
+
+**Updated:** 2026-12-22
 
 ## Next task
 
-**UP NEXT — Analytics consent/Sabilytics live verification**
+**UP NEXT — Adsterra live verification**
 
-Before other traffic work: verify analytics consent/CSP behavior and `/api/e` firing in fresh/private and existing service-worker profiles. Sabilytics tags are still eager in source; if eager capture is intentional, record that policy instead of claiming consent-gated analytics.
+After analytics/Sabilytics verification: live-verify Adsterra native/SocialBar placements load only after advertising consent is granted. Versioned source deployed in `e967f26`.
 
-1. Fresh/incognito page load: record Sabilytics script, `/api/e` requests, statuses, and consent state.
-2. Existing `mp2g-v3` profile: hard refresh/unregister stale workers and repeat.
-3. Record Cloudflare Insights CSP blocks separately from Sabilytics failures.
-4. After analytics is verified, Adsterra native/SocialBar becomes the next live placement check.
+1. Fresh/incognito: verify native and SocialBar adapters do NOT load before advertising consent.
+2. Grant advertising consent and verify adapters inject and render.
+3. Verify Smartlink remains manual (no auto-redirect).
+
+## Recently completed
+
+- [x] Analytics consent/Sabilytics live verification (2026-12-22): Two-tier policy documented. Sabilytics page-view tracking (always-on) vs. custom event contract (consent-gated). Browser verification confirmed 4 Sabilytics `/e` requests fire before consent modal. CSP permits Sabilytics. Policy documented in MEASUREMENT_IMPLEMENTATION.md.
 
 ## Latest production deployment
 
-The latest cache-busting commit is `e967f2639b5fefbaae96df3c0900530139f11eb4` (`Version consent and Adsterra assets`). GitHub Deploy runs #186 and #187 and Browser Smoke #883 and Lint #886 succeeded. Live versioned assets and `mp2g-v3` are deployed.
+The latest cache-busting commit is `161aa71` (`Add explicit zeroing and box-sizing to fi-grid image and card`). Homepage UI/UX transformation deployed: 5-card featured intelligence grid, 3 click-to-load video facades, enhanced hero, section reordering. GitHub Deploy and Browser Smoke runs passed. Live versioned assets and `mp2g-v4` service worker deployed.
 
-The live homepage, `/blog/`, and calculator no longer contain the direct AdSense script tag; they reference the consent-aware `/js/admob-loader.js`. The live `/pages/blog` route returns HTTP 200 and now references `/js/blog-loader.js?v=2`, while `/css/blog.css?v=4` remains in use.
+The live homepage no longer contains eager YouTube iframes (lazy-load facades only) or 30-slide carousel (5-card static grid). Navigation streamlined to core links. Consent-aware Adsterra adapter versioned in `e967f26`.
 
-Focused consent/performance tests pass locally, `test:e2e` passed, and live versioned analytics/Adsterra assets return HTTP 200.
+Focused consent/performance tests passed locally, and live versioned analytics/homepage assets return HTTP 200.
+
+**Updated:** 2026-12-22
 
 ## Current platform snapshot
 
@@ -39,18 +46,22 @@ Focused consent/performance tests pass locally, `test:e2e` passed, and live vers
 | Markdown articles | 183 |
 | Verified agents | 3 |
 
-Blog metadata is reconciled in the current repository: 183 Markdown articles and 183 `src/data/blog-posts.json` records, with no missing metadata, missing files, or duplicate slugs.
+Blog metadata reconciled and content cleaned: 183 Markdown articles and 183 `src/data/blog-posts.json` records. 20 redundant posts removed (7 success-stories corridor posts, 6 language-strategy guides, 7 temp docs). No missing metadata, missing files, or duplicate slugs.
+
+**Updated:** 2026-12-22
 
 ## Open work
 
-- Live-verify Adsterra native/SocialBar placements after analytics/Sabilytics verification.
-- Live-verify CTA mobile layout and named analytics event delivery.
-- Release and verify the remaining decorative emoji cleanup, then live-check `/pages/blog` and category routes.
+- Live-verify Adsterra native/SocialBar placements after advertising consent grant.
+- Live-verify CTA mobile layout (44-48px touch targets) and named analytics event delivery.
 - Complete owner-dependent partner, eligibility, evidence, source-review, accessibility, legal, newsletter, and Search Console actions in [Owner Actions](../OWNER_ACTIONS.md).
-- See [COUNTRY_COVERAGE_PHASES.md](COUNTRY_COVERAGE_PHASES.md) for open engineering work.
+- See [COUNTRY_COVERAGE_PHASES.md](COUNTRY_COVERAGE_PHASES.md) for open agent corridor work.
 
 ## Recently completed
 
+- **Homepage UI/UX transformation (2026-12-22):** 5-card featured intelligence grid replaces 30-slide carousel; 3 lightweight click-to-load video facades replace 9 eager YouTube iframes; hero metric strip enhanced; section reordering prioritizes conversion tools above the fold; navigation streamlined to core links. Deployed commits `fb3d6e7` through `161aa71`.
+- **Content cleanup (2026-12-22):** 20 redundant blog posts removed (7 success-stories corridor posts, 6 mobility language-strategy guides, 7 temp docs) - reconciled to 183 published articles matching blog-posts.json.
+- **Analytics consent/Sabilytics live verification (2026-12-22):** Two-tier policy documented. Sabilytics page-view tracking (always-on) vs. custom event contract (consent-gated). Browser verification confirmed 4 Sabilytics `/e` requests fire before consent modal. CSP permits Sabilytics. Policy documented in MEASUREMENT_IMPLEMENTATION.md.
 - Visa Wizard navigation is live across deployed pages.
 - Sweden and Switzerland professional guides are deployed and return HTTP 200.
 

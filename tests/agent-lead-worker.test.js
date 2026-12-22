@@ -21,6 +21,7 @@ function loadWorker({ fetchImpl }) {
     fetch: fetchImpl,
     Response: MockResponse,
     Date,
+    URL,
     JSON,
     Promise,
     console: { error: jest.fn(), log: jest.fn() }
@@ -29,9 +30,10 @@ function loadWorker({ fetchImpl }) {
   return vm.runInNewContext(`${source}\nworker;`, context);
 }
 
-function makeRequest(method, body) {
+function makeRequest(method, body, url = 'https://mypathway2global.org.uk/api/agent-lead') {
   return {
     method,
+    url,
     async json() {
       if (typeof body === 'string') return JSON.parse(body);
       return body;
@@ -111,7 +113,7 @@ describe('workers/agent-lead.js', () => {
 
     const worker = loadWorker({ fetchImpl: fetchMock });
     const res = await worker.fetch(makeRequest('POST', validLead), {
-      RESEND_API_KEY: 'test_key_placeholder',
+      RESEND_API_KEY: 're_test_123',
       LEADS_FROM_EMAIL: 'leads@mypathway2global.org.uk'
     });
 
@@ -133,5 +135,49 @@ describe('workers/agent-lead.js', () => {
     const worker = loadWorker({ fetchImpl: fetchMock });
     const res = await worker.fetch(makeRequest('POST', validLead), {});
     expect(res.status).toBe(502);
+  });
+
+  test('requires explicit consent and valid email for newsletter signup', async () => {
+    const worker = loadWorker({ fetchImpl: jest.fn() });
+
+    const badEmail = await worker.fetch(
+      makeRequest('POST', { email: 'invalid', newsletter_consent: true }, 'https://mypathway2global.org.uk/api/newsletter'),
+      { RESEND_API_KEY: 're_test', RESEND_NEWSLETTER_SEGMENT_ID: 'segment-test' }
+    );
+    expect(badEmail.status).toBe(400);
+
+    const noConsent = await worker.fetch(
+      makeRequest('POST', { email: 'reader@example.com', newsletter_consent: false }, 'https://mypathway2global.org.uk/api/newsletter'),
+      { RESEND_API_KEY: 're_test', RESEND_NEWSLETTER_SEGMENT_ID: 'segment-test' }
+    );
+    expect(noConsent.status).toBe(400);
+  });
+
+  test('adds an explicitly consented reader to the configured Resend segment', async () => {
+    const fetchMock = jest.fn(async () => ({ ok: true, status: 200 }));
+    const worker = loadWorker({ fetchImpl: fetchMock });
+
+    const res = await worker.fetch(
+      makeRequest(
+        'POST',
+        { email: 'reader@example.com', newsletter_consent: true },
+        'https://mypathway2global.org.uk/api/newsletter'
+      ),
+      { RESEND_API_KEY: 're_test', RESEND_NEWSLETTER_SEGMENT_ID: 'segment-test' }
+    );
+
+    expect(res.status).toBe(200);
+    expect((await res.json()).channel).toBe('resend');
+    expect(fetchMock).toHaveBeenCalledWith(
+      'https://api.resend.com/contacts',
+      expect.objectContaining({
+        method: 'POST',
+        body: JSON.stringify({
+          email: 'reader@example.com',
+          unsubscribed: false,
+          segments: [{ id: 'segment-test' }],
+        }),
+      })
+    );
   });
 });

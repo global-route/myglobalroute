@@ -1,7 +1,8 @@
 ---
 layout: blog-post.njk
-title: "Spain Digital Nomad Visa & Beckham Law 2026 — The Complete Playbook for African Remote Workers"
-date: 2026-11-27
+title: "Spain Digital Nomad Visa 2026 — Beckham Law, Income Threshold and Application Guide"
+date: 2026-12-19
+updated: 2026-12-19
 category: Professional Playbooks
 tags: [spain, digital-nomad, beckham-law, remote-work, nomad, tax]
 readTime: "11 min"

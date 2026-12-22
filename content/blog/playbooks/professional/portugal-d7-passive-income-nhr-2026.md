@@ -1,14 +1,15 @@
 ---
 layout: blog-post.njk
-title: "Portugal D7 Passive Income Visa & NHR Tax Regime 2026 — The Complete Playbook for African Remote Workers and Investors"
-date: 2026-11-27
+title: "Portugal D7 Passive Income Visa 2026 — Complete Guide for African Remote Workers"
+date: 2026-12-19
+updated: 2026-12-19
+lastFactChecked: 2026-12-19
 category: Professional Playbooks
 tags: [portugal, d7-visa, nhr, passive-income, nomad, tax, remote-work]
 readTime: "12 min"
 author: MyPathway2Global Editorial
 sourceAuthority: Portuguese Agency for Investment and Foreign Trade (AIMA)
 sourceUrl: https://aima.gov.pt/en
-lastFactChecked: 2026-11-27
 evidenceStatus: verified
 postVersion: "v2026.11"
 supersededBy: ""

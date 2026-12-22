@@ -1,4 +1,4 @@
-# Remaining Coverage and Platform Tasks
+        # Remaining Coverage and Platform Tasks
 
 **Updated:** 2026-12-21
 
@@ -6,7 +6,7 @@ This is the single checklist for open engineering work. The [active sprint](ACTI
 
 ## Blog
 
-- [ ] **P2-UI-01 — Finish decorative emoji cleanup.** Source cleanup is present locally, including category labels/fallbacks and console text. It is not in `origin/main` yet and must be verified live after release.
+- [x] **P2-UI-01 — Homepage UI/UX transformation.** Completed 2026-12-22: 5-card featured intelligence grid (replaces 30-slide carousel), 3 lightweight click-to-load video facades (replaces 9 eager iframes), enhanced hero metric strip, section reordering prioritizes conversion tools, navigation streamlined. Deployed and live in commits `fb3d6e7` through `161aa71`.
 
 ## Agent corridors
 

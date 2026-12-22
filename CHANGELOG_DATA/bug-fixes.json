@@ -1,6 +1,24 @@
 {
   "fixes": [
     {
+      "id": "BUG-2026-12-20-01",
+      "date": "2026-12-20",
+      "category": "UI",
+      "description": "Blog card images now preserve the full 1200x630 artwork instead of cropping poster content"
+    },
+    {
+      "id": "BUG-2026-12-20-02",
+      "date": "2026-12-20",
+      "category": "UI",
+      "description": "Optional article tags now render valid script, restoring back-to-top visibility and smooth scrolling"
+    },
+    {
+      "id": "BUG-2026-12-20-03",
+      "date": "2026-12-20",
+      "category": "performance",
+      "description": "The blog landing page no longer loads Fuse.js eagerly, and listing/category CSS URLs are versioned; existing service-worker clients still need a versioned blog-loader URL."
+    },
+    {
       "id": "BUG-2026-11-23-01",
       "date": "2026-11-23",
       "category": "logic",
@@ -51,7 +69,6 @@
     {
       "id": "BUG-2026-10-31-02",
       "date": "2026-10-31",
-      "category": "data",
       "category": "UI",
       "description": "Africa filter missing from countries page region selector"
     }

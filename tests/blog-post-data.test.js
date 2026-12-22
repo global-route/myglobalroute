@@ -1,36 +1,37 @@
 const posts = require('../src/data/blog-posts.json');
-
-const unresolvedDuplicateContentPaths = new Set([
-  'content/blog/case-studies/rejection-analysis/visa-rejection-patterns-african-applicants-2026.md',
-  'content/blog/guides/applications/how-to-write-visa-motivation-letter-2026.md',
-  'content/blog/playbooks/professional/germany-chancenkarte-visa-2026.md',
-  'content/blog/case-studies/success-stories/chisom-nigeria-to-canada-software-engineer.md',
-  'content/blog/playbooks/student/italy-dsu-scholarship-complete-guide.md',
-  'content/blog/policy-updates/2026/canada-sds-program-cancelled-january-2026.md',
-]);
+const fs = require('fs');
+const path = require('path');
 
 describe('blog post content paths', () => {
-  test('only retains duplicate paths with unresolved ID references or metadata conflicts', () => {
-    const recordsByContentPath = new Map();
-    for (const post of posts) {
-      const records = recordsByContentPath.get(post.content) || [];
-      records.push(post);
-      recordsByContentPath.set(post.content, records);
-    }
+  test('every article has one metadata record with unique ID and URL slug', () => {
+    const ids = posts.map(post => post.id);
+    const slugs = posts.map(post => post.slug);
+    const contentPaths = posts.map(post => post.content);
 
-    const duplicateContentPaths = new Set(
-      [...recordsByContentPath.entries()]
-        .filter(([, records]) => records.length > 1)
-        .map(([contentPath]) => contentPath)
-    );
+    expect(new Set(ids).size).toBe(posts.length);
+    expect(new Set(slugs).size).toBe(posts.length);
+    expect(new Set(contentPaths).size).toBe(posts.length);
+    expect(contentPaths.every(contentPath => fs.existsSync(path.resolve(__dirname, '..', contentPath)))).toBe(true);
+  });
 
-    expect(duplicateContentPaths).toEqual(unresolvedDuplicateContentPaths);
-    for (const contentPath of duplicateContentPaths) {
-      const records = recordsByContentPath.get(contentPath);
-      expect(records).toHaveLength(2);
-      expect(new Set(records.map(post => post.slug)).size).toBe(1);
-      expect(new Set(records.map(post => post.category)).size).toBe(1);
-      expect(new Set(records.map(post => post.featured)).size).toBe(1);
-    }
+  test('every declared cover image exists in the public assets', () => {
+    const publicRoot = path.resolve(__dirname, '..', 'public');
+    const missingImages = posts
+      .filter(post => post.image)
+      .map(post => post.image.replace(/^\/+/, ''))
+      .filter(imagePath => !fs.existsSync(path.resolve(publicRoot, imagePath)));
+
+    expect(missingImages).toEqual([]);
+  });
+
+  test('consolidation retains embedded video metadata', () => {
+    const videoIds = new Map(posts.map(post => [post.slug, post.videoId]));
+
+    expect(videoIds.get('visa-rejection-patterns-african-applicants-2026')).toBe('hSwseAWimHY');
+    expect(videoIds.get('how-to-write-visa-motivation-letter-2026')).toBe('aRmbhDeRLXA');
+    expect(videoIds.get('germany-chancenkarte-visa-2026')).toBe('ifsDFMvyRwA');
+    expect(videoIds.get('chisom-nigeria-to-canada-software-engineer')).toBe('tYOqTs4vZxQ');
+    expect(videoIds.get('italy-dsu-scholarship-complete-guide')).toBe('euUMzMS14R4');
+    expect(videoIds.get('canada-sds-program-cancelled-january-2026')).toBe('C69vk-TQ52o');
   });
 });

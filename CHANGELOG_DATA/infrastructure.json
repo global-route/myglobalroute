@@ -2,9 +2,9 @@
   "infrastructure": [
     {
       "component": "Cloudflare Workers",
-      "deployed": "2026-10-25",
+      "deployed": "2026-12-19",
       "status": "live",
-      "description": "Production deployment platform"
+      "description": "Production site and leads API; newsletter endpoint deployed"
     },
     {
       "component": "GitHub Actions CI/CD",
@@ -25,21 +25,16 @@
       "description": "Cache-first for assets, network-first for HTML"
     },
     {
-      "component": "Formspree",
-      "deployed": "2026-11-09",
-      "status": "live",
-      "description": "WorkAbroadAgent lead capture"
-    },
-    {
       "component": "AdSense",
       "deployed": "2026-11-05",
       "status": "live",
-      "description": "Publisher ID: ca-pub-8077583188666813"
+      "description": "Publisher configured; Google policy review remains pending"
     },
     {
       "component": "Resend",
-      "status": "built_not_deployed",
-      "description": "WorkAbroadAgent notification worker (pending account)"
+      "deployed": "2026-12-19",
+      "status": "live",
+      "description": "WAA lead email and newsletter segment integration; consent-true newsletter test pending"
     }
   ]
 }

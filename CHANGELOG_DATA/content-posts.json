@@ -1,28 +1,28 @@
 {
   "contentSummary": {
-    "totalPosts": 166,
+    "totalPosts": 203,
     "totalCategories": 7,
-    "publishDateRange": "2026-09-01 to 2026-11-28"
+    "publishDateRange": "2026-01-10 to 2026-12-04"
   },
   "categories": [
     {
       "category": "country_audits",
-      "count": 15,
+      "count": 48,
       "description": "Complete country audits covering all 35 countries"
     },
     {
       "category": "student_playbooks",
-      "count": 8,
+      "count": 10,
       "description": "Scholarship guides, tuition-free study options, country comparisons"
     },
     {
       "category": "professional_playbooks",
-      "count": 6,
+      "count": 25,
       "description": "Express Entry, Chancenkarte, talent passport deep dives"
     },
     {
       "category": "business_playbooks",
-      "count": 3,
+      "count": 5,
       "description": "Company setup, GBL licenses, AfCFTA business corridors"
     },
     {
@@ -32,12 +32,12 @@
     },
     {
       "category": "guides",
-      "count": 18,
+      "count": 99,
       "description": "Documentation, financial, mobility, work guides"
     },
     {
       "category": "policy_updates",
-      "count": 7,
+      "count": 4,
       "description": "TSMIT increases, salary threshold changes, program cancellations"
     }
   ]

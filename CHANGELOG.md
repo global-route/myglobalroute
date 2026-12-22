@@ -2,7 +2,7 @@
 
 Dates reflect repository commits; a changelog entry is not release approval.
 
-Generated from CHANGELOG_DATA/*.json files on 2026-11-29.
+Generated from CHANGELOG_DATA/*.json files on 2026-12-21.
 
 ---
 
@@ -15,7 +15,7 @@ Generated from CHANGELOG_DATA/*.json files on 2026-11-29.
 - **Visa Wizard** (LIVE) — added 2026-09-15
   Guided 5-step tool for tourists, nomads and undecided movers
 - **WorkAbroadAgent** (LIVE) — added 2026-11-09
-  4-step wizard matching skilled/semi-skilled workers to verified agents
+  Four-step wizard matching users to verified agents with Cloudflare Worker lead routing
 - **Budget Calculator** (LIVE) — added 2026-09-20
   Savings-readiness planning aid showing countries with verified cost data
 
@@ -27,7 +27,12 @@ Generated from CHANGELOG_DATA/*.json files on 2026-11-29.
 ### CONTENT
 
 - **Research Blog** (LIVE) — added 2026-09-01
-  166 posts across 7 categories with verified evidence trails
+  203 Markdown articles across 7 categories; blog search metadata reconciliation remains open
+
+### PLATFORM
+
+- **Newsletter signup** (VERIFICATION_PENDING) — added 2026-12-19
+  Explicit-consent signup through the Resend-backed Cloudflare Worker; positive production signup check remains open
 
 ## Development Phases
 
@@ -62,101 +67,46 @@ Generated from CHANGELOG_DATA/*.json files on 2026-11-29.
 
 | Component | Status | Deployed | Description |
 |-----------|--------|----------|-------------|
-| Cloudflare Workers | live | 2026-10-25 | Production deployment platform |
+| Cloudflare Workers | live | 2026-12-19 | Production site and leads API; newsletter endpoint deployed |
 | GitHub Actions CI/CD | live | 2026-11-23 | 4 workflows: deploy, quality gate, browser smoke, lint |
 | Eleventy 3.1.8 | live | 2026-09-15 | Static site generator |
 | Service Worker | live | 2026-10-28 | Cache-first for assets, network-first for HTML |
-| Formspree | live | 2026-11-09 | WorkAbroadAgent lead capture |
-| AdSense | live | 2026-11-05 | Publisher ID: ca-pub-8077583188666813 |
-| Resend | built_not_deployed | N/A | WorkAbroadAgent notification worker (pending account) |
+| AdSense | live | 2026-11-05 | Publisher configured; Google policy review remains pending |
+| Resend | live | 2026-12-19 | WAA lead email and newsletter segment integration; consent-true newsletter test pending |
 
 ## Content Summary
 
-**Total Posts:** 166
-**Date Range:** 2026-09-01 to 2026-11-28
+**Total Posts:** 183
+**Date Range:** 2026-01-10 to 2026-12-19
 
 ### Categories
 
-- **country_audits** (15): Complete country audits covering all 35 countries
-- **student_playbooks** (8): Scholarship guides, tuition-free study options, country comparisons
-- **professional_playbooks** (6): Express Entry, Chancenkarte, talent passport deep dives
-- **business_playbooks** (3): Company setup, GBL licenses, AfCFTA business corridors
-- **case_studies** (12): Success stories, budget breakdowns, rejection analysis
-- **guides** (18): Documentation, financial, mobility, work guides
-- **policy_updates** (7): TSMIT increases, salary threshold changes, program cancellations
+- **country_audits** (48): Complete country audits covering all 35 countries
+- **student_playbooks** (10): Scholarship guides, tuition-free study options, country comparisons
+- **professional_playbooks** (28): Express Entry, Chancenkarte, talent passport, Spain Beckham Law, Australia skilled migration deep dives
+- **business_playbooks** (5): Company setup, GBL licenses, AfCFTA business corridors
+- **case_studies** (5): Budget breakdowns, rejection analysis (success-stories corridor posts removed)
+- **guides** (83): Documentation, financial, work guides (mobility language-strategy posts removed)
+- **policy_updates** (4): TSMIT increases, salary threshold changes, program cancellations
 
-## Recent Bug Fixes (Last 30 Days)
+## Recent Bug Fixes & Improvements (Last 30 Days)
 
-- **2026-11-23** (logic): Missing age input now produces warning, not silent pass
-- **2026-11-23** (logic): Salary period normalized before comparison (annual vs monthly)
-- **2026-11-23** (logic): Currency normalization before comparison (EUR threshold vs USD income)
+- **2026-12-22** (UI): Homepage transformed - 5-card featured intelligence grid replaces 30-slide carousel; 3 lightweight click-to-load video facades replace 9 eager YouTube iframes; hero metric strip enhanced; section reordering prioritizes conversion tools
+- **2026-12-22** (content): 20 redundant blog posts removed (7 success-stories corridor posts, 6 language-strategy guides, 7 temp docs) - reconciled to 183 published articles
+- **2026-12-22** (measurement): Two-tier analytics policy documented - Sabilytics page-view tracking (always-on, 356 source files) vs. custom event contract (consent-gated); browser verification completed
+- **2026-12-20** (UI): Blog card images now preserve the full 1200x630 artwork instead of cropping poster content
+- **2026-12-20** (UI): Optional article tags now render valid script, restoring back-to-top visibility and smooth scrolling
+- **2026-12-20** (performance): The blog landing page no longer loads Fuse.js eagerly, and listing/category CSS URLs are versioned
+- **2026-11-23** (logic): Missing age input now produces warning, not silent pass; salary period and currency normalization before comparison
 - **2026-11-23** (CI): Broken puppeteer step removed from build script
-- **2026-11-09** (UI): Active nav link contrast fix (7.5:1 ratio achieved)
-- **2026-11-09** (UI): Backtick-n nav/footer corruption removed from 79 files
-- **2026-11-05** (content): Article template double 'min' bug fixed in blog-post.njk
-- **2026-10-31** (navigation): Broken 404 URL fixed in wizard-engine.js
-- **2026-10-31** (UI): Africa filter missing from countries page region selector
-
-## Owner Actions (Blocked)
-
-| ID | Task | Category |
-|----|------|----------|
-| OW-01 | Verify AU working holiday Nigerian eligibility at official source | content_verification |
-| OW-02 | Verify IE working holiday Nigerian eligibility at official source | content_verification |
-| OW-03 | Re-verify 15 stale evidence records at official sources | content_verification |
-| OW-04 | WAA: set Resend API key secret + deploy agent-lead Worker | infrastructure |
-| OW-05 | WAA: vet first agent, sign commercial agreement, add to agents.json | business |
-| OW-06 | Legal review of privacy/disclaimer/terms | compliance |
-| OW-07 | Live-browser ARIA audit (axe on homepage, Find MyPathway, Visa Wizard, Calculator) | accessibility |
-| OW-08 | OG image: re-render og-image-design.html in Firefox at 1200×630, save as public/assets/og-image-fix.png | design |
 
 ## Integrations
 
-- **Analytics** (LIVE): Sabilytics with event tracking across all tools
-- **Formspree** (LIVE): WorkAbroadAgent lead capture forms
-- **Resend** (BUILT_NOT_DEPLOYED): WAA notification worker (pending account setup)
-- **YouTube Embeds** (LIVE): 87 embedded videos across blog posts + Featured Videos carousel
+- **Analytics** (LIVE): Sabilytics event tracking
+- **Resend** (LIVE): WAA lead email and newsletter segment signup; positive newsletter test pending
+- **YouTube Embeds** (LIVE): Embedded video content and featured video surfaces
 - **GitHub Actions** (LIVE): 4 workflows: deploy, quality gate, browser smoke, lint
 - **Cloudflare Workers** (LIVE): Production deployment and edge hosting
-- **AdSense** (LIVE): Publisher ID: ca-pub-8077583188666813
-
-
-
-## [2026-12-02] - Day 2: Task 1 Verification + Task 3 Campaign Prep
-
-### ✅ Completed
-- **Task 1:** Worker endpoint verified 100% — Email delivery confirmed in Resend dashboard
-  - Cloudflare Worker (agent-lead.js) operational
-  - Resend API sending emails <300ms
-  - Test lead: "Work abroad lead — NG-DE software_it" delivered to leads@techbridge-intl.de
-  - Status: Ready for production lead flow
-  
-- **Task 2:** Demand data finalized at 100% — 59 records deployed
-  - All corridors verified and published
-  - No additional changes needed
-  
-- **Task 3:** Phase 2 campaign preparation complete
-  - Research gaps filled: 15 agents identified
-  - Consistence Dynamic (Nigeria-based) added
-  - Bridge Up Employment (Ethiopia-based, Qatar operations) added
-  - Branded email templates created (2 of 5 HTML templates)
-  - Campaign tracker updated with all 15 agents
-  
-### 📋 Outstanding
-- 5 branded test emails ready to send to oghenesuvwe@mypathway2global.org.uk
-- Remaining 3 HTML templates (Agreement, Test Lead, Onboarding Success)
-- CHANGELOG & sprint documentation updates
-- Campaign send execution (pending approval)
-
-### 🔄 Git Commits
-- e468b9b: Session 4 summary — systems ready for execution
-- ebb5765: Campaign execution tactical guide
-- 0cfc42b: Research gaps filled, campaign tracker updated
-
-### 📊 Sprint Progress
-- Task 1: 100% ✅
-- Task 2: 100% ✅
-- Task 3: 30-40% (Phase 2 ready to launch)
-- Task 4: 0% (Deferred)
-- **Overall: 65-70%**
+- **AdSense** (LIVE): Publisher configured; Google policy review pending
+- **Monetag** (LIVE): Consent-gated ad placements
 

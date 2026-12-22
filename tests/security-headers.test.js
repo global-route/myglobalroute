@@ -9,8 +9,8 @@ function policyFromHeaders() {
   return line ? line.slice(line.indexOf(':') + 1).trim() : '';
 }
 
-describe('deployment security-header configuration', () => {
-  test('public/_headers defines a non-empty CSP policy', () => {
+describe('Cloudflare static edge security-header configuration', () => {
+  test('serves a Content Security Policy through the edge headers', () => {
     expect(policyFromHeaders()).not.toBe('');
   });
 

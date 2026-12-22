@@ -114,15 +114,18 @@ const CalculatorModule = (() => {
 
   const getCostBreakdown = (country) => {
     const cost = country?.trueCost || {};
-    const total = Number(cost.total) || 0;
+    const total = cost.total == null || cost.total === '' ? null : Number(cost.total);
+    const publishableTotal = Number.isFinite(total) && total > 0 ? total : null;
     const entries = [['Tuition', cost.tuition], ['Blocked Account', cost.blockedAccount], ['Fees', cost.fees]];
     return {
       ...cost,
-      total,
+      total: publishableTotal,
       breakdown: entries.map(([label, amount]) => ({
         label,
-        amount: Number(amount) || 0,
-        percentage: total ? (((Number(amount) || 0) / total) * 100).toFixed(1) : '0.0'
+        amount: amount == null || amount === '' || !Number.isFinite(Number(amount)) ? null : Number(amount),
+        percentage: publishableTotal != null && amount != null && amount !== ''
+          ? ((Number(amount) / publishableTotal) * 100).toFixed(1)
+          : null
       }))
     };
   };

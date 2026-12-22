@@ -45,6 +45,18 @@ export default {
       return json({ error: 'Invalid JSON' }, 400);
     }
 
+    const pathname = (() => {
+      try {
+        return new URL(request.url).pathname;
+      } catch {
+        return '';
+      }
+    })();
+
+    if (pathname.endsWith('/api/newsletter') || pathname.endsWith('/api/newsletter/')) {
+      return subscribeNewsletter(body, env);
+    }
+
     const err = validate(body);
     if (err) return json({ error: err }, 400);
 
@@ -233,6 +245,40 @@ async function sendEmail(body, agent, env) {
     return { channel: 'email', ok: res.ok, status: res.status };
   } catch (e) {
     return { channel: 'email', ok: false, error: e.message };
+  }
+}
+
+// ── Newsletter via Resend ─────────────────────────────────────────────────────
+async function subscribeNewsletter(body, env) {
+  if (!body.email?.includes('@')) {
+    return json({ error: 'valid email is required' }, 400);
+  }
+  if (body.newsletter_consent !== true) {
+    return json({ error: 'newsletter consent is required' }, 400);
+  }
+  if (!env.RESEND_API_KEY || !env.RESEND_NEWSLETTER_SEGMENT_ID) {
+    return json({ error: 'Newsletter service not configured' }, 503);
+  }
+
+  try {
+    const res = await fetch('https://api.resend.com/contacts', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Authorization': `Bearer ${env.RESEND_API_KEY}`,
+      },
+      body: JSON.stringify({
+        email: body.email.trim(),
+        unsubscribed: false,
+        segments: [{ id: env.RESEND_NEWSLETTER_SEGMENT_ID }],
+      }),
+    });
+    if (!res.ok) {
+      return json({ error: 'Newsletter subscription failed' }, 502);
+    }
+    return json({ ok: true, channel: 'resend' }, 200);
+  } catch {
+    return json({ error: 'Newsletter subscription failed' }, 502);
   }
 }
 

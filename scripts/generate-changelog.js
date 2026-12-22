@@ -85,24 +85,6 @@ function generatePhasesSection(phases) {
 }
 
 // Generate owner actions section
-function generateOwnerActionsSection(actions) {
-  if (!actions || !actions.ownerActions) return '';
-
-  const blockedActions = actions.ownerActions.filter(action => action.status === 'blocked');
-  if (blockedActions.length === 0) return '';
-
-  let output = '## Owner Actions (Blocked)\n\n';
-  output += '| ID | Task | Category |\n';
-  output += '|----|------|----------|\n';
-  
-  blockedActions.forEach(action => {
-    output += `| ${action.id} | ${action.task} | ${action.category} |\n`;
-  });
-  
-  output += '\n';
-  return output;
-}
-
 // Generate data model section
 function generateDataModelSection(model) {
   if (!model || !model.modelChanges) return '';
@@ -190,7 +172,6 @@ function generateChangelog() {
   const infrastructure = readJSONFile(path.join(CHANGELOG_DATA_DIR, 'infrastructure.json'));
   const fixes = readJSONFile(path.join(CHANGELOG_DATA_DIR, 'bug-fixes.json'));
   const content = readJSONFile(path.join(CHANGELOG_DATA_DIR, 'content-posts.json'));
-  const ownerActions = readJSONFile(path.join(CHANGELOG_DATA_DIR, 'owner-actions.json'));
   const integrations = readJSONFile(path.join(CHANGELOG_DATA_DIR, 'integrations.json'));
 
   // Build the changelog
@@ -201,8 +182,6 @@ function generateChangelog() {
   changelog += generateInfrastructureSection(infrastructure);
   changelog += generateContentSummary(content);
   changelog += generateRecentFixes(fixes);
-  changelog += generateOwnerActionsSection(ownerActions);
-
   // Add integrations section
   if (integrations && integrations.integrations) {
     changelog += '## Integrations\n\n';

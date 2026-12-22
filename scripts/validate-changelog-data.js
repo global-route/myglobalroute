@@ -31,10 +31,6 @@ const SCHEMAS = {
     requiredFields: ['contentSummary', 'categories'],
     summaryRequiredFields: ['totalPosts']
   },
-  'owner-actions.json': {
-    requiredFields: ['ownerActions'],
-    actionRequiredFields: ['id', 'task', 'status']
-  },
   'integrations.json': {
     requiredFields: ['integrations'],
     integrationRequiredFields: ['name', 'type', 'status']

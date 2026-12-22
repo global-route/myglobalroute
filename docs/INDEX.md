@@ -1,43 +1,77 @@
 # Documentation Index
 
-This index links to maintained documentation. Repository code, tests, and configuration remain authoritative for implementation behavior.
+**Last updated:** 2026-12-22
 
-## Current work
+This index links to maintained documentation. Source code, tests, and configuration remain authoritative for implementation behavior.
 
-- [Active sprint](project/ACTIVE_SPRINT.md) — verified deployment state and the walkthrough for the current blocker.
-- [Traffic growth tasks](project/TRAFFIC_GROWTH_TASKS.md) — unresolved traffic-growth, analytics, internal-link, refresh, distribution, and sitemap actions.
-- [Country coverage tasks](project/COUNTRY_COVERAGE_PHASES.md) — open engineering tasks only.
-- [Owner actions](OWNER_ACTIONS.md) — active owner-side blockers only.
+---
 
-## Product and engineering
+## Current Work
 
-- [Deployment](reference/DEPLOYMENT.md)
-- [Data trust standard](reference/DATA_TRUST_STANDARD.md)
-- [Evidence schema](reference/EVIDENCE_SCHEMA.md)
-- [Privacy and security](reference/PRIVACY_SECURITY_COMPLIANCE.md)
-- [SEO architecture](reference/SEO_ARCHITECTURE.md)
-- [Blog post blueprint](reference/BLOG_POST_BLUEPRINT.md)
+📂 **All active work:** [current/](current/)
+
+- [Sprint status](current/SPRINT.md) — deployment state, recently completed
+- [Engineering backlog](current/ENGINEERING_BACKLOG.md) — technical tasks, features, agents
+- [Growth backlog](current/GROWTH_BACKLOG.md) — traffic, SEO, content refresh, distribution
+- [Owner actions](current/OWNER_BACKLOG.md) — external dependencies, vetting, reviews
+
+---
+
+## Architecture & Standards
+
+- [Data trust standard](architecture/DATA_TRUST_STANDARD.md) — evidence and claims policy
+- [Evidence schema](architecture/EVIDENCE_SCHEMA.md) — structured evidence format
+- [Privacy & security](architecture/PRIVACY_SECURITY.md) — compliance approach
+- [SEO architecture](architecture/SEO_ARCHITECTURE.md) — indexing and discoverability
+
+---
 
 ## Guides
 
-- [Contributing](guides/CONTRIBUTING.md)
-- [Deployed-site verification](guides/DEPLOYED_SITE_VERIFICATION.md)
+**How-to procedures:**
+- [Deployment](guides/DEPLOYMENT.md) — production deployment steps
+- [Site verification](guides/SITE_VERIFICATION.md) — post-deploy checks
+- [Contributing](guides/CONTRIBUTING.md) — code and content standards
+- [Content creation](guides/CONTENT_CREATION.md) — blog post blueprint
+
+---
 
 ## Monetization
 
-- [Monetization registry](monetization/MONETIZATION_REGISTRY.md) — current runtime controls and commercial firewall.
-- [Monetization roadmap](monetization/MONETIZATION_ROADMAP.md)
-- [AdSense strategy](monetization/ADSENSE_STRATEGY.md)
-- [Ad placement map](monetization/AD_PLACEMENT_MAP.md)
-- [Affiliate strategy](monetization/AFFILIATE_STRATEGY.md)
-- [Partner framework](monetization/PARTNER_FRAMEWORK.md)
-- [Measurement implementation](monetization/MEASUREMENT_IMPLEMENTATION.md)
-- [Revenue metrics](monetization/REVENUE_METRICS.md)
+**Revenue strategy:**
+- [Strategy](monetization/STRATEGY.md) — approach and roadmap
+- [Measurement](monetization/MEASUREMENT_IMPLEMENTATION.md) — analytics contract
+- [Providers](monetization/PROVIDERS.md) — AdSense, Adsterra, affiliate
+- [Partner framework](monetization/PARTNER_FRAMEWORK.md) — partner policy
 
-## Data and security
+---
 
-- [Country-source review manifest](data/country-source-review-manifest.json) — machine-readable review evidence; human sign-off remains open in [Owner Actions](OWNER_ACTIONS.md).
+## Data
 
-## Change record
+- [Country source review manifest](data/country-source-review-manifest.json) — machine-readable review evidence
 
-- [Changelog](../CHANGELOG.md) — generated from `CHANGELOG_DATA/`.
+---
+
+## Change Record
+
+- [Changelog](../CHANGELOG.md) — generated from CHANGELOG_DATA/
+
+---
+
+## Organization Notes
+
+**Completed work does NOT stay in task docs:**
+- Once done → moves to "Recently completed" in SPRINT.md with date
+- After 30 days → removed from SPRINT.md
+- Historical record lives in CHANGELOG.md only
+
+**One source of truth per topic:**
+- Deployment state: SPRINT.md only
+- Engineering tasks: ENGINEERING_BACKLOG.md only
+- Growth tasks: GROWTH_BACKLOG.md only
+- Never duplicate open work across files
+
+**Documentation maintenance:**
+- Task docs: Updated after every delivery
+- Reference docs: Reviewed quarterly
+- Guides: Updated when process changes

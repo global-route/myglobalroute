@@ -1,8 +1,8 @@
 ---
 layout: blog-post.njk
-title: "France Talent Passport 2026: The Multi-Track Visa for Skilled Africans"
-date: 2026-11-09
-updated: 2026-11-09
+title: "France Talent Passport 2026 — All 10 Tracks, Salary Thresholds and Application Process"
+date: 2026-12-19
+updated: 2026-12-19
 author: "MyPathway2Global Editorial"
 category: "Professional Playbooks"
 country: "France"
@@ -21,8 +21,8 @@ faqs:
 postVersion: "v2026.11"
 sourceAuthority: France-Visas
 sourceUrl: https://france-visas.gouv.fr/en/web/france-visas/talent-passport
-lastFactChecked: 2026-11-09
-evidenceStatus: editorial
+lastFactChecked: 2026-12-19
+evidenceStatus: verified
 supersededBy: ""
 ---
 

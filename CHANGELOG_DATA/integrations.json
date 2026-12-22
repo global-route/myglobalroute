@@ -4,25 +4,19 @@
       "name": "Analytics",
       "type": "tracking",
       "status": "live",
-      "details": "Sabilytics with event tracking across all tools"
-    },
-    {
-      "name": "Formspree",
-      "type": "forms",
-      "status": "live",
-      "details": "WorkAbroadAgent lead capture forms"
+      "details": "Sabilytics event tracking"
     },
     {
       "name": "Resend",
       "type": "email",
       "status": "live",
-      "details": "WAA lead notifications via worker /api/agent-lead (deployed 2026-12-02)"
+      "details": "WAA lead email and newsletter segment signup; positive newsletter test pending"
     },
     {
       "name": "YouTube Embeds",
       "type": "media",
       "status": "live",
-      "details": "87 embedded videos across blog posts + Featured Videos carousel"
+      "details": "Embedded video content and featured video surfaces"
     },
     {
       "name": "GitHub Actions",
@@ -34,13 +28,19 @@
       "name": "Cloudflare Workers",
       "type": "hosting",
       "status": "live",
-      "details": "Production deployment and edge hosting + WAA agent-lead worker (deployed 2026-12-02)"
+      "details": "Production deployment and edge hosting"
     },
     {
       "name": "AdSense",
       "type": "monetization",
       "status": "live",
-      "details": "Publisher ID: ca-pub-8077583188666813"
+      "details": "Publisher configured; Google policy review pending"
+    },
+    {
+      "name": "Monetag",
+      "type": "monetization",
+      "status": "live",
+      "details": "Consent-gated ad placements"
     }
   ]
 }
