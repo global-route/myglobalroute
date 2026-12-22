@@ -2255,6 +2255,8 @@ p a:hover, li a:hover, td a:hover {
   flex: 1 1 100%;
   max-width: 100%;
   min-height: 0;
+  padding: 0;       /* override .fi-card base padding — image sits flush at top */
+  gap: 0;           /* remove inter-child gap; body handles its own spacing */
   border: 1px solid var(--color-neutral-200);
   border-radius: 6px;
   background: white;
