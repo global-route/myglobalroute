@@ -245,3 +245,151 @@ Use this table to verify objectively whether the core goal (**stable, growing hu
 | **URL Health & Accuracy** | Audit / GSC | Unverified `-2026` posts | 0 broken links; Top 10 fresh | Automated quarterly review |
 
 If real human clicks, pages per visit, and tool click-throughs are all moving up while URL errors stay at zero, the core requirement is met.
+
+
+
+Here is a ready-to-copy Markdown task document covering every issue spotted and the brief upgrade plan:
+
+# MyPathway2Global — Homepage UI/UX Cleanup & Upgrade Task Doc
+
+**Date:** December 22, 2026
+
+**Scope:** Homepage (`/`) + Global Header & Footer
+
+**Goal:** Improve visual hierarchy, strengthen primary-source credibility, reduce vertical scroll depth, and speed up page load—especially for mobile visitors on slower/metered networks—while keeping the calm, document-style aesthetic.
+
+---
+
+## Brief Upgrade Summary
+
+The current navy/white/gold palette, typography, and **Two ways to find your path** cards already look clean and trustworthy. The upgrade focuses on four targeted fixes rather than a full redesign:
+
+1. **Speed & Credibility:** Replace the heavy 9-video YouTube iframe grid with lightweight click-to-load cards and honest copy.
+2. **Clutter Removal:** Eliminate the ~30-dot carousel, duplicate card title, overlapping `Privacy settings` button, and extra navbar items.
+3. **Better Above-the-Fold Flow:** Balance the desktop hero, make the scale metrics readable, and move **Two ways to find your path** higher up the page.
+4. **Copy & Trust Consistency:** Align pathway counts (`65` vs `75`) and rename `Work Abroad Agent` so it matches the site's anti-agent positioning.
+
+---
+
+## Prioritized Task Backlog
+
+### P0 — High Priority (Fix First)
+
+#### 1. Rebuild `Featured Videos & Media` Section ✅ Done
+
+* **Issues spotted:**
+* 3×3 grid of **9 live YouTube iframes** creates heavy visual noise (giant play buttons, watch/share overlays over loud text) and slows page load significantly on mobile.
+* Subtitle claims *"official government sources"*, while the thumbnails show third-party YouTube channels with clickbait-style headlines (*"GET PAID TO STUDY"*, *"SECOND PASSPORT"*), clashing with the anti-hype brand.
+
+
+* **Tasks:**
+* [x] Reduce the homepage display from **9 videos to 1 row of 3 curated videos** + add a `View all videos →` link.
+* [x] Replace live YouTube `<iframe>` embeds on initial load with **static thumbnail facade cards** (load the iframe only when clicked).
+* [x] Either restrict this row to actual **official government channels** (IRCC, Make it in Germany, Campus France, etc.) **or** change the subtitle to `"Curated video explainers — verify requirements in the linked guides."`
+
+
+* **Done when:** Initial homepage load fires 0 YouTube iframes, only 3 cards appear, and the subtitle accurately reflects the source of the videos.
+
+#### 2. Simplify `Featured intelligence` Block ✅ Done
+
+* **Issues spotted:**
+* Carousel has **~30 pagination dots**, which overwhelms users.
+* The card repeats the exact same title twice (once inside the large navy banner, again directly beneath it).
+* `Privacy settings` button floats awkwardly over the top-right corner of the card.
+* Footer line has a double colon: `Verified: Official source: DSU Toscana / INPS`.
+
+
+* **Tasks:**
+* [x] Replace the ~30-slide carousel with a clean **3-column grid of 3–5 curated featured guides** + a `Browse all guides →` link. *(If keeping a carousel, cap it at 5 slides max.)*
+* [x] Remove the duplicate title repetition between the graphic banner and the card body.
+* [x] Move the `Privacy settings` button into the **footer** (under `Trust` links) or a subtle bottom-edge pill.
+* [x] Clean up the label to: `Official source: DSU Toscana / INPS · Verified`.
+
+
+* **Done when:** No element overlaps the featured card, no titles repeat back-to-back, and users see at most 3–5 featured items.
+
+---
+
+### P1 — Medium Priority (Layout & Navigation Polish)
+
+#### 3. Balance Hero Section & Strengthen Metric Strip ✅ Done
+
+* **Issues spotted:**
+* Right half of the hero is empty white space on desktop.
+* Stats line (`35 countries  75 pathways  226 evidence records  205 articles`) is too small and faded, hiding your strongest proof of scale.
+* `75 pathways` in the hero doesn't clearly reconcile with `65 publishable/published pathways, 10 research-required` shown further down.
+
+
+* **Tasks:**
+* [x] Restyle the stats line into a crisp horizontal **metric strip** (bold navy numbers, muted small labels).
+* [x] Clarify the pathway label (e.g., `65 verified pathways (+10 under review)` or add a small tooltip/note).
+* [x] Add a calm right-side panel on desktop (e.g., a quick **"Search or filter by goal"** box or a compact **Recent Policy Updates** list).
+
+
+* **Done when:** Hero fills desktop viewports cleanly without clutter, and all stats match lower sections 100%.
+
+#### 4. Streamline Top Navigation Bar ✅ Done
+
+* **Issues spotted:**
+* 10 interactive items crowded on one row (logo, yellow house icon, 7 links, search bar).
+* Yellow house icon is redundant (logo already links to `/`).
+* Yellow `Visa Wizard` nav button visually competes with the blue `Find MyPathway` hero CTA.
+
+
+* **Tasks:**
+* [x] Remove the yellow house icon.
+* [x] Trim top-level nav to core links: `Countries` · `Find MyPathway` · `Calculator` · `Blog` · `About` + `Search ⌘K` + `Visa Wizard`.
+* [x] Unify button highlight styling so one clear primary CTA hierarchy stands out per viewport.
+
+
+* **Done when:** Desktop header feels uncrowded on 1280px screens and collapses cleanly on mobile.
+
+#### 5. Tighten Vertical Homepage Flow ✅ Done
+
+* **Issues spotted:**
+* Strongest conversion section (**Two ways to find your path**) sits too far down—below the hero, huge carousel, and 3×3 video grid.
+* **Why this exists** and **How it works** stack vertically as separate wide blocks.
+
+
+* **Tasks:**
+* [x] Reorder homepage sections to:
+1. Lean Navbar
+2. 2-Column Hero + Metric Strip
+3. **Two ways to find your path**
+4. **Featured intelligence** (3-card grid)
+5. **Why this exists** + **How it works** (side-by-side 2-column grid on desktop)
+6. **Featured Videos & Media** (3 lite click-to-load cards)
+7. **Start here** + Bottom CTA + Disclaimer + Footer
+
+
+
+
+* **Done when:** First-time visitors can see and click **Find MyPathway** or **Visa Wizard** immediately after scrolling past the hero.
+
+---
+
+### P2 — Minor Polish & Naming Consistency
+
+#### 6. Fix Conflicting Labels & Footer Duplicates ✅ Done
+
+* **Issues spotted:**
+* `Work Abroad Agent` (in `Start here` and footer) conflicts with your brand's anti-agent positioning.
+* Footer `Explore` column lists both `Work Abroad` and `Work Abroad Agent`.
+
+
+* **Tasks:**
+* [x] Rename `Work Abroad Agent` to **`Work Abroad Matcher`** or **`Job Route Matcher`**.
+* [x] Merge or clearly differentiate `Work Abroad` and `Work Abroad Agent` in the footer `Explore` list.
+
+
+* **Done when:** Every nav, body, and footer label uses consistent, anti-agent terminology.
+
+---
+
+## Verification Checklist (Before Closing)
+
+* [x] No YouTube iframes load until a user clicks play (verified in DevTools Network tab).
+* [x] `Privacy settings` link is accessible in the footer and does not overlap any card on desktop or mobile.
+* [x] Featured intelligence displays 3–5 curated items with zero duplicate titles.
+* [x] Pathway counts match across Hero, **Two ways to find your path**, and **Start here**.
+* [ ] Tested on mobile viewport (`375px–412px`) for tap spacing, readability, and scroll length.
