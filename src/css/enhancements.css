@@ -2254,15 +2254,18 @@ p a:hover, li a:hover, td a:hover {
 .fi-grid .fi-card {
   flex: 1 1 100%;
   max-width: 100%;
+  width: 100%; /* explicit width to prevent any shrinking */
   min-height: 0;
   padding: 0;       /* override .fi-card base padding — image sits flush at top */
   gap: 0;           /* remove inter-child gap; body handles its own spacing */
+  margin: 0;        /* zero out any margins */
   border: 1px solid var(--color-neutral-200);
   border-radius: 6px;
   background: white;
   overflow: hidden;
   display: flex;
   flex-direction: column;
+  box-sizing: border-box; /* ensure border is included in width calculation */
 }
 
 /* 2 col at 640px+ */
@@ -2293,7 +2296,10 @@ p a:hover, li a:hover, td a:hover {
 .fi-grid-img {
   display: block;
   width: 100%;
+  max-width: 100%; /* ensure no overflow */
   height: 180px;
+  margin: 0; /* explicitly zero out any margins */
+  padding: 0; /* explicitly zero out any padding */
   object-fit: cover;
   object-position: left center; /* OG thumbnails have title text on the LEFT side */
   flex-shrink: 0;
