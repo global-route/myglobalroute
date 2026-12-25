@@ -33,4 +33,4 @@ npx wrangler deploy --config wrangler-leads.jsonc --keep-vars
 - Leads API: `https://mypathway2global.org.uk/api/agent-lead`
 - Newsletter API: `https://mypathway2global.org.uk/api/newsletter`
 
-Use [deployed-site verification](../guides/DEPLOYED_SITE_VERIFICATION.md) for the production smoke check. For newsletter signup, use the consent-true test in [Owner Actions](../OWNER_ACTIONS.md); do not test with an address unless its owner has consented.
+Use [deployed-site verification](SITE_VERIFICATION.md) for the production smoke check. For newsletter signup, use the consent-true test in [Owner Actions](../current/OWNER_BACKLOG.md); do not test with an address unless its owner has consented.
