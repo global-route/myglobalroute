@@ -39,7 +39,7 @@ npm run build:verify     # Build + verification checks
 ```
 
 **Deploy:**
-See [docs/reference/DEPLOYMENT.md](docs/reference/DEPLOYMENT.md) for deployment procedures.
+See [docs/guides/DEPLOYMENT.md](docs/guides/DEPLOYMENT.md) for deployment procedures.
 
 **Contribute:**
 Read [docs/guides/CONTRIBUTING.md](docs/guides/CONTRIBUTING.md) for content and code standards.
@@ -51,10 +51,11 @@ Read [docs/guides/CONTRIBUTING.md](docs/guides/CONTRIBUTING.md) for content and 
 📂 **Full documentation:** [docs/INDEX.md](docs/INDEX.md)
 
 **Current work:**
-- [Active sprint](docs/project/ACTIVE_SPRINT.md) — deployment state, recently completed
-- [Traffic growth tasks](docs/project/TRAFFIC_GROWTH_TASKS.md) — traffic, SEO, content
-- [Country coverage](docs/project/COUNTRY_COVERAGE_PHASES.md) — engineering tasks
-- [Owner actions](docs/OWNER_ACTIONS.md) — external dependencies
+- [Sprint status](docs/current/SPRINT.md) — deployment state and accepted completions
+- [Unified phase execution register](docs/project/PRODUCT_TRUST_TASKS.md) — PT-0–PT-7 cross-phase checklist
+- [Growth backlog](docs/current/GROWTH_BACKLOG.md) — traffic, SEO and distribution
+- [Owner actions](docs/current/OWNER_BACKLOG.md) — external dependencies and approvals
+- [Country coverage](docs/project/COUNTRY_COVERAGE_PHASES.md) — PT-4 corridor subregister
 
 **Reference:**
 - [Data trust standard](docs/reference/DATA_TRUST_STANDARD.md) — evidence policy
