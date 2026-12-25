@@ -2,7 +2,6 @@
 
 **Last reconciled:** 2026-12-25  
 **Current branch:** `main`  
-**Current HEAD:** `01433f8b95fd33e6fe21b6559849a32cdac32fc1` (documentation-only reconciliation; application/data baseline remains `040b23bb7e71a5bcad3082eb7ddf2f1049f5a74f`).
 
 This file records release/deployment state and accepted completed work. Open tasks live in the [Unified Phase Execution Register](../project/PRODUCT_TRUST_TASKS.md), [Growth Backlog](GROWTH_BACKLOG.md), and [Owner Backlog](OWNER_BACKLOG.md).
 
