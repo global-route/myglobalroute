@@ -61,7 +61,7 @@ Blog metadata reconciled and content cleaned: 183 Markdown articles and 183 `src
 
 - Live-verify Adsterra native/SocialBar placements after advertising consent grant.
 - Live-verify CTA mobile layout (44-48px touch targets) and named analytics event delivery.
-- Complete owner-dependent partner, eligibility, evidence, source-review, accessibility, legal, newsletter, and Search Console actions in [Owner Actions](../OWNER_ACTIONS.md).
+- Complete owner-dependent partner, eligibility, evidence, source-review, accessibility, legal, newsletter, and Search Console actions in [Owner Actions](../current/OWNER_BACKLOG.md).
 - See [COUNTRY_COVERAGE_PHASES.md](COUNTRY_COVERAGE_PHASES.md) for open agent corridor work.
 
 ## Recently completed
