@@ -2,7 +2,7 @@
 
 **Status:** Active programme; release is currently blocked by the required Quality Gate.
 **Last reconciled:** 2026-12-25
-**Repository baseline:** `main` at `040b23bb7e71a5bcad3082eb7ddf2f1049f5a74f`
+**Code baseline:** `040b23bb7e71a5bcad3082eb7ddf2f1049f5a74f` (application/data baseline before this documentation-only reconciliation). **Current documentation HEAD:** `01433f8b95fd33e6fe21b6559849a32cdac32fc1`.
 **Implementation plan:** [PRODUCT_TRUST_IMPLEMENTATION_PLAN.md](PRODUCT_TRUST_IMPLEMENTATION_PLAN.md)
 **Sprint / deployment record:** [current SPRINT.md](../current/SPRINT.md)
 **Owner actions:** [current OWNER_BACKLOG.md](../current/OWNER_BACKLOG.md)
@@ -63,7 +63,7 @@ Recent main history (2026-12-19 through 2026-12-25) shows:
 - [ ] **PT-0.3 — Enforce deployment dependency.** Make production Deploy depend on required Quality Gate success. Prove a deliberately failed required check prevents deployment. Current evidence: Deploy succeeded while Quality Gate failed on `040b23bb`.
 - [ ] **PT-0.4 — Reproducible dependencies.** Add the appropriate reviewed npm lockfile, use `npm ci` in CI, and document supported Node/npm versions.
 - [ ] **PT-0.5 — Real browser E2E.** Separate static build/SEO verification from browser-driven journeys. Existing `npm run test:e2e` was previously identified as static checks; verify what Browser Smoke actually exercises before claiming journey coverage.
-- [~] **PT-0.6 — Canonical content counts.** Subtask: [x] 20 redundant posts removed and sprint records 183 Markdown = 183 metadata entries. Remaining: [ ] verify generated collection, homepage/blog badges, related content and sitemap all consume the same published collection; [ ] remove hard-coded count drift and add validator.
+- [ ] **PT-0.6 — Canonical content counts (PARTIAL).** Subtask: [x] 20 redundant posts removed and sprint records 183 Markdown = 183 metadata entries. Remaining: [ ] verify generated collection, homepage/blog badges, related content and sitemap all consume the same published collection; [ ] remove hard-coded count drift and add validator.
 - [ ] **PT-0.7 — Documentation integrity.** Fix stale links and duplicate sprint/backlog claims. The index currently referenced missing monetization files; the former active-sprint and country-coverage docs also referenced a missing `docs/OWNER_ACTIONS.md`.
 
 **Exit:** reproducible clean install/build; migration regression fixed; deploy blocked by failed required checks; counts/docs agree.
@@ -137,11 +137,11 @@ Recent main history (2026-12-19 through 2026-12-25) shows:
 
 **Status: IN_PROGRESS.** Traffic acquisition detail remains in [GROWTH_BACKLOG.md](../current/GROWTH_BACKLOG.md).
 
-- [~] **PT-5.1 — Published-post parity.** [x] Markdown/metadata cleanup is recorded at 183/183. [ ] Verify published status and generated URL parity at build time.
-- [~] **PT-5.2 — Canonical generated counts.** [ ] Homepage, blog badge, related links and sitemap must use one canonical published collection; remove hard-coded counts.
+- [ ] **PT-5.1 — Published-post parity (PARTIAL).** [x] Markdown/metadata cleanup is recorded at 183/183. [ ] Verify published status and generated URL parity at build time.
+- [ ] **PT-5.2 — Canonical generated counts (PARTIAL).** [ ] Homepage, blog badge, related links and sitemap must use one canonical published collection; remove hard-coded counts.
 - [ ] **PT-5.3 — Indexable page quality.** Canonical, title, description, H1, visible content, official-source context, structured data, internal links and mobile output.
-- [~] **PT-5.4 — Crawlability and sitemap.** [x] `/sitemap.xml` and `/robots.txt` were recorded as live HTTP 200; [ ] owner removes wrong GSC `/public/sitemap.xml` submission and submits correct root sitemap (OA-08); [ ] verify canonical/indexable URL parity.
-- [~] **PT-5.5 — Consent-safe conversion events.** [x] Central event contract, allowlist and consent/payload tests exist. [ ] Wire named Finder/Wizard/Calculator/official-source CTA events; [ ] verify event delivery in the configured dashboard after consent and non-delivery before/after withdrawal. Do not transmit profile values.
+- [ ] **PT-5.4 — Crawlability and sitemap (PARTIAL).** [x] `/sitemap.xml` and `/robots.txt` were recorded as live HTTP 200; [ ] owner removes wrong GSC `/public/sitemap.xml` submission and submits correct root sitemap (OA-08); [ ] verify canonical/indexable URL parity.
+- [ ] **PT-5.5 — Consent-safe conversion events (PARTIAL).** [x] Central event contract, allowlist and consent/payload tests exist. [ ] Wire named Finder/Wizard/Calculator/official-source CTA events; [ ] verify event delivery in the configured dashboard after consent and non-delivery before/after withdrawal. Do not transmit profile values.
 - [ ] **PT-5.6 — Refresh high-traffic migration claims** only after official-source checks; preserve existing URL slugs and record source/check/review dates.
 - [x] **PT-5.7 — Keep traffic operations in the Growth Backlog.** No duplicate GSC, bot analysis, distribution or recurring traffic checklist here.
 
@@ -155,11 +155,11 @@ Recent main history (2026-12-19 through 2026-12-25) shows:
 
 - [ ] **PT-6.1 — Inventory browser persistence:** key, fields, purpose, expiry and reset behavior.
 - [ ] **PT-6.2 — Minimise stored profile data:** retention, clear/reset action and resilient storage failure.
-- [~] **PT-6.3 — Align privacy policy and runtime.** Current measurement contract documents Sabilytics page views as always-on before the consent UI, while custom events are consent-gated. [ ] Legal/privacy review and [ ] policy/runtime alignment remain required; do not describe the whole analytics stack as consent-gated.
+- [ ] **PT-6.3 — Align privacy policy and runtime (PARTIAL).** Current measurement contract documents Sabilytics page views as always-on before the consent UI, while custom events are consent-gated. [ ] Legal/privacy review and [ ] policy/runtime alignment remain required; do not describe the whole analytics stack as consent-gated.
 - [x] **PT-6.4 — Analytics payload allowlist and sensitive-field rejection tests** are implemented in the central contract. Re-test when new event dimensions are added.
-- [~] **PT-6.5 — Consent lifecycle and provider verification.** [x] Sabilytics page-view requests and CSP were browser-verified on 2026-12-22. [ ] Verify grant, denial, withdrawal, blocked storage and return visits for custom events and ad providers. [ ] AdSense and Monetag provider/account configuration must be verified. [ ] Adsterra native/SocialBar must be checked in fresh/incognito and consent-granted sessions; Smartlink stays manual.
+- [ ] **PT-6.5 — Consent lifecycle and provider verification (PARTIAL).** [x] Sabilytics page-view requests and CSP were browser-verified on 2026-12-22. [ ] Verify grant, denial, withdrawal, blocked storage and return visits for custom events and ad providers. [ ] AdSense and Monetag provider/account configuration must be verified. [ ] Adsterra native/SocialBar must be checked in fresh/incognito and consent-granted sessions; Smartlink stays manual.
 - [ ] **PT-6.6 — Accessibility and mobile review.** Owner supplies production axe findings (OA-06); engineering fixes keyboard, labels, errors, focus, contrast, landmarks, language, titles and touch targets. Mobile CTA verification is a subtask of this phase.
-- [~] **PT-6.7 — Shared UI consistency.** [x] Homepage transformation and mobile-performance improvements are recorded deployed in commits `fb3d6e7`–`161aa71`. [ ] Run shared nav/footer/template regression across all page types.
+- [ ] **PT-6.7 — Shared UI consistency (PARTIAL).** [x] Homepage transformation and mobile-performance improvements are recorded deployed in commits `fb3d6e7`–`161aa71`. [ ] Run shared nav/footer/template regression across all page types.
 
 **Owner dependencies:** OA-06 accessibility findings; OA-07 legal review; OA-09 monetization account/policy confirmation.
 
