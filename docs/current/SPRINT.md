@@ -1,104 +1,68 @@
 # Sprint Status
 
-**Last updated:** 2026-12-22
+**Last reconciled:** 2026-12-25  
+**Current branch:** `main`  
+**Current HEAD:** `040b23bb7e71a5bcad3082eb7ddf2f1049f5a74f`
 
-This document tracks deployment state and recently completed work only. For open work, see the backlogs.
+This file records release/deployment state and accepted completed work. Open tasks live in the [Unified Phase Execution Register](../project/PRODUCT_TRUST_TASKS.md), [Growth Backlog](GROWTH_BACKLOG.md), and [Owner Backlog](OWNER_BACKLOG.md).
 
----
+## Latest repository and Actions state
 
-## Latest Deployment
+| Workflow on current HEAD | Result | Interpretation |
+|---|---|---|
+| Deploy | Success | Deployment workflow completed; confirm live deployed SHA before calling release fully verified |
+| Browser Smoke | Success | Does not by itself prove all Finder/Wizard/Calculator user journeys |
+| Lint | Success | Static lint only |
+| Quality Gate | **Failure** | Failed at `Validate migration data`; later quality steps were skipped |
 
-**Commit:** `161aa71` (Add explicit zeroing and box-sizing to fi-grid image and card)  
-**Service Worker:** `mp2g-v4`  
-**Deployed:** 2026-12-22
+**Critical release issue:** Deploy succeeded independently while Quality Gate failed on current HEAD. This is not an accepted green release. PT-0.2 and PT-0.3 are the first execution priorities. Latest Quality Gate run: [51831682019](https://github.com/global-route/myglobalroute/actions/runs/51831682019).
 
-### What's Live
+## Latest commit sequence
 
-- **Homepage:** 5-card featured intelligence grid, 3 click-to-load video facades, enhanced hero metric strip, streamlined navigation
-- **Analytics:** Two-tier policy (Sabilytics page-view always-on + custom event contract consent-gated)
-- **Adsterra:** Consent-aware adapter deployed (`e967f26`), awaiting live verification
-- **Blog:** 183 published articles, fully reconciled with blog-posts.json
-- **Service Worker:** Cache-first assets, network-first HTML
-- **GitHub Actions:** 4 workflows passing (deploy, quality gate, browser smoke, lint)
+- `040b23bb` — cross-link traffic tasks with Product Trust programme (documentation only)
+- `5e7ec7de` — link Growth Backlog to Product Trust dependencies (documentation only)
+- `3e75ce3a` — index Product Trust programme (documentation only)
+- `83125cc3` — add Product Trust task register (documentation only)
+- `09c52c02` — add Product Trust implementation plan (documentation only)
+- `edaac568` — fix duplicated homepage document markup
 
-### Deployment Notes
+The five December 25 documentation commits did not change application code, pathway data, public content or production configuration.
 
-- Homepage UI/UX transformation deployed commits `fb3d6e7` → `161aa71`
-- 20 redundant blog posts removed (7 corridor stories, 6 language guides, 7 temp docs)
-- Consent-aware AdSense and Adsterra adapters load only after consent granted
-- CSP correctly permits Sabilytics in `script-src` and `connect-src`
+## Completed and recorded work
 
----
+### Homepage and content — 2026-12-22
+- [x] 5-card featured intelligence grid replaced the long carousel.
+- [x] Click-to-load video facades replaced eager YouTube iframes.
+- [x] Hero metrics, section order and navigation were refined.
+- [x] 20 redundant posts were removed.
+- [x] Sprint records 183 Markdown posts matching 183 metadata entries.
+- Evidence: commits `fb3d6e7` through `161aa71`, with content reconciliation in `e2bc055`.
 
-## Platform Snapshot
+### Analytics foundation — 2026-12-22
+- [x] Central event schema, consent gate and sensitive-field validation are implemented.
+- [x] Sabilytics page-view requests and CSP were browser-verified.
+- [ ] Named conversion-event delivery and full consent lifecycle remain open.
+- Note: Sabilytics page views are documented as always-on before the consent UI; custom events are consent-gated. See [Measurement Implementation](../monetization/MEASUREMENT_IMPLEMENTATION.md).
 
-| Metric | Count |
-|--------|------:|
-| Countries | 35 |
-| Pathway records | 75 |
-| Evidence records | 226 |
-| Overdue evidence | 80 |
-| Occupation-demand records | 106 |
-| Blog articles | 183 |
-| Verified agents | 3 |
+### Advertising
+- [x] Consent-aware AdSense, Monetag and Adsterra adapter source exists in the repository.
+- [ ] Adsterra native/SocialBar consent and rendering verification remains open.
+- [ ] AdSense policy/account and provider configuration require owner confirmation.
+- No Smartlink automatic redirect is approved.
 
-Blog metadata reconciled: 183 Markdown files = 183 blog-posts.json entries. No missing metadata, files, or duplicate slugs.
+### SEO and indexing
+- [x] Repository sitemap source is published at `/sitemap.xml`; `robots.txt` declares the root URL.
+- [ ] Owner must remove the incorrect `/public/sitemap.xml` entry in Search Console and submit the root sitemap.
+- [ ] GSC baseline exports and bot/crawler analysis remain open.
 
----
+## Current execution order
 
-## Recently Completed
+1. **PT-0.2 / PT-0.3:** diagnose migration-data validation and prevent deploy on failed Quality Gate.
+2. **PT-0.4–PT-0.7:** lockfile, true browser E2E, generated count parity and documentation repair.
+3. **PT-1–PT-3:** evidence lifecycle, route semantics and financial correctness.
+4. **PT-4:** partner and corridor work only after owner/legal gates.
+5. **PT-5 / G tasks:** traffic baseline, sitemap, conversion events and content refresh.
+6. **PT-6 / PT-7:** privacy, accessibility, mobile and production verification.
 
-**Homepage UI/UX transformation (2026-12-22)**
-- 5-card featured intelligence grid replaces 30-slide carousel
-- 3 lightweight click-to-load video facades replace 9 eager YouTube iframes
-- Hero metric strip enhanced
-- Section reordering prioritizes conversion tools above fold
-- Navigation streamlined to core links
-- Commits: `fb3d6e7` → `161aa71`
+See the [Unified Phase Execution Register](../project/PRODUCT_TRUST_TASKS.md) for nested checklists and status.
 
-**Content cleanup (2026-12-22)**
-- 20 redundant blog posts removed:
-  - 7 success-stories corridor posts
-  - 6 mobility language-strategy guides
-  - 7 temp documentation files
-- Reconciled to 183 published articles matching blog-posts.json
-
-**Analytics consent/Sabilytics verification (2026-12-22)**
-- Two-tier policy documented in MEASUREMENT_IMPLEMENTATION.md
-- Tier 1: Sabilytics page-view tracking (always-on, 356 source files)
-- Tier 2: Custom event contract (consent-gated via GlobalRoute.Analytics.track())
-- Browser verification: 4 Sabilytics `/e` requests fire before consent modal
-- CSP permits Sabilytics
-- Decision: Path A (accept and document reality)
-
-**Visa Wizard navigation (2026-12-21)**
-- Navigation links deployed across all pages
-
-**Professional guides (2026-12-19)**
-- Sweden work permit guide published
-- Switzerland work permit guide published
-- Spain Digital Nomad (Beckham Law) published
-- France Talent Passport published
-- Australia Skilled Migration (189/190/491/DAMA) published
-
----
-
-## Sitemap & SEO
-
-Google Search Console is configured for incorrect sitemap URL.
-
-**Current state:**
-- `/sitemap.xml` → HTTP 200 ✅
-- `/public/sitemap.xml` → HTTP 404 ❌ (but GSC is looking here)
-- `/robots.txt` → HTTP 200, declares correct URL ✅
-
-**Owner action required:** Remove `/public/sitemap.xml` from GSC, submit `https://mypathway2global.org.uk/sitemap.xml`, request re-fetch.
-
----
-
-## Next Up
-
-See [backlogs](.) for open work:
-- [Engineering backlog](ENGINEERING_BACKLOG.md) — technical tasks
-- [Growth backlog](GROWTH_BACKLOG.md) — traffic, SEO, content
-- [Owner actions](OWNER_BACKLOG.md) — external dependencies
