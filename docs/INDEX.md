@@ -1,6 +1,6 @@
 # Documentation Index
 
-**Last updated:** 2026-12-22
+**Last updated:** 2026-12-25
 
 This index links to maintained documentation. Source code, tests, and configuration remain authoritative for implementation behavior.
 
@@ -14,6 +14,12 @@ This index links to maintained documentation. Source code, tests, and configurat
 - [Engineering backlog](current/ENGINEERING_BACKLOG.md) — technical tasks, features, agents
 - [Growth backlog](current/GROWTH_BACKLOG.md) — traffic, SEO, content refresh, distribution
 - [Owner actions](current/OWNER_BACKLOG.md) — external dependencies, vetting, reviews
+
+## Project Implementation Plans
+
+- [Product trust implementation plan](project/PRODUCT_TRUST_IMPLEMENTATION_PLAN.md) — phased technical approach, affected pages/files, dependencies and release gates
+- [Product trust task register](project/PRODUCT_TRUST_TASKS.md) — official PT-0–PT-7 execution checklist and acceptance criteria
+- [Traffic growth task context](project/TRAFFIC_GROWTH_TASKS.md) — related project-specific traffic work; use the current Growth Backlog as the canonical active traffic tracker
 
 ---
 
@@ -66,10 +72,12 @@ This index links to maintained documentation. Source code, tests, and configurat
 - Historical record lives in CHANGELOG.md only
 
 **One source of truth per topic:**
-- Deployment state: SPRINT.md only
-- Engineering tasks: ENGINEERING_BACKLOG.md only
-- Growth tasks: GROWTH_BACKLOG.md only
-- Never duplicate open work across files
+- Deployment state: SPRINT.md
+- Day-to-day engineering backlog: ENGINEERING_BACKLOG.md
+- Cross-cutting product trust programme: project/PRODUCT_TRUST_TASKS.md
+- Active traffic/SEO/distribution tasks: GROWTH_BACKLOG.md
+- Owner dependencies: OWNER_BACKLOG.md
+- Do not duplicate open traffic tasks in the product-trust register
 
 **Documentation maintenance:**
 - Task docs: Updated after every delivery
