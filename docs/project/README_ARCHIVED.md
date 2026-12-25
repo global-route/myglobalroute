@@ -1,27 +1,23 @@
 # Archived Project Documentation
 
-**Date archived:** 2026-12-22
+**Last reconciled:** 2026-12-25
 
-This directory contains superseded task-tracking files. Content has been reorganized into [docs/current/](../current/).
+This directory retains historical planning context. It is not the active task tracker.
 
-## Migration
+## Current source of truth
 
-**Old → New:**
-- `ACTIVE_SPRINT.md` → Split into:
-  - [current/SPRINT.md](../current/SPRINT.md) — Deployment state, recently completed
-  - [current/ENGINEERING_BACKLOG.md](../current/ENGINEERING_BACKLOG.md) — Technical tasks
-  
-- `TRAFFIC_GROWTH_TASKS.md` → Reorganized into:
-  - [current/GROWTH_BACKLOG.md](../current/GROWTH_BACKLOG.md) — Traffic, SEO, content
+- [Unified phase execution register](PRODUCT_TRUST_TASKS.md) — master engineering/product phases PT-0–PT-7.
+- [Current sprint](../current/SPRINT.md) — release state and accepted completed work.
+- [Engineering execution index](../current/ENGINEERING_BACKLOG.md) — pointer to PT tasks.
+- [Growth backlog](../current/GROWTH_BACKLOG.md) — G-IDs for traffic and acquisition work.
+- [Owner backlog](../current/OWNER_BACKLOG.md) — OA-IDs for owner/provider/legal/partner actions.
 
-- `COUNTRY_COVERAGE_PHASES.md` → Merged into:
-  - [current/ENGINEERING_BACKLOG.md](../current/ENGINEERING_BACKLOG.md) — Agent corridors section
+## Historical file mapping
 
-**Preserved for reference:** 
-These files contain historical context and detailed walkthrough content that may be useful for reference.
+- `ACTIVE_SPRINT.md` — retained as a historical snapshot and detailed planning archive. Do not use it as the active sprint tracker.
+- `TRAFFIC_GROWTH_TASKS.md` — detailed strategy context; execute current tasks from [Growth Backlog](../current/GROWTH_BACKLOG.md).
+- `COUNTRY_COVERAGE_PHASES.md` — retained as the corridor subregister under PT-4; it is no longer a general engineering checklist.
 
-**Delete after:** 2027-01-31 (or when confirmed new structure is working)
+## Operating rule
 
-## Utility Script
-
-`create_blog_images.py` — Keep this file, it's still active.
+Do not revive old standalone task lists or create parallel checklists. New work must be assigned a PT-, G- or OA-ID in the appropriate canonical register. The current phase register links dependencies across all three types.
