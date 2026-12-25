@@ -2,7 +2,7 @@
 
 ## Before changing code or content
 
-1. Check the [active sprint](../project/ACTIVE_SPRINT.md) and current source files.
+1. Check the [current sprint](../current/SPRINT.md), [unified phase register](../project/PRODUCT_TRUST_TASKS.md), and current source files.
 2. Search for existing helpers, tests, and documentation before adding parallel implementations.
 3. Keep changes focused and preserve existing behavior unless the task explicitly changes it.
 
