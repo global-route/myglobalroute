@@ -1,3 +1,10 @@
+> **Historical snapshot — not the active sprint tracker.**  
+> Current release status is in [docs/current/SPRINT.md](../current/SPRINT.md).  
+> Current cross-phase tasks are in [PRODUCT_TRUST_TASKS.md](PRODUCT_TRUST_TASKS.md); traffic tasks in [../current/GROWTH_BACKLOG.md](../current/GROWTH_BACKLOG.md); owner actions in [../current/OWNER_BACKLOG.md](../current/OWNER_BACKLOG.md).  
+> This file is retained as historical planning context. Its old task lists and dates must not be used to infer current status.  
+>  
+> ---
+
 # Active Sprint
 
 ## Adsterra setup
