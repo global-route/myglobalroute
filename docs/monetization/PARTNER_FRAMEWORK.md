@@ -115,7 +115,7 @@ MyPathway2Global operates a three-tier partner model. Each tier has defined obli
 
 ## Current partner status
 
-The verified-agent registry is the source of truth for active WorkAbroadAgent partners. Do not copy unverified company names, contact details, service claims, or informal research into this framework. Current owner due-diligence work is listed in [Owner Actions](../OWNER_ACTIONS.md).
+The verified-agent registry is the source of truth for active WorkAbroadAgent partners. Do not copy unverified company names, contact details, service claims, or informal research into this framework. Current owner due-diligence work is listed in [Owner Actions](../current/OWNER_BACKLOG.md).
 
 No tier, fee, referral payment, or partnership agreement is approved by this framework alone. Obtain legal review and complete documented due diligence before representing a prospective partner as verified or commercially active.
 
