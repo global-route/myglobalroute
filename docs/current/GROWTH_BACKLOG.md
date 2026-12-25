@@ -1,8 +1,10 @@
 # Growth Backlog
 
-**Last updated:** 2026-12-22
+**Last updated:** 2026-12-25
 
 Traffic growth, SEO, content refresh, and distribution tasks. Completed work moves to [SPRINT.md](SPRINT.md).
+
+**Programme dependency:** [Product Trust Implementation Plan](../project/PRODUCT_TRUST_IMPLEMENTATION_PLAN.md) and [Product Trust Task Register](../project/PRODUCT_TRUST_TASKS.md) cover the platform/evidence/quality work that protects acquisition quality. This backlog remains the source of truth for GSC exports, bot/crawler analysis, sitemap submission, content distribution, Adsterra verification and recurring traffic reviews. Do not duplicate those traffic tasks in the product-trust register.
 
 ---
 
