@@ -2,7 +2,7 @@
 
 **Status:** Active programme; release is currently blocked by the required Quality Gate.
 **Last reconciled:** 2026-12-25
-**Code baseline:** `040b23bb7e71a5bcad3082eb7ddf2f1049f5a74f` (application/data baseline before this documentation-only reconciliation). **Current documentation HEAD:** `01433f8b95fd33e6fe21b6559849a32cdac32fc1`.
+**Code baseline:** `040b23bb7e71a5bcad3082eb7ddf2f1049f5a74f` (application/data baseline before this documentation-only reconciliation).
 **Implementation plan:** [PRODUCT_TRUST_IMPLEMENTATION_PLAN.md](PRODUCT_TRUST_IMPLEMENTATION_PLAN.md)
 **Sprint / deployment record:** [current SPRINT.md](../current/SPRINT.md)
 **Owner actions:** [current OWNER_BACKLOG.md](../current/OWNER_BACKLOG.md)
