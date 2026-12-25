@@ -2,84 +2,61 @@
 
 **Last updated:** 2026-12-25
 
-This index links to maintained documentation. Source code, tests, and configuration remain authoritative for implementation behavior.
+Source code, tests, configuration and live verification remain authoritative for implementation behavior.
 
----
+## Current execution
 
-## Current Work
+- [Sprint status](current/SPRINT.md) — latest commit, Actions/deployment state and accepted completed work.
+- [Unified phase execution register](project/PRODUCT_TRUST_TASKS.md) — single cross-phase engineering/product checklist PT-0–PT-7, nested dependencies and exit gates.
+- [Engineering execution index](current/ENGINEERING_BACKLOG.md) — links engineering work to PT task IDs; no duplicate task ledger.
+- [Growth backlog](current/GROWTH_BACKLOG.md) — canonical traffic, GSC, crawler, SEO, distribution and advertising verification checklist (G-01–G-11).
+- [Owner actions](current/OWNER_BACKLOG.md) — human, legal, partner, provider and account actions (OA-01–OA-09).
 
-📂 **All active work:** [current/](current/)
+## Project plans and workstream details
 
-- [Sprint status](current/SPRINT.md) — deployment state, recently completed
-- [Engineering backlog](current/ENGINEERING_BACKLOG.md) — technical tasks, features, agents
-- [Growth backlog](current/GROWTH_BACKLOG.md) — traffic, SEO, content refresh, distribution
-- [Owner actions](current/OWNER_BACKLOG.md) — external dependencies, vetting, reviews
+- [Product Trust implementation plan](project/PRODUCT_TRUST_IMPLEMENTATION_PLAN.md) — technical approach, affected files, dependencies and release gates.
+- [Country coverage and agent corridors](project/COUNTRY_COVERAGE_PHASES.md) — corridor subregister nested under PT-4; partner approvals remain in Owner Backlog.
+- [Traffic growth task context](project/TRAFFIC_GROWTH_TASKS.md) — detailed traffic strategy context; execute and track current tasks in Growth Backlog.
+- [Archived project notes](project/README_ARCHIVED.md).
 
-## Project Implementation Plans
+## Architecture and standards
 
-- [Product trust implementation plan](project/PRODUCT_TRUST_IMPLEMENTATION_PLAN.md) — phased technical approach, affected pages/files, dependencies and release gates
-- [Product trust task register](project/PRODUCT_TRUST_TASKS.md) — official PT-0–PT-7 execution checklist and acceptance criteria
-- [Traffic growth task context](project/TRAFFIC_GROWTH_TASKS.md) — related project-specific traffic work; use the current Growth Backlog as the canonical active traffic tracker
-
----
-
-## Architecture & Standards
-
-- [Data trust standard](architecture/DATA_TRUST_STANDARD.md) — evidence and claims policy
-- [Evidence schema](architecture/EVIDENCE_SCHEMA.md) — structured evidence format
-- [Privacy & security](architecture/PRIVACY_SECURITY.md) — compliance approach
-- [SEO architecture](architecture/SEO_ARCHITECTURE.md) — indexing and discoverability
-
----
+- [Data trust standard](architecture/DATA_TRUST_STANDARD.md)
+- [Evidence schema](architecture/EVIDENCE_SCHEMA.md)
+- [Privacy and security](architecture/PRIVACY_SECURITY.md)
+- [SEO architecture](architecture/SEO_ARCHITECTURE.md)
 
 ## Guides
 
-**How-to procedures:**
-- [Deployment](guides/DEPLOYMENT.md) — production deployment steps
-- [Site verification](guides/SITE_VERIFICATION.md) — post-deploy checks
-- [Contributing](guides/CONTRIBUTING.md) — code and content standards
-- [Content creation](guides/CONTENT_CREATION.md) — blog post blueprint
-
----
+- [Deployment](guides/DEPLOYMENT.md)
+- [Site verification](guides/SITE_VERIFICATION.md)
+- [Contributing](guides/CONTRIBUTING.md)
+- [Content creation](guides/CONTENT_CREATION.md)
 
 ## Monetization
 
-**Revenue strategy:**
-- [Strategy](monetization/STRATEGY.md) — approach and roadmap
-- [Measurement](monetization/MEASUREMENT_IMPLEMENTATION.md) — analytics contract
-- [Providers](monetization/PROVIDERS.md) — AdSense, Adsterra, affiliate
-- [Partner framework](monetization/PARTNER_FRAMEWORK.md) — partner policy
-
----
+- [AdSense strategy](monetization/ADSENSE_STRATEGY.md)
+- [Ad placement map](monetization/AD_PLACEMENT_MAP.md)
+- [Monetization registry](monetization/MONETIZATION_REGISTRY.md)
+- [Monetization roadmap](monetization/MONETIZATION_ROADMAP.md)
+- [Measurement implementation contract](monetization/MEASUREMENT_IMPLEMENTATION.md)
+- [Partner framework](monetization/PARTNER_FRAMEWORK.md)
+- [Affiliate strategy](monetization/AFFILIATE_STRATEGY.md)
+- [Revenue metrics](monetization/REVENUE_METRICS.md)
 
 ## Data
 
-- [Country source review manifest](data/country-source-review-manifest.json) — machine-readable review evidence
+- [Country source review manifest](data/country-source-review-manifest.json)
 
----
+## Change record
 
-## Change Record
+- [Generated changelog](../CHANGELOG.md) — source entries live in CHANGELOG_DATA/.
 
-- [Changelog](../CHANGELOG.md) — generated from CHANGELOG_DATA/
+## Operating rules
 
----
+1. **One master phase register:** PRODUCT_TRUST_TASKS.md owns PT tasks and cross-phase status.
+2. **One supporting checklist per dependency type:** Growth Backlog owns G tasks; Owner Backlog owns OA tasks; corridor file nests under PT-4.
+3. **Completed work:** record accepted evidence in SPRINT.md; do not keep completed tasks open in active checklists.
+4. **No false completion:** commit presence or green lint/deploy is not sufficient if the task's own acceptance criteria or required Quality Gate failed.
+5. Update the relevant task register and this index when paths or ownership change.
 
-## Organization Notes
-
-**Completed work does NOT stay in task docs:**
-- Once done → moves to "Recently completed" in SPRINT.md with date
-- After 30 days → removed from SPRINT.md
-- Historical record lives in CHANGELOG.md only
-
-**One source of truth per topic:**
-- Deployment state: SPRINT.md
-- Day-to-day engineering backlog: ENGINEERING_BACKLOG.md
-- Cross-cutting product trust programme: project/PRODUCT_TRUST_TASKS.md
-- Active traffic/SEO/distribution tasks: GROWTH_BACKLOG.md
-- Owner dependencies: OWNER_BACKLOG.md
-- Do not duplicate open traffic tasks in the product-trust register
-
-**Documentation maintenance:**
-- Task docs: Updated after every delivery
-- Reference docs: Reviewed quarterly
-- Guides: Updated when process changes
