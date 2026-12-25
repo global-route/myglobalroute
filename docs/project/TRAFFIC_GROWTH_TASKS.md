@@ -1,8 +1,8 @@
 # Traffic Growth — Open Tasks
 
-**Last updated:** 2026-12-22
+**Last updated:** 2026-12-25
 
-This document contains only unresolved traffic-growth work. Completed URL checks, data reconciliations, and other completed tasks are omitted.
+This document contains project-specific unresolved traffic-growth work. The canonical active traffic tracker is [docs/current/GROWTH_BACKLOG.md](../current/GROWTH_BACKLOG.md); check it before changing status here to avoid duplicate or conflicting tasks. Cross-cutting evidence, route-quality and release dependencies are defined in the [Product Trust Implementation Plan](PRODUCT_TRUST_IMPLEMENTATION_PLAN.md) and [Product Trust Task Register](PRODUCT_TRUST_TASKS.md). Completed URL checks, data reconciliations, and other completed tasks are omitted.
 
 ## Next task
 
