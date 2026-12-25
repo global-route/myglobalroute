@@ -1,189 +1,107 @@
 # Growth Backlog
 
-**Last updated:** 2026-12-25
+**Last reconciled:** 2026-12-25
 
-Traffic growth, SEO, content refresh, and distribution tasks. Completed work moves to [SPRINT.md](SPRINT.md).
+This is the canonical checklist for traffic acquisition, SEO operations, content refresh, distribution and search-platform actions. Each task has a stable G-ID. Product and engineering dependencies are linked to the [Unified Phase Execution Register](../project/PRODUCT_TRUST_TASKS.md); owner-only steps are linked to [OWNER_BACKLOG.md](OWNER_BACKLOG.md).
 
-**Programme dependency:** [Product Trust Implementation Plan](../project/PRODUCT_TRUST_IMPLEMENTATION_PLAN.md) and [Product Trust Task Register](../project/PRODUCT_TRUST_TASKS.md) cover the platform/evidence/quality work that protects acquisition quality. This backlog remains the source of truth for GSC exports, bot/crawler analysis, sitemap submission, content distribution, Adsterra verification and recurring traffic reviews. Do not duplicate those traffic tasks in the product-trust register.
+Do not duplicate PT engineering tasks or OA owner actions here. Update the relevant G task with evidence and link the PT/OA dependency.
 
----
+## G-01 — Record Search Console baseline
+**Status: OPEN**
+- [ ] Export 30–90 days of Pages data.
+- [ ] Export 30–90 days of Queries data.
+- [ ] Record Top 15 pages: clicks, impressions and average position.
+- [ ] Record striking-distance queries at positions 8–20.
+- [ ] Save baseline snapshot and date; include the four priority pages: Mauritius all-visas nomad, Canada PNP tech, Japan visa from Nigeria, Europe work visas for Africans.
+**Owner dependency:** account access and exports supplied by owner.
 
-## Next Priority: Baseline Recording
+## G-02 — Analyse bot traffic and crawler policy
+**Status: OPEN**
+- [ ] Audit Cloudflare AI Crawl Control.
+- [ ] Identify the 2026-12-09–17 US desktop request spike.
+- [ ] Distinguish legitimate search/AI crawlers from abusive scraping.
+- [ ] Record and apply an approved allow/throttle policy.
+**Acceptance:** policy and evidence recorded; do not use edge request totals as human sessions.
 
-**Goal:** Establish analytics baseline before measuring growth.
+## G-03 — Complete Mauritius content cluster
+**Status: PARTIALLY COMPLETE**
+- [x] Separate global remote-work/residency intent from Nigerian-passport entry intent.
+- [x] Add bidirectional contextual links.
+- [ ] Draft and publish at least one distinct comparison post (e.g. Mauritius vs Cape Verde/Namibia) only if official-source research supports a genuinely useful comparison.
 
-### Export GSC Data
+## G-04 — Complete hub-to-spoke funnels
+**Status: COMPLETE — recorded 2026-12-21**
+- [x] Europe hub links to five spoke guides.
+- [x] Europe spokes link back to hub.
+- [x] Middle East hub links to three spoke guides.
+- [x] Middle East spokes link back to hub.
+- [x] Anti-scam guidance linked from high-risk guides.
+- [x] Internal links were recorded HTTP 200 verified on 2026-12-21.
+**Evidence:** existing growth task history; recheck only if target URLs change.
 
-- [ ] Export 30–90 days of Google Search Console Pages data
-- [ ] Export 30–90 days of Queries data
-- [ ] Record Top 15 pages (clicks, impressions, avg. position)
-- [ ] Record striking-distance queries (positions 8–20)
-- [ ] Document four named high-traffic pages:
-  - Mauritius all-visas nomad guide
-  - Canada PNP tech streams
-  - Japan visa from Nigeria
-  - Europe work visas for Africans
+## G-05 — Verify tool CTA performance
+**Status: IN_PROGRESS**
+- [x] Budget Calculator CTAs added to four cost-heavy guides.
+- [x] Visa Wizard CTAs added to three hub/nomad guides.
+- [x] 44–48px touch-target styling implemented in source.
+- [ ] Test live mobile layouts at 375–412px and confirm no overlap/overflow.
+- [ ] Verify CTA placement and fold position on homepage and blog posts.
+**Engineering dependencies:** PT-6.6 (mobile/accessibility) and PT-5.5 (named event wiring/delivery). Do not duplicate those implementation checklists here.
 
-**Acceptance:** Baseline snapshot saved, ready for 30-day comparison.
+## G-06 — Refresh top migration content for 2027
+**Status: OPEN**
+- [ ] Cross-check high-traffic claims against primary sources; prioritise the 80 overdue evidence records through OA-04.
+- [ ] Verify fees, salary floors, living-cost thresholds, eligibility and effective dates for the Top 10 target posts.
+- [ ] Update title/H1/meta description and lastFactChecked only where the underlying facts were rechecked.
+- [ ] Add a concise “2027 status / what changed” note where useful.
+- [ ] Preserve existing URLs; any slug change requires a verified single-hop permanent redirect.
+**Target pages:** Mauritius nomad; Canada PNP tech; Japan visa from Nigeria; Europe work visas; Middle East work visas; Mauritius Nigeria audit; Ireland critical skills; Ireland nursing/NMBI; Germany Chancenkarte; fake travel-agent guidance.
 
----
+## G-07 — Publish comparison content
+**Status: OPEN**
+- [ ] Draft Canada PNP Tech vs Express Entry in 2027.
+- [ ] Draft Nursing abroad: Canada PNP vs Ireland NMBI vs Germany care work.
+- [ ] Verify all comparative claims against primary sources.
+- [ ] Cross-link from parent guides; avoid thin/overlapping search-intent pages.
 
-### Bot Traffic Analysis
+## G-08 — Establish distribution loop
+**Status: OPEN**
+- [ ] Prepare four LinkedIn summaries: Canada PNP Tech, Ireland Critical Skills, Ireland NMBI Nursing and Mauritius nomad.
+- [ ] Set a sustainable 1–2 posts/week cadence.
+- [ ] Prepare at least two WhatsApp/Telegram shareable assets, including the anti-scam checklist.
+- [ ] Check referral/direct traffic measurement without transmitting personal profile data.
 
-- [ ] Audit Cloudflare AI Crawl Control
-- [ ] Identify source of 2026-12-09–17 US desktop spike
-- [ ] Decide allow/throttle policy for legitimate vs. abusive crawlers
-- [ ] Configure crawler controls
+## G-09 — Recurring 30-day growth review
+**Status: OPEN**
+- [ ] Schedule a recurring 30-day GSC striking-distance review.
+- [ ] Maintain a Top 15 pages/query snapshot.
+- [ ] Refresh the monthly content and internal-link priorities based on observed data.
 
-**Acceptance:** Bot traffic separated from human analytics, crawl policy documented.
+## G-10 — Correct sitemap submission in Search Console
+**Status: OPEN — OWNER ACTION OA-08**
+- [ ] Remove the incorrect `/public/sitemap.xml` entry.
+- [ ] Submit the root `/sitemap.xml`.
+- [ ] Request re-fetch and verify discovered URLs/error state.
+**Technical state:** source `public/sitemap.xml` is intentionally published at the site root by Eleventy. Do not create a nested `/public/` URL.
 
----
+## G-11 — Live-verify Adsterra placements
+**Status: OPEN**
+- [ ] In a fresh/incognito session, confirm native and SocialBar scripts do not load before advertising consent.
+- [ ] Grant advertising consent and verify approved placements inject and render.
+- [ ] Confirm Smartlink remains a manual, clearly labelled link and does not auto-redirect.
+- [ ] Record browser, date, consent state and placement result.
+**Engineering dependency:** PT-6.5. **Owner/provider dependency:** OA-07 and OA-09 where legal/provider approval is required.
 
-## Phase 2: Mauritius Cluster
+## Programme acceptance
 
-**Status:** Cross-links added ✅, comparison post remains open.
-
-- [x] Update nomad page metadata/H1 for global/remote-work intent
-- [x] Update Nigeria audit metadata/H1 for Nigerian-passport entry intent
-- [x] Add bidirectional cross-links between nomad and Nigeria pages
-- [ ] Draft at least one Mauritius comparison post (e.g., vs. Cape Verde, Namibia)
-
-**Acceptance:** Mauritius cluster established with internal links + 1 comparison post.
-
----
-
-## Phase 3: Hub-to-Spoke Funnels
-
-**Status:** All links added and verified ✅
-
-- [x] Add Europe hub links to 5 spoke guides
-- [x] Add "back to hub" links on Europe spokes
-- [x] Add Middle East hub links to 3 spoke guides
-- [x] Add "back to hub" links on Middle East spokes
-- [x] Cross-link anti-scam guidance from high-risk guides
-- [x] Audit all links (HTTP 200 verified 2026-12-21)
-
-**Acceptance:** Complete ✅
-
----
-
-## Phase 4: Tool CTAs
-
-**Status:** Implementation complete, mobile verification remains.
-
-- [x] Add Budget Calculator CTAs to 4 cost-heavy guides
-- [x] Add Visa Wizard CTAs to 3 hub/nomad guides
-- [x] Implement 44-48px touch targets
-- [ ] Verify mobile layout (see [ENGINEERING_BACKLOG.md](ENGINEERING_BACKLOG.md))
-- [ ] Wire named CTA click events (see [ENGINEERING_BACKLOG.md](ENGINEERING_BACKLOG.md))
-- [ ] Verify event delivery and tool click-throughs
-
-**Acceptance:** CTAs implemented ✅, mobile + events verification pending.
-
----
-
-## Phase 5: 2027 Content Refresh
-
-### Evidence Update
-
-- [ ] Cross-check 80 overdue evidence records against Top 10 posts
-- [ ] Update evidence backing salary floors, visa fees, living-cost thresholds
-- [ ] Verify primary-source figures for Top 10 posts
-
-### Top 10 Post Refresh
-
-Target posts:
-- Mauritius all-visas nomad
-- Canada PNP tech streams
-- Japan visa from Nigeria
-- Europe work visas for Africans
-- Middle East work visas for Africans
-- Mauritius visa from Nigeria
-- Ireland critical skills software engineers
-- Ireland nursing/NMBI
-- Germany Chancenkarte
-- Fake travel-agent guidance
-
-**Tasks per post:**
-- [ ] Verify fees, thresholds, salary floors against official sources
-- [ ] Update page title, H1, meta description to reflect 2027 accuracy
-- [ ] Update `lastFactChecked` date
-- [ ] Add "What Changed / 2027 Status" box at top
-
-**Rules:**
-- Preserve existing URLs (no slug changes without explicit 301s)
-- Only update figures verified by primary source
-- Flag unverified claims as "research required"
-
-**Acceptance:** Top 10 posts have verified 2027 figures and current lastFactChecked dates.
-
----
-
-### Comparison Posts
-
-- [ ] Draft: Canada PNP Tech vs. Express Entry in 2027
-- [ ] Draft: Nursing abroad - Canada PNP vs. Ireland NMBI vs. Germany care work
-- [ ] Cross-link from parent posts
-
-**Acceptance:** 2 comparison posts published and cross-linked.
-
----
-
-## Phase 6: Distribution
-
-### Social Media
-
-- [ ] Publish LinkedIn summaries (4 posts):
-  - Canada PNP Tech
-  - Ireland Critical Skills
-  - Ireland NMBI Nursing
-  - Mauritius nomad
-- [ ] Establish LinkedIn posting cadence (1–2/week)
-
-### Messaging Platforms
-
-- [ ] Prepare 2+ shareable country/checklist assets for WhatsApp/Telegram
-- [ ] Convert fake-agent guide to shareable format
-- [ ] Confirm messaging traffic measurable in analytics (may appear as direct)
-
-**Acceptance:** Social/messaging referral traffic visible in analytics.
-
----
-
-### Recurring Review
-
-- [ ] Schedule 30-day GSC striking-distance query review (recurring calendar event)
-- [ ] Add Top 15 pages tracking sheet
-- [ ] Monthly content refresh audit
-
----
-
-## Sitemap Fix
-
-**Owner action** (see [OWNER_BACKLOG.md](OWNER_BACKLOG.md)):
-- [ ] Remove `/public/sitemap.xml` from Google Search Console
-- [ ] Submit `https://mypathway2global.org.uk/sitemap.xml`
-- [ ] Request re-fetch
-- [ ] Confirm general HTTP error clears and discovered URLs reported
-
----
-
-## Acceptance Criteria (Overall)
-
-Traffic growth work is complete when:
-- [x] JS analytics tracking real human traffic (Sabilytics deployed)
-- [ ] Search and analytics baselines recorded
-- [ ] Zero URL cannibalization/broken links
-- [x] Top 15/hub pages funnel readers to spokes and tools (links added)
-- [ ] Top 10 posts have verified 2027 figures and current lastFactChecked dates
-- [ ] All deliverables meet 2027-01-04 target OR explicitly rebaselined
-
----
-
-## Strategy Resources
-
-Detailed traffic growth walkthrough preserved in archived ACTIVE_SPRINT.md (2026-12-21 version) includes:
-- Step-by-step implementation guidance
-- Verification matrix (30/60/90-day metrics)
-- Phase-by-phase acceptance criteria
-- Link to that content if needed for reference
+Traffic growth is not complete until:
+- [ ] G-01 baseline and G-02 crawler policy are evidenced.
+- [ ] G-03 is complete or comparison angle explicitly deferred.
+- [x] G-04 hub-to-spoke links are complete.
+- [ ] G-05 mobile and event verification pass.
+- [ ] G-06 top content is fact-checked and refreshed.
+- [ ] G-07 comparisons are published or explicitly deferred.
+- [ ] G-08 distribution loop is operating and measurable.
+- [ ] G-09 recurring review is scheduled.
+- [ ] G-10 Search Console reports the correct sitemap and discovered URLs.
+- [ ] G-11 ad placements pass consent and rendering checks.
