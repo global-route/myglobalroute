@@ -231,8 +231,17 @@
     if (!['unknown', 'denied', 'granted', 'withdrawn'].includes(state)) {
       throw new Error('Invalid advertising consent state');
     }
+    const previousState = advertisingConsentState;
     advertisingConsentState = state;
     if (provider && typeof provider.setAdvertisingConsent === 'function') provider.setAdvertisingConsent(state);
+    
+    // Dispatch custom event when consent is granted
+    if (state === 'granted' && previousState !== 'granted' && typeof window !== 'undefined') {
+      window.dispatchEvent(new CustomEvent('gr:consent:advertising:granted', { 
+        detail: { previousState, newState: state } 
+      }));
+    }
+    
     return advertisingConsentState;
   }
 

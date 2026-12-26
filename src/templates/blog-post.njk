@@ -279,6 +279,46 @@
   <script src="/js/search-modal.js" defer></script>
   <script src="/js/interaction-loader.js" defer data-src="/js/related-content.js"></script>
   <script>
+    // CTA click tracking
+    (function() {
+      function trackCTA(ctaType, targetUrl) {
+        if (window.GlobalRoute?.Analytics?.track) {
+          window.GlobalRoute.Analytics.track('partner_clicked', {
+            page_type: 'blog',
+            placement_id: 'article_inline_cta',
+            partner_id: ctaType === 'calculator' ? 'budget_calculator' : 'visa_wizard',
+            category: '{{ category }}' || 'unknown'
+          });
+        }
+      }
+
+      function wireCTAs() {
+        // Budget Calculator CTAs
+        document.querySelectorAll('a[href="/pages/calculator.html"]').forEach(function(link) {
+          if (link.closest('.route-cta')) {
+            link.addEventListener('click', function() {
+              trackCTA('calculator', link.href);
+            });
+          }
+        });
+
+        // Visa Wizard CTAs
+        document.querySelectorAll('a[href="/pages/visa-wizard.html"]').forEach(function(link) {
+          if (link.closest('.route-cta')) {
+            link.addEventListener('click', function() {
+              trackCTA('wizard', link.href);
+            });
+          }
+        });
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', wireCTAs);
+      } else {
+        wireCTAs();
+      }
+    })();
+
     // Reading progress bar
     var prog = document.getElementById('reading-progress');
     var art = document.getElementById('article-content');
