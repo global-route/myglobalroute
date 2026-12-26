@@ -221,6 +221,82 @@ None of the 5 topics below repeat your 10-point checklist:
 
 
 
+Yes—there are distinct, non-overlapping angles and real 2025–2026 trends around **Rwanda banking** that can earn impressions without cloning your existing guide (how-to-open-bank-account-rwanda-2026/).
+### Related Angles & Trends (No Overlap)
+ * **Non-resident & diaspora onboarding vs. resident accounts:** Your existing guide leans on resident/work-permit onboarding, whereas banks actually publish distinct tracks—such as Bank of Kigali’s Diaspora Banking (mobile app self-onboarding, notarized embassy ID, multi-currency FX) and Equity Bank Rwanda’s Diaspora Personal Account.
+ * **Proof-of-address & MoMo friction:** Practical execution posts on IremboGov residence certificates (RWF 1,500) and pairing a local SIM/MoMo with banks like BK, I&M, Ecobank, or BPR.
+ * **Fintech licence passporting & KIFC:** Coverage of Rwanda’s 2025–2026 cross-border licensing push (including the Ghana MOU and March 2026 Kenya–Rwanda Kigali Declaration) and the Rwanda FinTech Centre / KIFC ecosystem.
+ * **FX & cross-border rail comparisons:** RWF vs. USD/EUR/GBP accounts, SWIFT fees, and PAPSS/correspondent routing trade-offs.
+# Task Doc: Impressions, Clicks & GSC Fixes (Lean Execution)
+**Scope:** how-to-open-bank-account-rwanda-2026/ + GSC export anomalies (Dec 20–24, 2026).
+**Constraint:** No new architecture, no duplicate posts—only high-leverage edits.
+### 1. Rwanda Post: Fix CTR First, Expand Second
+ * [ ] **Rewrite <title> and meta description** to match open a bank account online in rwanda and clarify *resident vs. non-resident/diaspora* (currently 55 imp, pos 8.55, 0 clicks).
+ * [ ] **Add a 5-row bank/onboarding matrix** (BK, Equity, I&M, Ecobank, BPR: resident vs. diaspora/non-resident, FX support, in-person/app notes).
+ * [ ] **Publish at most 1–2 distinct spokes** (only if absent from your 205-article set): *Rwanda Diaspora & Non-Resident Banking* and *Fintech Passporting (Kigali Declaration / KIFC)*.
+### 2. Fix the Issues Seen in the Imported GSC Files
+ * [ ] **Page-1 zero-click snippet sprint (CTR lift):** Rewrite titles/descriptions on your other high-impression Page-1 URLs (kafala-reform-tracker-2026/, passport-tiers-explained-2026/, oman-trades-work-visa-mechanic-electrician-2026/, canada-express-entry-2026/, qatar-visa-from-nigeria-2026/).
+ * [ ] **UK Skilled Worker ranking lift:** Expand /pathways/uk/skilled-worker-visa/ with exact salary-threshold and going-rate tables (75 imp, pos 60.15; mirrors your top Queries.csv demand).
+ * [ ] **Desktop & international indexing check:** Audit why UK (155 imp, pos 42.14) and Desktop (238 imp, pos 32.13) sit far below Mobile (pos 8.07)—check canonicals, internal links, and rendering.
+ * [ ] **De-duplicate & reconcile exports:** Separate Cloudflare bot-heavy paths from GSC queries before drafting; keep canada-francophone-immigration-caregivers-2026/ as a single update target, and verify whether japanese-language-nigerians-2026/ and japanese-language-engineer-visa-2026/ should merge or stay split.
+ * [ ] **AdSense hygiene check:** Confirm the Rwanda guide and other Page-1 posts have named authorship (Research Analyst), official links, and no thin stubs indexed alongside them.
+
+Got it—straight answer and an execution draft, no bloat.
+### What “Low Value Content” Means & the Fix
+Google isn’t rejecting just your homepage; it reviews the **entire site** and flags the overall ratio of deep, original articles versus thin, short, overlapping, or form/directory-only pages. Technical tweaks alone (schema, cookie banners, extra policies) won't clear it.
+**The fix in 3 moves:**
+ 1. **Cut or noindex weak/form pages** (Find MyPathway, Visa Wizard, Calculator, tag/archive pages, and those 10 research-required stubs) so Google grades your strongest guides, not form fields or stubs.
+ 2. **Add real editorial substance to the homepage** (readable summaries, policy highlights, and cut the 9 third-party YouTube iframes down to 3 click-to-load thumbnails or remove them).
+ 3. **Put a real name on the work** (your name + **Research Analyst** is completely fine and much stronger than an anonymous label).
+*(All steps below follow best-practice audit workflows: merge overlapping posts with 301 redirects, delete/noindex thin pages under ~300 words, wait 2–4 weeks for recrawling, and do not remove and re-add your site in AdSense.)*
+### Copy-Ready Execution Draft
+# MyPathway2Global — Low Value Content Fix Plan
+## 1. Homepage Cleanup (Do First)
+ * [ ] Reduce the 9 live YouTube iframes to 3 click-to-load thumbnails (or remove the grid).
+ * [ ] Replace the ~30-dot Featured Intelligence carousel with a 3-card grid of your best guides.
+ * [ ] Remove the duplicate Italy DSU title inside/below the banner.
+ * [ ] Move the overlapping "Privacy settings" button to the footer.
+ * [ ] Add 1 concise, readable "Latest Policy Updates (2026–2027)" text block with dates, summaries, and official source links.
+ * [ ] Reconcile stats wording (65 verified pathways, 10 under review).
+## 2. Site-Wide Content Audit (Use Google Sheets + Sitemap/GSC)
+Export every URL from /sitemap.xml and Google Search Console (Indexing > Pages).
+Check especially anything marked "Crawled – currently not indexed".
+Columns: URL | Words | Overlapping? | Has Official Sources & Table? | Decision
+Apply ONE rule per URL:
+ * [ ] DELETE: Placeholder posts, empty stubs, under ~300 words with no unique value.
+ * [ ] MERGE + 301 REDIRECT: Overlapping posts targeting the same country/intent (keep the stronger URL).
+ * [ ] NOINDEX (Keep live for users):
+   * /pages/find-mypathway
+   * /pages/visa-wizard
+   * /pages/calculator
+   * Any research-required pathway stubs
+   * Thin tag, date, and author archive pages
+ * [ ] IMPROVE (Top 10–20 money/traffic pages):
+   * Answer the core question in the first 2 sentences.
+   * Add 1 clean comparison table or checklist.
+   * Add a short, real FAQ (3–5 questions applicants actually ask).
+   * Cut generic filler intros and repetitive conclusions.
+   * Confirm every claim links directly to an official government/university portal.
+## 3. Authorship & Trust Pages (Replace Anonymous Branding)
+Add an author box to every published guide:
+> **Written & Verified by [Your Full Name]** — Founder & Research Analyst, MyPathway2Global.
+> Researches and audits official immigration portals, scholarship rules, and fee thresholds for African students and professionals.
+> Read our Methodology → | Report an Outdated Rule →
+> 
+Confirm these 3 trust pages are linked in the footer and complete:
+ * [ ] **About:** Who runs the site (your name + Research Analyst role), why it exists, and how policies are verified.
+ * [ ] **Contact:** Working form or real email address.
+ * [ ] **Privacy Policy:** Explicitly mentions Google AdSense / third-party cookies and ads.
+## 4. Before Reapplying to AdSense
+ * [ ] Verify ads.txt is live at the root domain and your AdSense code snippet stays active.
+ * [ ] Resubmit /sitemap.xml in Google Search Console.
+ * [ ] Run URL Inspection on your 10 most improved guides to trigger recrawling.
+ * [ ] Wait **2–4 weeks** so Google indexes the updated ratio of strong pages to weak ones.
+ * [ ] Request review in AdSense (do NOT remove and re-add the site).
+Let me know if you want a tighter version of your **About / Methodology** blurb using your name and Research Analyst title.
+
+
+
 
 
 
