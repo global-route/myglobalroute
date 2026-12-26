@@ -1,3 +1,10 @@
+> **Historical snapshot — not the active sprint tracker.**  
+> Current release status is in [docs/current/SPRINT.md](../current/SPRINT.md).  
+> Current cross-phase tasks are in [PRODUCT_TRUST_TASKS.md](PRODUCT_TRUST_TASKS.md); traffic tasks in [../current/GROWTH_BACKLOG.md](../current/GROWTH_BACKLOG.md); owner actions in [../current/OWNER_BACKLOG.md](../current/OWNER_BACKLOG.md).  
+> This file is retained as historical planning context. Its old task lists and dates must not be used to infer current status.  
+>  
+> ---
+
 # Active Sprint
 
 ## Adsterra setup
@@ -54,7 +61,7 @@ Blog metadata reconciled and content cleaned: 183 Markdown articles and 183 `src
 
 - Live-verify Adsterra native/SocialBar placements after advertising consent grant.
 - Live-verify CTA mobile layout (44-48px touch targets) and named analytics event delivery.
-- Complete owner-dependent partner, eligibility, evidence, source-review, accessibility, legal, newsletter, and Search Console actions in [Owner Actions](../OWNER_ACTIONS.md).
+- Complete owner-dependent partner, eligibility, evidence, source-review, accessibility, legal, newsletter, and Search Console actions in [Owner Actions](../current/OWNER_BACKLOG.md).
 - See [COUNTRY_COVERAGE_PHASES.md](COUNTRY_COVERAGE_PHASES.md) for open agent corridor work.
 
 ## Recently completed

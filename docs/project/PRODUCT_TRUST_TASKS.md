@@ -1,0 +1,212 @@
+# MyPathway2Global — Unified Phase Execution Register
+
+**Status:** Active programme; release is currently blocked by the required Quality Gate.
+**Last reconciled:** 2026-12-25
+**Code baseline:** `040b23bb7e71a5bcad3082eb7ddf2f1049f5a74f` (application/data baseline before this documentation-only reconciliation).
+**Implementation plan:** [PRODUCT_TRUST_IMPLEMENTATION_PLAN.md](PRODUCT_TRUST_IMPLEMENTATION_PLAN.md)
+**Sprint / deployment record:** [current SPRINT.md](../current/SPRINT.md)
+**Owner actions:** [current OWNER_BACKLOG.md](../current/OWNER_BACKLOG.md)
+**Traffic and acquisition:** [current GROWTH_BACKLOG.md](../current/GROWTH_BACKLOG.md)
+**Corridor detail:** [COUNTRY_COVERAGE_PHASES.md](COUNTRY_COVERAGE_PHASES.md)
+
+---
+
+## 1. How this register works
+
+This is the single cross-phase execution map. It reconciles engineering, product-trust, content, monetization, accessibility, release and operational dependencies.
+
+- **This register owns:** phase order, engineering/product task IDs, dependencies, phase status and exit gates.
+- **ENGINEERING_BACKLOG.md** is now a pointer for technical execution; it must not maintain a second copy of tasks already listed here.
+- **GROWTH_BACKLOG.md** remains the detailed checklist for GSC, crawler analysis, SEO distribution and traffic operations. It uses G-IDs and is linked here, not duplicated.
+- **OWNER_BACKLOG.md** remains the only checklist for human, account, legal, provider and partner actions. It uses OA-IDs and is linked here, not self-certified by engineering.
+- A task is **DONE** only when its acceptance criteria and evidence are recorded. A commit title, passing lint, successful deploy, or generated report alone is not completion proof.
+- Use statuses: `PENDING`, `IN_PROGRESS`, `BLOCKED`, `DONE`, `DEFERRED`.
+- Keep unknown immigration, cost, eligibility, evidence and partner states unknown until supported. Do not turn missing data into zero, eligible, verified or approved.
+- After each delivery, update this register, the relevant supporting checklist, [SPRINT.md](../current/SPRINT.md), and the generated changelog source where applicable.
+
+## 2. Reconciliation snapshot
+
+Recent main history (2026-12-19 through 2026-12-25) shows:
+- Homepage transformation, video facades, featured-guide grid, hero metrics and navigation changes were committed and recorded as deployed on 2026-12-22.
+- Blog cleanup removed 20 redundant posts; the sprint records 183 Markdown posts matching 183 metadata entries.
+- Sabilytics page-view requests were browser-verified; the central custom-event contract and consent/payload tests exist, but named conversion-event delivery remains open.
+- Adsterra adapter source is deployed; native/SocialBar consent and rendering verification remains open.
+- Sitemap source serves at `/sitemap.xml`; Search Console still needs the owner-side correction from `/public/sitemap.xml`.
+- December 25 documentation pushes created and cross-linked this programme; they did not implement application changes.
+
+**Latest Actions evidence:** on `040b23bb`, Deploy, Browser Smoke and Lint succeeded; Quality Gate failed at **Validate migration data**. Subsequent Quality Gate steps (manifest, readiness, unit tests, build, generated-artifact and SEO/accessibility checks) were skipped. Deploy succeeding independently of that failed gate is a release-control defect, not a green release.
+
+**Branch review:** four legacy task branches (`task/phase-d-sprint-d-portugal-d7`, `task/phase-e-sprint-e-6-posts`, `task/phase-f-eu-passport-pathways`, `task/remaining-critical`) have no commits ahead of main and are 744–819 commits behind; there are no open pull requests. Treat them as stale references, not active execution, unless new work is explicitly recovered.
+
+## 3. Phase board
+
+| Phase | Scope | Status | Dependency / exit gate |
+|---|---|---|---|
+| PT-0 | Baseline, validation, deployment integrity and docs | **IN_PROGRESS / BLOCKED** | Root cause of migration-data failure; deployment must be gated |
+| PT-1 | Evidence lifecycle and claim-level trust | **PENDING** | Schema/logic changes plus human source-review outcomes |
+| PT-2 | Finder, route engine and Wizard semantics | **PENDING** | Shared applicant contract and negative-state tests |
+| PT-3 | Country directory, FX and financial readiness | **PENDING** | Shared currency/cost model; unknowns fail closed |
+| PT-4 | Work Abroad Agent, vacancies and partners | **BLOCKED by owner gates** | Partner due diligence and evidence before corridor activation |
+| PT-5 | SEO, content integrity and acquisition dependencies | **IN_PROGRESS** | Canonical count validation, events and GSC/traffic tasks |
+| PT-6 | Privacy, consent, accessibility and UX | **IN_PROGRESS** | Runtime/policy alignment, mobile and owner accessibility review |
+| PT-7 | Browser journeys, release verification and handoff | **BLOCKED by PT-0.3** | Required checks must pass before production deployment |
+
+---
+
+## 4. PT-0 — Baseline, validation and release integrity
+
+**Status: IN_PROGRESS; release gate BLOCKED.** Attention: `.github/workflows/`, `package.json`, validators, data registries and active documentation.
+
+- [x] **PT-0.1a — Refresh repository baseline.** Re-read current main SHA, recent commits, open PRs, branches and Actions on 2026-12-25. Evidence: baseline `040b23bb`; no open PRs; four stale branches have zero commits ahead.
+- [ ] **PT-0.1b — Confirm production SHA.** Match successful deployment run and live asset/version evidence to the exact deployed commit. Do not infer the production SHA from a successful workflow alone.
+- [ ] **PT-0.2 — Reproduce and fix migration-data validation failure.** Latest Quality Gate run `51831682019` failed at “Validate migration data”; identify the exact record/schema/migration, preserve a failing fixture, fix root cause and add regression coverage. Do not weaken the validator.
+- [ ] **PT-0.3 — Enforce deployment dependency.** Make production Deploy depend on required Quality Gate success. Prove a deliberately failed required check prevents deployment. Current evidence: Deploy succeeded while Quality Gate failed on `040b23bb`.
+- [ ] **PT-0.4 — Reproducible dependencies.** Add the appropriate reviewed npm lockfile, use `npm ci` in CI, and document supported Node/npm versions.
+- [ ] **PT-0.5 — Real browser E2E.** Separate static build/SEO verification from browser-driven journeys. Existing `npm run test:e2e` was previously identified as static checks; verify what Browser Smoke actually exercises before claiming journey coverage.
+- [ ] **PT-0.6 — Canonical content counts (PARTIAL).** Subtask: [x] 20 redundant posts removed and sprint records 183 Markdown = 183 metadata entries. Remaining: [ ] verify generated collection, homepage/blog badges, related content and sitemap all consume the same published collection; [ ] remove hard-coded count drift and add validator.
+- [ ] **PT-0.7 — Documentation integrity.** Fix stale links and duplicate sprint/backlog claims. The index currently referenced missing monetization files; the former active-sprint and country-coverage docs also referenced a missing `docs/OWNER_ACTIONS.md`.
+
+**Exit:** reproducible clean install/build; migration regression fixed; deploy blocked by failed required checks; counts/docs agree.
+
+---
+
+## 5. PT-1 — Evidence lifecycle and claim-level trust
+
+**Status: PENDING; human review dependencies remain open.** Attention: `src/data/evidence/`, pathway requirements, route engine and evidence standards.
+
+- [ ] **PT-1.1 — Separate dates:** legal `effectiveDate`, source `retrievedAt`, human `verifiedAt`, and `reviewAfter`.
+- [ ] **PT-1.2 — Migrate evidence records safely:** preserve history; unknown dates stay unknown; migration is reversible and validated.
+- [ ] **PT-1.3 — Correct freshness logic:** legal effective date must not act as the evidence freshness clock.
+- [ ] **PT-1.4 — Unify trust badges:** Finder, country, pathway and article labels derive from claim-level evidence status.
+- [ ] **PT-1.5 — Validate provenance and scope:** authority, URL, jurisdiction, nationality, route and claim scope.
+- [ ] **PT-1.6 — Prioritise critical reviews:** passport eligibility, work rights, funds, qualifications, fees and partner claims.
+- [ ] **PT-1.7 — Preserve audit history:** retain superseded claims, source changes, reviewer and date.
+
+**Owner dependencies:** OA-04 (80 overdue evidence records) and OA-05 (35 country-source reviews). Phase cannot be declared complete while material claims await human review.
+
+---
+
+## 6. PT-2 — Finder, route engine and Visa Wizard
+
+**Status: PENDING.** Attention: `src/js/route-engine.js`, `find-mypathway.js`, `wizard-engine.js`, templates and tests.
+
+- [ ] **PT-2.1 — One applicant-profile contract** shared by Finder and Wizard.
+- [ ] **PT-2.2 — Profile continuity** across steps and result rendering; verify passport, destination, purpose, status, budget and family inputs.
+- [ ] **PT-2.3 — Unknown nationality fails closed**; never produce eligible-looking output.
+- [ ] **PT-2.4 — Qualification matching** considers level, subject/occupation, awarding jurisdiction and recognition.
+- [ ] **PT-2.5 — Comparable financial checks** use same currency, period and gross/net basis; stale FX returns unknown.
+- [ ] **PT-2.6 — Separate suitability from eligibility** with passed, failed, unknown and not-applicable explanations.
+- [ ] **PT-2.7 — Nomad-purpose matching** requires explicitly tagged/evidenced remote-work routes; no ordinary-work fallback.
+- [ ] **PT-2.8 — Align route promises with registry**; do not imply visitor/business coverage without supported route records.
+
+**Exit:** shared profile, explainable results and browser-tested negative states.
+
+---
+
+## 7. PT-3 — Country Directory, currency and financial readiness
+
+**Status: PENDING.** Attention: `countries.json`, pathway costs, `calculator.js` and country/calculator templates.
+
+- [ ] **PT-3.1 — Shared currency service** with source, timestamp, base currency and maximum age.
+- [ ] **PT-3.2 — Separate proof-of-funds from expenditure.**
+- [ ] **PT-3.3 — Cost categories and provenance** for fees, tuition, housing, living, insurance, travel, documents and contingency.
+- [ ] **PT-3.4 — Remove null-to-zero and unsupported affordability ranking.**
+- [ ] **PT-3.5 — Position Calculator honestly** as savings/financial-readiness planning until comparable country costs exist.
+- [ ] **PT-3.6 — Country evidence coverage** exposes route requirements, official sources, freshness and research gaps.
+
+**Exit:** no missing/stale values can create false affordability or misleading “cheapest” results.
+
+---
+
+## 8. PT-4 — Work Abroad Agent, vacancy signals and partner integrity
+
+**Status: BLOCKED for corridor expansion by owner gates.** Attention: `occupation-demand.json`, `agents.json`, `work-abroad-agent.js` and partner framework.
+
+- [ ] **PT-4.1 — Distinguish labour demand from vacancies.** Demand/shortage records are market signals, not open jobs.
+- [ ] **PT-4.2 — Verified vacancy contract.** Require employer, live job URL, dates, location, sponsorship evidence and verification date.
+- [ ] **PT-4.3 — Separate verification dimensions:** employer, vacancy, sponsorship, agent and applicant eligibility.
+- [ ] **PT-4.4 — Corridor implementation only after vetting.** Nested corridor IDs remain in [COUNTRY_COVERAGE_PHASES.md](COUNTRY_COVERAGE_PHASES.md); current candidate routes: NG→AU, IE, AE, QA, SA, OM, SG and GB expansion beyond healthcare. Existing verified routes recorded in sprint: NG→DE, NG→CA, NG→GB healthcare. Recheck before displaying.
+- [ ] **PT-4.5 — Partner approval gate.** Registration, references, required licences, scope, signed terms, claims policy and expiry.
+- [ ] **PT-4.6 — Consent-safe lead routing.** Test disclosure, approved recipient, purpose, retention, duplicates, delivery and failure behavior.
+
+**Owner dependency:** OA-02. No partner activation or lead routing before approval and legal review OA-07.
+
+---
+
+## 9. PT-5 — SEO, content integrity and conversion measurement
+
+**Status: IN_PROGRESS.** Traffic acquisition detail remains in [GROWTH_BACKLOG.md](../current/GROWTH_BACKLOG.md).
+
+- [ ] **PT-5.1 — Published-post parity (PARTIAL).** [x] Markdown/metadata cleanup is recorded at 183/183. [ ] Verify published status and generated URL parity at build time.
+- [ ] **PT-5.2 — Canonical generated counts (PARTIAL).** [ ] Homepage, blog badge, related links and sitemap must use one canonical published collection; remove hard-coded counts.
+- [ ] **PT-5.3 — Indexable page quality.** Canonical, title, description, H1, visible content, official-source context, structured data, internal links and mobile output.
+- [ ] **PT-5.4 — Crawlability and sitemap (PARTIAL).** [x] `/sitemap.xml` and `/robots.txt` were recorded as live HTTP 200; [x] **Sitemap content reconciled (2026-12-25):** 5 missing Dec-19 professional URLs added, metadata populated. See `TRAFFIC_GROWTH_FIXES_2026-12-25.md` and G-10; [ ] owner removes wrong GSC `/public/sitemap.xml` submission and submits correct root sitemap (OA-08); [ ] verify canonical/indexable URL parity.
+- [ ] **PT-5.5 — Consent-safe conversion events (PARTIAL).** [x] Central event contract, allowlist and consent/payload tests exist. [x] **CTA click tracking wired (2026-12-25):** Budget Calculator and Visa Wizard CTAs now fire `partner_clicked` events. See `TRAFFIC_GROWTH_FIXES_2026-12-25.md` and G-05; [ ] Wire Finder/official-source click events; [ ] verify event delivery in the configured dashboard after consent and non-delivery before/after withdrawal. Do not transmit profile values.
+- [ ] **PT-5.6 — Refresh high-traffic migration claims** only after official-source checks; preserve existing URL slugs and record source/check/review dates.
+- [x] **PT-5.7 — Keep traffic operations in the Growth Backlog.** No duplicate GSC, bot analysis, distribution or recurring traffic checklist here.
+
+**Nested traffic checklist:** G-01 through G-11 in [GROWTH_BACKLOG.md](../current/GROWTH_BACKLOG.md).
+
+---
+
+## 10. PT-6 — Privacy, consent, accessibility, UX and monetization controls
+
+**Status: IN_PROGRESS.** Attention: privacy policy, storage, consent, analytics, advertising adapters and shared templates.
+
+- [ ] **PT-6.1 — Inventory browser persistence:** key, fields, purpose, expiry and reset behavior.
+- [ ] **PT-6.2 — Minimise stored profile data:** retention, clear/reset action and resilient storage failure.
+- [ ] **PT-6.3 — Align privacy policy and runtime (PARTIAL).** Current measurement contract documents Sabilytics page views as always-on before the consent UI, while custom events are consent-gated. [ ] Legal/privacy review and [ ] policy/runtime alignment remain required; do not describe the whole analytics stack as consent-gated.
+- [x] **PT-6.4 — Analytics payload allowlist and sensitive-field rejection tests** are implemented in the central contract. Re-test when new event dimensions are added.
+- [ ] **PT-6.5 — Consent lifecycle and provider verification (PARTIAL).** [x] Sabilytics page-view requests and CSP were browser-verified on 2026-12-22. [x] **Consent event dispatch (2026-12-25):** `gr:consent:advertising:granted` event now fires when consent transitions to granted. See `TRAFFIC_GROWTH_FIXES_2026-12-25.md` and G-11; [ ] Verify grant, denial, withdrawal, blocked storage and return visits for custom events and ad providers; [ ] AdSense and Monetag provider/account configuration must be verified; [ ] Adsterra native/SocialBar must be checked in fresh/incognito and consent-granted sessions; Smartlink stays manual.
+- [ ] **PT-6.6 — Accessibility and mobile review.** Owner supplies production axe findings (OA-06); engineering fixes keyboard, labels, errors, focus, contrast, landmarks, language, titles and touch targets. Mobile CTA verification is a subtask of this phase.
+- [ ] **PT-6.7 — Shared UI consistency (PARTIAL).** [x] Homepage transformation and mobile-performance improvements are recorded deployed in commits `fb3d6e7`–`161aa71`. [ ] Run shared nav/footer/template regression across all page types.
+
+**Owner dependencies:** OA-06 accessibility findings; OA-07 legal review; OA-09 monetization account/policy confirmation.
+
+---
+
+## 11. PT-7 — Browser verification, release and operational handoff
+
+**Status: BLOCKED by PT-0.3.**
+
+- [ ] **PT-7.1 — Real browser critical journeys:** Finder, Wizard, Calculator, Directory and Work Abroad Agent; assert visible outcomes and no-match states.
+- [ ] **PT-7.2 — Negative-state coverage:** stale evidence, unknown nationality, qualification mismatch, stale FX, consent denied, storage blocked and lead API failure.
+- [ ] **PT-7.3 — Release ordering:** required quality/data/unit/build/SEO checks must pass before deployment; production smoke follows deployment. Latest evidence shows this is not currently enforced.
+- [ ] **PT-7.4 — Rollback criteria:** broken route results, unsupported public claims, consent regression, corrupted data and critical page failures.
+- [ ] **PT-7.5 — Recurring operations:** evidence freshness, source review, broken links, SEO and production smoke with owner/escalation.
+- [ ] **PT-7.6 — Evidence-based handoff:** update phase/task status, sprint, owner/growth dependencies and changelog after each accepted batch.
+
+---
+
+## 12. Owner-action map
+
+Owner work is tracked only in [OWNER_BACKLOG.md](../current/OWNER_BACKLOG.md). The IDs below are phase gates, not engineering subtasks:
+
+| Owner ID | Required action | Blocks / supports |
+|---|---|---|
+| OA-01 | Production newsletter consent-true signup verification | PT-6 / lead operations |
+| OA-02 | Partner due diligence and approval | PT-4.4–PT-4.6 |
+| OA-03 | Official Nigerian passport eligibility confirmation for AU 462 and Ireland WHA | PT-1.6 / PT-2 / PT-4 content |
+| OA-04 | Human review of 80 overdue evidence records | PT-1.6 |
+| OA-05 | Human sign-off of 35 country-source reviews | PT-1.5–PT-1.7 |
+| OA-06 | Production accessibility audit and findings | PT-6.6 |
+| OA-07 | Solicitor review of privacy, disclaimer, terms and partner framework | PT-4.5, PT-6.3, PT-6.5 |
+| OA-08 | Correct Search Console sitemap submission and verify discovery | PT-5.4 / G-10 |
+| OA-09 | Confirm AdSense policy status and advertising-provider account/record ownership | PT-6.5 |
+
+## 13. Cross-phase sequencing and release gates
+
+1. **PT-0 first:** reproduce the failing data validation and fix deployment ordering. Other implementation can be planned, but no release is accepted while required checks fail.
+2. **PT-1 before trust claims:** evidence semantics and owner source reviews precede any new Verified/eligible claims.
+3. **PT-2 and PT-3:** route/profile and financial semantics can proceed after baseline validators are stable; both require negative-state tests.
+4. **PT-4:** vacancy/agent code may be hardened, but corridor publication and lead activation wait for OA-02 and OA-07.
+5. **PT-5 and G tasks:** preserve URLs and evidence; GSC/account actions remain owner-operated.
+6. **PT-6:** consent/privacy and accessibility gates apply across every phase, not only at the end.
+7. **PT-7:** final browser, release and production evidence closes the programme.
+
+A phase may be partially complete while its exit gate remains open. Do not roll a partial checkbox into phase completion.
+
+## 14. Definition of done
+
+A task is complete only when the repository change, tests, workflow run, and production verification required by that task are linked. Owner actions require the owner's evidence; traffic tasks require dashboard/export or live URL evidence. A passing deployment does not override a failed Quality Gate.
+
