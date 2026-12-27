@@ -31,6 +31,7 @@
     "evidence:freshness": "node scripts/report-evidence-freshness.js",
     "data:country-manifest": "node scripts/generate-country-source-manifest.js --check",
     "data:country-manifest:write": "node scripts/generate-country-source-manifest.js --write",
+    "sitemap:check": "node scripts/validate-sitemap-parity.js",
     "changelog:generate": "node scripts/generate-changelog.js",
     "changelog:check": "node scripts/validate-changelog-data.js"
   },
