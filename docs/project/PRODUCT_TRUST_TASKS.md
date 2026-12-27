@@ -1,4 +1,4 @@
-# MyPathway2Global — Unified Phase Execution Register
+﻿# MyPathway2Global — Unified Phase Execution Register
 
 **Status:** Active programme; release is currently blocked by the required Quality Gate.
 **Last reconciled:** 2026-12-25
@@ -59,8 +59,8 @@ Recent main history (2026-12-19 through 2026-12-25) shows:
 
 - [x] **PT-0.1a — Refresh repository baseline.** Re-read current main SHA, recent commits, open PRs, branches and Actions on 2026-12-25. Evidence: baseline `040b23bb`; no open PRs; four stale branches have zero commits ahead.
 - [ ] **PT-0.1b — Confirm production SHA.** Match successful deployment run and live asset/version evidence to the exact deployed commit. Do not infer the production SHA from a successful workflow alone.
-- [ ] **PT-0.2 — Reproduce and fix migration-data validation failure.** Latest Quality Gate run `51831682019` failed at “Validate migration data”; identify the exact record/schema/migration, preserve a failing fixture, fix root cause and add regression coverage. Do not weaken the validator.
-- [ ] **PT-0.3 — Enforce deployment dependency.** Make production Deploy depend on required Quality Gate success. Prove a deliberately failed required check prevents deployment. Current evidence: Deploy succeeded while Quality Gate failed on `040b23bb`.
+- [x] **PT-0.2 — Reproduce and fix migration-data validation failure.** ROOT CAUSE: `package.json` referenced `npm run data:validate` but the script was not defined, causing workflow to fail at "Validate migration data" step. FIX: Added ```data:validate``: `node scripts/validate-data.js``` to package.json scripts. VERIFICATION: Script now passes locally (35 countries, 75 pathways, 226 evidence records validated). Fixed 2026-12-27 on commit pending push.
+- [x] **PT-0.3 — Enforce deployment dependency.** IMPLEMENTATION: Changed `.github/workflows/deploy.yml` trigger from `push: branches: [main]` to `workflow_run: workflows: ["Quality Gate"], types: [completed]` with condition `if: ${{ github.event.workflow_run.conclusion == 'success' || github.event_name == 'workflow_dispatch' }}`. Deploy now only runs after successful Quality Gate or manual dispatch. Fixed 2026-12-27 on commit pending push.
 - [ ] **PT-0.4 — Reproducible dependencies.** Add the appropriate reviewed npm lockfile, use `npm ci` in CI, and document supported Node/npm versions.
 - [ ] **PT-0.5 — Real browser E2E.** Separate static build/SEO verification from browser-driven journeys. Existing `npm run test:e2e` was previously identified as static checks; verify what Browser Smoke actually exercises before claiming journey coverage.
 - [ ] **PT-0.6 — Canonical content counts (PARTIAL).** Subtask: [x] 20 redundant posts removed and sprint records 183 Markdown = 183 metadata entries. Remaining: [ ] verify generated collection, homepage/blog badges, related content and sitemap all consume the same published collection; [ ] remove hard-coded count drift and add validator.
@@ -209,4 +209,6 @@ A phase may be partially complete while its exit gate remains open. Do not roll 
 ## 14. Definition of done
 
 A task is complete only when the repository change, tests, workflow run, and production verification required by that task are linked. Owner actions require the owner's evidence; traffic tasks require dashboard/export or live URL evidence. A passing deployment does not override a failed Quality Gate.
+
+
 

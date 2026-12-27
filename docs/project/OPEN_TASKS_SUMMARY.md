@@ -1,4 +1,4 @@
-# Open Tasks Summary — 2026-12-26
+﻿# Open Tasks Summary — 2026-12-26
 
 **Last updated:** 2026-12-26 after sync with remote  
 **Task registers:** `docs/current/GROWTH_BACKLOG.md`, `docs/project/PRODUCT_TRUST_TASKS.md`, `docs/current/OWNER_BACKLOG.md`
@@ -345,3 +345,5 @@ All blocked by owner gates (OA-02, OA-07)
   
 - **Sprint Status:** `docs/current/SPRINT.md`
 - **Strategy:** `docs/project/TRAFFIC_GROWTH_TASKS.md`
+
+
