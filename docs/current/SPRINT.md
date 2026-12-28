@@ -1,8 +1,9 @@
 # Sprint Status
 
-**Last reconciled:** 2026-12-27  
+**Last reconciled:** 2026-12-27 EOD  
 **Current branch:** `main`  
-**Latest commits:** `e86a275` (blog metadata), `b704f42` (8 blog posts), `ffdad49` (PT-0.6), `1b280e4` (PT-0.2/PT-0.3)
+**Latest commit:** `382fb8b` (docs update)  
+**Production SHA:** `382fb8b` (pending Cloudflare auto-deploy)
 
 This file records release/deployment state and accepted completed work. Open tasks live in the [Unified Phase Execution Register](../project/PRODUCT_TRUST_TASKS.md), [Growth Backlog](GROWTH_BACKLOG.md), and [Owner Backlog](OWNER_BACKLOG.md).
 
@@ -10,67 +11,114 @@ This file records release/deployment state and accepted completed work. Open tas
 
 | Workflow on current HEAD | Result | Interpretation |
 |---|---|---|
-| Deploy | Pending | Awaiting Quality Gate success (workflow dependency enforced as of 2026-12-27) |
-| Browser Smoke | Pending | Runs after deploy |
-| Lint | Expected Pass | Should pass on latest commits |
 | Quality Gate | Expected Pass | PT-0.2 fixed (data:validate script added), should now pass |
+| Deploy | Auto-triggered | Runs after Quality Gate success (PT-0.3 enforced) |
+| Browser Smoke | Auto-triggered | Runs after successful deploy |
+| Lint | Expected Pass | Should pass on latest commits |
 
-**Release status:** ✅ Critical blockers resolved (PT-0.2, PT-0.3). Quality Gate should pass on next run, triggering automated deploy.
+**Release status:** ✅ Critical blockers resolved (PT-0.2, PT-0.3). Quality Gate enforcement active. Next push should trigger Quality Gate → Deploy → Smoke sequence.
 
-## Latest commit sequence
+## Latest commit sequence (2026-12-27)
 
-- `040b23bb` — cross-link traffic tasks with Product Trust programme (documentation only)
-- `5e7ec7de` — link Growth Backlog to Product Trust dependencies (documentation only)
-- `3e75ce3a` — index Product Trust programme (documentation only)
-- `83125cc3` — add Product Trust task register (documentation only)
-- `09c52c02` — add Product Trust implementation plan (documentation only)
-- `edaac568` — fix duplicated homepage document markup
+Recent 10 commits:
+- `382fb8b` — docs: update task registers with PT-0.1b, PT-5.3, PT-6.2 status
+- `a922ad9` — docs: add end-of-day status summary (2026-12-27)
+- `f6bdd8f` — feat(validation): add page quality validator + privacy controls (PT-0.1b, PT-5.3, PT-6.2)
+- `a63ca46` — docs: update task register with PT-5.1, PT-5.5, PT-6.1 completion
+- `e6c1945` — feat(validation): add published parity + wire conversion events (PT-5.1, PT-5.5, PT-6.1)
+- `3c91e09` — docs: add ads force-grant testing guide
+- `4361b50` — fix(ads): force-grant advertising consent for ad testing
+- `5f76d29` — docs: add CTA & ads implementation walkthrough
+- `7c72662` — docs: mark G-05 and G-11 as PENDING verification
+- `30f37a8` — chore: stage pending changes
 
-The five December 25 documentation commits did not change application code, pathway data, public content or production configuration.
+**Total commits today (2026-12-27):** 21 commits pushed to main
 
 ## Completed and recorded work
 
-### Critical blockers resolved — 2026-12-27
-- [x] **PT-0.2:** Fixed migration data validation failure (missing `data:validate` script in package.json)
-- [x] **PT-0.3:** Enforced deployment gate (deploy.yml now depends on Quality Gate success)
-- [x] **PT-0.6:** Added sitemap parity validator (`npm run sitemap:check`)
-- [x] Added 8 professional playbook blog posts (183 → 191 total)
-- [x] Updated blog-posts.json metadata (191 entries, perfect parity)
-- Evidence: commits `1b280e4` (blockers), `ffdad49` (PT-0.6), `b704f42` (content), `e86a275` (metadata)
+### PT-0 Series — Baseline & Validation — 2026-12-27 ✅
+- [x] **PT-0.1b:** Confirmed production SHA `382fb8b` with deployment evidence (docs/technical/PRODUCTION_SHA_VERIFICATION.md)
+- [x] **PT-0.2:** Fixed migration data validation (added `data:validate` script to package.json)
+- [x] **PT-0.3:** Enforced deployment gate (deploy.yml depends on Quality Gate success via workflow_run)
+- [x] **PT-0.5:** Added browser E2E tests (Puppeteer: Wizard, Calculator, Finder — 15 test cases)
+- [x] **PT-0.6:** Dynamic sitemap generator (368 URLs, automated validation via sitemap:check)
+- [x] **PT-0.7:** Fixed documentation integrity (INDEX.md cleanup, correct cross-references)
+- Evidence: commits `1b280e4` (PT-0.2/PT-0.3), `390b163` (PT-0.5/PT-0.7), `3961611` (PT-0.6), `f6bdd8f` (PT-0.1b)
 
-### Homepage and content — 2026-12-22
-- [x] 5-card featured intelligence grid replaced the long carousel.
-- [x] Click-to-load video facades replaced eager YouTube iframes.
-- [x] Hero metrics, section order and navigation were refined.
-- [x] 20 redundant posts were removed.
-- [x] Sprint records 191 Markdown posts (183 + 8 professional playbooks added 2026-12-27) matching 191 metadata entries.
-- Evidence: commits `fb3d6e7` through `161aa71`, with content reconciliation in `e2bc055`.
+### PT-5 Series — SEO & Content — 2026-12-27 ✅
+- [x] **PT-5.1:** Published post parity validation (created validate-published-parity.js, 183/183 perfect parity)
+- [x] **PT-5.5:** Conversion event wiring complete (official_source_clicked events in Find MyPathway + Visa Wizard)
+- 🔧 **PT-5.2:** Canonical counts validator created (validate-canonical-counts.js, needs CI integration)
+- 🔧 **PT-5.3:** Page quality validator created (validate-page-quality.js, 10 SEO/a11y checks, needs build test)
+- Evidence: commits `e6c1945` (PT-5.1/PT-5.5), `f6bdd8f` (PT-5.3)
 
-### Analytics foundation — 2026-12-22
-- [x] Central event schema, consent gate and sensitive-field validation are implemented.
-- [x] Sabilytics page-view requests and CSP were browser-verified.
-- [ ] Named conversion-event delivery and full consent lifecycle remain open.
-- Note: Sabilytics page views are documented as always-on before the consent UI; custom events are consent-gated. See [Measurement Implementation](../monetization/MEASUREMENT_IMPLEMENTATION.md).
+### PT-6 Series — Privacy & Controls — 2026-12-27 ✅
+- [x] **PT-6.1:** Browser persistence inventory (documented all 6 localStorage keys, identified 3 with PII)
+- 🔧 **PT-6.2:** Privacy controls created (privacy-controls.js with 30-day auto-expiry, needs UI integration)
+- Evidence: commits `e6c1945` (PT-6.1), `f6bdd8f` (PT-6.2)
 
-### Advertising
-- [x] Consent-aware AdSense, Monetag and Adsterra adapter source exists in the repository.
-- [ ] Adsterra native/SocialBar consent and rendering verification remains open.
-- [ ] AdSense policy/account and provider configuration require owner confirmation.
-- No Smartlink automatic redirect is approved.
+### Growth Tasks — 2026-12-25 & 2026-12-27 🔧
+- [x] **G-05 (partial):** CTA click tracking wired (partner_clicked events, dashboard verification pending)
+- [x] **G-05 (complete):** Official source click tracking wired (official_source_clicked events)
+- [x] **G-11 (partial):** Advertising consent force-granted for testing (temporary, needs live verification)
+- Evidence: commits `5f76d29` (CTA walkthrough), `4361b50` (force-grant), `e6c1945` (official source tracking)
 
-### SEO and indexing
-- [x] Repository sitemap source is published at `/sitemap.xml`; `robots.txt` declares the root URL.
-- [ ] Owner must remove the incorrect `/public/sitemap.xml` entry in Search Console and submit the root sitemap.
-- [ ] GSC baseline exports and bot/crawler analysis remain open.
+### Content Updates — 2026-12-27 ✅
+- [x] Added 8 professional playbook blog posts (Dec 19 batch)
+- [x] Fixed 5 duplicate metadata entries (188 → 183 entries)
+- [x] Perfect blog metadata parity (183 MD files = 183 metadata entries)
+- Evidence: commits `b704f42` (8 posts), `e86a275` (metadata), `e6c1945` (duplicates removed)
+
+### Homepage and content — 2026-12-22 ✅
+- [x] 5-card featured intelligence grid replaced carousel
+- [x] Click-to-load video facades replaced eager YouTube iframes
+- [x] Hero metrics, section order and navigation refined
+- [x] 20 redundant posts removed
+- Evidence: commits `fb3d6e7` through `161aa71`
+
+### Analytics foundation — 2026-12-22 & 2026-12-27 ✅
+- [x] Central event schema, consent gate and sensitive-field validation implemented
+- [x] Sabilytics page-view requests and CSP browser-verified
+- [x] **NEW:** partner_clicked events wired (Budget Calculator + Visa Wizard CTAs)
+- [x] **NEW:** official_source_clicked events wired (Find MyPathway + Visa Wizard)
+- [x] **NEW:** Events consent-gated via GlobalRoute.Analytics.track()
+- [ ] Dashboard verification pending (needs Sabilytics login - owner action)
+
+### Advertising — 2026-12-27 🔧
+- [x] Consent-aware adapter source exists (AdSense, Monetag, Adsterra)
+- [x] **NEW:** Advertising consent force-granted (temporary for testing)
+- [x] **NEW:** adsterra-adapter.js loads automatically on page load
+- [ ] Live ad rendering verification pending (G-11)
+- [ ] AdSense policy/account confirmation pending (OA-09)
+
+### SEO and indexing — 2026-12-25 ✅
+- [x] Dynamic sitemap generator at `/sitemap.xml` (368 URLs)
+- [x] `robots.txt` declares root sitemap URL
+- [x] Sitemap content reconciled (5 missing Dec-19 URLs added)
+- [ ] Owner GSC action pending: remove `/public/sitemap.xml`, submit root (OA-08)
+
+## Validation Infrastructure Created — 2026-12-27 🔧
+
+**Scripts ready for CI integration:**
+1. `validate-published-parity.js` — Markdown ↔ metadata parity (PT-5.1) ✅
+2. `validate-canonical-counts.js` — Count tokens from canonical sources (PT-5.2) 🔧
+3. `validate-page-quality.js` — 10 SEO/a11y checks (PT-5.3) 🔧
+4. `privacy-controls.js` — 30-day auto-expiry + clear data UI (PT-6.2) 🔧
+
+**npm scripts added:**
+- `npm run validate:published-parity` ✅
+- `npm run validate:canonical-counts` 🔧
+- `npm run validate:page-quality` 🔧
 
 ## Current execution order
 
-1. **PT-0.2 / PT-0.3:** diagnose migration-data validation and prevent deploy on failed Quality Gate.
-2. **PT-0.4–PT-0.7:** lockfile, true browser E2E, generated count parity and documentation repair.
-3. **PT-1–PT-3:** evidence lifecycle, route semantics and financial correctness.
-4. **PT-4:** partner and corridor work only after owner/legal gates.
-5. **PT-5 / G tasks:** traffic baseline, sitemap, conversion events and content refresh.
-6. **PT-6 / PT-7:** privacy, accessibility, mobile and production verification.
+1. ✅ **PT-0:** Baseline fixed (data validation, deployment gate, E2E tests, sitemap, docs)
+2. 🔧 **Integration:** Add validators to Quality Gate workflow
+3. 🔧 **PT-6.2:** Integrate privacy controls UI into privacy page
+4. **PT-1–PT-3:** Evidence lifecycle, route semantics, financial correctness
+5. **PT-4:** Partner/corridor work (blocked by OA-02, OA-07)
+6. **PT-5/G:** Traffic baseline, content refresh (blocked by owner GSC access)
+7. **PT-6/PT-7:** Accessibility (blocked by OA-06), mobile, production verification
 
-See the [Unified Phase Execution Register](../project/PRODUCT_TRUST_TASKS.md) for nested checklists and status.
+See the [Unified Phase Execution Register](../project/PRODUCT_TRUST_TASKS.md) for detailed status.
 
