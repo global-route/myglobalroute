@@ -35,14 +35,10 @@ Source code, tests, configuration and live verification remain authoritative for
 
 ## Monetization
 
-- [AdSense strategy](monetization/ADSENSE_STRATEGY.md)
-- [Ad placement map](monetization/AD_PLACEMENT_MAP.md)
-- [Monetization registry](monetization/MONETIZATION_REGISTRY.md)
-- [Monetization roadmap](monetization/MONETIZATION_ROADMAP.md)
-- [Measurement implementation contract](monetization/MEASUREMENT_IMPLEMENTATION.md)
-- [Partner framework](monetization/PARTNER_FRAMEWORK.md)
-- [Affiliate strategy](monetization/AFFILIATE_STRATEGY.md)
-- [Revenue metrics](monetization/REVENUE_METRICS.md)
+**Note:** Monetization docs are archived. Active monetization controls are tracked in:
+- [Owner Backlog](current/OWNER_BACKLOG.md) → OA-07 (legal review), OA-09 (AdSense policy)
+- [Product Trust Tasks](project/PRODUCT_TRUST_TASKS.md) → PT-6.5 (consent lifecycle)
+- [Growth Backlog](current/GROWTH_BACKLOG.md) → G-11 (Adsterra verification)
 
 ## Data
 

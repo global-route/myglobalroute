@@ -12,6 +12,8 @@
     "build:js": "node scripts/build-js.js",
     "test": "jest",
     "test:e2e": "npm run build && npm run build:verify && npm run seo:a11y:verify",
+    "test:e2e:browser": "jest --testMatch='**/tests/e2e/**/*.test.js' --runInBand",
+    "test:e2e:all": "npm run test:e2e && npm run test:e2e:browser",
     "test:watch": "jest --watch",
     "lint": "eslint src/js",
     "format": "prettier --write 'src/**/*.{js,css,html,md}'",
