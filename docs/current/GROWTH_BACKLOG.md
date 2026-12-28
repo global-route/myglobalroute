@@ -40,15 +40,15 @@ Do not duplicate PT engineering tasks or OA owner actions here. Update the relev
 **Evidence:** existing growth task history; recheck only if target URLs change.
 
 ## G-05 — Verify tool CTA performance
-**Status: IN_PROGRESS — CTA tracking implemented 2026-12-25**
+**Status: PARTIAL — CTA tracking wired 2026-12-25; dashboard verification PENDING**
 - [x] Budget Calculator CTAs added to four cost-heavy guides.
 - [x] Visa Wizard CTAs added to three hub/nomad guides.
 - [x] 44–48px touch-target styling implemented in source.
-- [x] **CTA click tracking implemented (2026-12-25):** `trackCTA()` function added to `blog-post.njk` that fires `partner_clicked` events with `partner_id: 'budget_calculator'` or `'visa_wizard'` for inline CTAs. See `docs/project/TRAFFIC_GROWTH_FIXES_2026-12-25.md`.
-- [ ] Test live mobile layouts at 375–412px and confirm no overlap/overflow.
-- [ ] Verify CTA placement and fold position on homepage and blog posts.
-- [ ] Verify event delivery in analytics dashboard after consent grant.
-**Engineering dependencies:** PT-6.6 (mobile/accessibility) and PT-5.5 (named event wiring/delivery - partially complete). Do not duplicate those implementation checklists here.
+- [x] **CTA click tracking implemented (2026-12-25):** `trackCTA()` function in `blog-post.njk` fires `partner_clicked` events with `partner_id: 'budget_calculator'` or `'visa_wizard'`. See `docs/project/TRAFFIC_GROWTH_FIXES_2026-12-25.md`.
+- [ ] **PENDING: Test live mobile layouts** at 375–412px and confirm no overlap/overflow.
+- [ ] **PENDING: Verify CTA placement and fold position** on homepage and blog posts.
+- [ ] **PENDING: Verify event delivery in analytics dashboard** after consent grant (requires dashboard access - owner action).
+**Engineering dependencies:** PT-6.6 (mobile/accessibility) and PT-5.5 (named event wiring - complete). Dashboard verification requires owner access to Sabilytics/analytics.
 
 ## G-06 — Refresh top migration content for 2027
 **Status: OPEN**
@@ -88,13 +88,13 @@ Do not duplicate PT engineering tasks or OA owner actions here. Update the relev
 **Technical state:** source `public/sitemap.xml` is intentionally published at the site root by Eleventy. Do not create a nested `/public/` URL. Code-side reconciliation complete; GSC dashboard submission is external owner action.
 
 ## G-11 — Live-verify Adsterra placements
-**Status: IN_PROGRESS — Consent event dispatch implemented 2026-12-25**
+**Status: PARTIAL — Consent event wired 2026-12-25; live verification PENDING**
 - [x] **Consent event dispatch (2026-12-25):** Modified `src/js/analytics.js` to dispatch `gr:consent:advertising:granted` event when consent transitions to granted. Closes monetization adapter activation gap. See `docs/project/TRAFFIC_GROWTH_FIXES_2026-12-25.md`.
-- [ ] In a fresh/incognito session, confirm native and SocialBar scripts do not load before advertising consent.
-- [ ] Grant advertising consent and verify approved placements inject and render.
-- [ ] Confirm Smartlink remains a manual, clearly labelled link and does not auto-redirect.
-- [ ] Record browser, date, consent state and placement result.
-**Engineering dependency:** PT-6.5 (consent event now complete). **Owner/provider dependency:** OA-07 and OA-09 where legal/provider approval is required.
+- [ ] **PENDING: In fresh/incognito session**, confirm native and SocialBar scripts do NOT load before advertising consent.
+- [ ] **PENDING: Grant advertising consent** and verify approved placements inject and render.
+- [ ] **PENDING: Confirm Smartlink** remains a manual, clearly labelled link (does not auto-redirect).
+- [ ] **PENDING: Record** browser, date, consent state and placement result.
+**Engineering dependency:** PT-6.5 (consent event - complete). **Owner/provider dependency:** OA-07 (legal review) and OA-09 (AdSense policy/account confirmation - AdSense under review, verification blocked).
 
 ## Programme acceptance
 
