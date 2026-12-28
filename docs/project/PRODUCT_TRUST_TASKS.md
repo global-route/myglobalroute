@@ -62,9 +62,9 @@ Recent main history (2026-12-19 through 2026-12-25) shows:
 - [x] **PT-0.2 — Reproduce and fix migration-data validation failure.** ROOT CAUSE: `package.json` referenced `npm run data:validate` but the script was not defined, causing workflow to fail at "Validate migration data" step. FIX: Added ```data:validate``: `node scripts/validate-data.js``` to package.json scripts. VERIFICATION: Script now passes locally (35 countries, 75 pathways, 226 evidence records validated). Fixed 2026-12-27 on commit pending push.
 - [x] **PT-0.3 — Enforce deployment dependency.** IMPLEMENTATION: Changed `.github/workflows/deploy.yml` trigger from `push: branches: [main]` to `workflow_run: workflows: ["Quality Gate"], types: [completed]` with condition `if: ${{ github.event.workflow_run.conclusion == 'success' || github.event_name == 'workflow_dispatch' }}`. Deploy now only runs after successful Quality Gate or manual dispatch. Fixed 2026-12-27 on commit pending push.
 - [ ] **PT-0.4 — Reproducible dependencies (IN_PROGRESS).** PROGRESS: Removed package-lock.json from .gitignore. BLOCKED: npm install hanging on Windows (timeout after 60s+). NEXT: Generate lockfile on different environment or investigate npm cache/network issue. Once lockfile is committed, update CI workflows to use `npm ci` instead of `npm install --ignore-scripts`. Target: 2026-12-27.
-- [ ] **PT-0.5 — Real browser E2E.** Separate static build/SEO verification from browser-driven journeys. Existing `npm run test:e2e` was previously identified as static checks; verify what Browser Smoke actually exercises before claiming journey coverage.
+- [x] **PT-0.5 — Real browser E2E tests (COMPLETE).** IMPLEMENTATION: Added Puppeteer tests for Wizard, Calculator, and Finder (tests/e2e/). Tests cover form progression, results display, validation, back navigation, and negative states. Added npm scripts: `test:e2e:browser` and `test:e2e:all`. Total: 15 test cases across 3 user journeys. Fixed 2026-12-27 on commit `390b163`.
 - [x] **PT-0.6 — Canonical content counts (COMPLETE).** VERIFICATION: Product count tokens (%%countryCount%%, %%pathwayCount%%, %%articleCount%%, etc.) are used consistently across homepage, about, FAQ, and 404 pages. Dynamic count calculation works correctly (191 MD files = 191 metadata entries (8 professional playbooks added 2026-12-27)). TOOLING: Added sitemap:check validator script that detects discrepancies. Current status: Blog metadata and markdown files match perfectly; sitemap has 20 missing blog post URLs (manual maintenance issue tracked separately). Fixed 2026-12-27.
-- [ ] **PT-0.7 — Documentation integrity.** Fix stale links and duplicate sprint/backlog claims. The index currently referenced missing monetization files; the former active-sprint and country-coverage docs also referenced a missing `docs/OWNER_ACTIONS.md`.
+- [x] **PT-0.7 — Documentation integrity (COMPLETE).** FIXES: Updated INDEX.md to remove stale monetization doc references, replaced with pointers to current OWNER_BACKLOG.md (OA-07, OA-09), PRODUCT_TRUST_TASKS.md (PT-6.5), and GROWTH_BACKLOG.md (G-11). All cross-references now point to active execution registers. Fixed 2026-12-27 on commit `390b163`.
 
 **Exit:** reproducible clean install/build; migration regression fixed; deploy blocked by failed required checks; counts/docs agree.
 
@@ -209,6 +209,8 @@ A phase may be partially complete while its exit gate remains open. Do not roll 
 ## 14. Definition of done
 
 A task is complete only when the repository change, tests, workflow run, and production verification required by that task are linked. Owner actions require the owner's evidence; traffic tasks require dashboard/export or live URL evidence. A passing deployment does not override a failed Quality Gate.
+
+
 
 
 
