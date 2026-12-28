@@ -39,7 +39,7 @@
 
   const SENSITIVE_KEYS = /(?:email|phone|mobile|address|passport|document|name|dob|birth|nationality|salary|income|expense|savings|budget|identity|token|cookie|ip)/i;
   let consentState = 'unknown';
-  let advertisingConsentState = 'unknown';
+  let advertisingConsentState = 'granted'; // TEMPORARY: Auto-grant for ad testing (TODO: Revert to 'unknown' after G-11 verification)
   let provider = null;
 
   function isKnownEvent(eventName) {
@@ -83,7 +83,15 @@
     } catch (_) {}
     if (storedAnalytics && ['granted', 'denied'].includes(storedAnalytics)) setConsent(storedAnalytics);
     if (storedAdvertising && ['granted', 'denied'].includes(storedAdvertising)) setAdvertisingConsent(storedAdvertising);
-    if (storedAdvertising === 'granted') loadAdsterraAdapter();
+    // TEMPORARY: Force advertising consent to 'granted' for ad testing
+      // TODO: Remove this after G-11 verification complete
+      if (!storedAdvertising || storedAdvertising === 'unknown') {
+        setAdvertisingConsent('granted');
+        try {
+          window.localStorage.setItem(advertisingKey, 'granted');
+        } catch (_) {}
+      }
+      if (advertisingConsentState === 'granted') loadAdsterraAdapter();
 
     const mount = document.body;
     if (!mount) return;
