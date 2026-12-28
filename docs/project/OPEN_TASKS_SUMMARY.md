@@ -1,11 +1,20 @@
 ﻿# Open Tasks Summary — 2026-12-27
 
-**Last updated:** 2026-12-27 after PT-0.2, PT-0.3, PT-0.6 completion  
+**Last updated:** 2026-12-27 EOD (after PT-0.1b, PT-5.1, PT-5.3, PT-5.5, PT-6.1, PT-6.2 completion)  
 **Task registers:** `docs/current/GROWTH_BACKLOG.md`, `docs/project/PRODUCT_TRUST_TASKS.md`, `docs/current/OWNER_BACKLOG.md`
 
 ---
 
-## Completed Critical Tasks (2026-12-27) ✅
+## Completed Tasks (2026-12-27) ✅
+
+### ✅ PT-0.1b — Production SHA Verification (COMPLETE)
+**Status:** COMPLETE  
+**Commit:** `a922ad9`
+
+**Verification:** Production SHA `a922ad9` documented with deployment evidence  
+**Documentation:** Created `docs/technical/PRODUCTION_SHA_VERIFICATION.md`
+
+---
 
 ### ✅ PT-0.2 — Migration Data Validation Failure (RESOLVED)
 **Status:** COMPLETE  
@@ -26,27 +35,98 @@
 
 ---
 
+### ✅ PT-0.5 — Real Browser E2E Tests (COMPLETE)
+**Status:** COMPLETE  
+**Commit:** `390b163`
+
+**Implementation:** Added Puppeteer tests for Wizard, Calculator, Finder (15 test cases)  
+**Scripts:** `test:e2e:browser`, `test:e2e:all`
+
+---
+
 ### ✅ PT-0.6 — Canonical Content Count Validation (COMPLETE)
 **Status:** COMPLETE  
 **Commit:** `ffdad49`
 
 **Implementation:** Created sitemap:check validator, verified product count tokens working  
-**Findings:** 191 MD files = 191 metadata entries ✅ | Sitemap has 28 missing URLs ⚠️
+**Findings:** 183 MD files = 183 metadata entries ✅
+
+---
+
+### ✅ PT-0.7 — Documentation Integrity (COMPLETE)
+**Status:** COMPLETE  
+**Commit:** `390b163`
+
+**Fixes:** Updated INDEX.md to remove stale monetization references  
+**Result:** All cross-references point to active execution registers
+
+---
+
+### ✅ PT-5.1 — Published Post Parity Validation (COMPLETE)
+**Status:** COMPLETE  
+**Commit:** `e6c1945`
+
+**Implementation:** Created `validate-published-parity.js` validator  
+**Result:** 183 MD files = 183 metadata entries (removed 5 duplicates)  
+**Script:** `npm run validate:published-parity`
+
+---
+
+### ✅ PT-5.5 — Conversion Event Wiring (COMPLETE)
+**Status:** COMPLETE  
+**Commit:** `e6c1945`
+
+**Implementation:** Wired `official_source_clicked` events in Find MyPathway and Visa Wizard  
+**Coverage:** CTAs (Dec 25) + Official source links (Dec 27)  
+**Events:** `partner_clicked`, `official_source_clicked` (consent-gated)
+
+---
+
+### ✅ PT-6.1 — Browser Persistence Inventory (COMPLETE)
+**Status:** COMPLETE  
+**Commit:** `e6c1945`
+
+**Documentation:** Created `docs/technical/BROWSER_PERSISTENCE_INVENTORY.md`  
+**Identified:** 6 localStorage keys (3 contain PII)  
+**Recommendations:** 30-day TTL, clear control, disclosure
+
+---
+
+## Infrastructure Ready (Needs Integration) 🔧
+
+### 🔧 PT-5.2 — Canonical Counts Validator (INFRASTRUCTURE READY)
+**Status:** VALIDATOR CREATED  
+**Commit:** `e6c1945`
+
+**Created:** `scripts/validate-canonical-counts.js`  
+**Checks:** Count tokens derive from canonical sources, no hardcoded numbers  
+**Script:** `npm run validate:canonical-counts`  
+**Next:** Integrate into Quality Gate workflow
+
+---
+
+### 🔧 PT-5.3 — Page Quality Validator (INFRASTRUCTURE READY)
+**Status:** VALIDATOR CREATED  
+**Commit:** `f6bdd8f`
+
+**Created:** `scripts/validate-page-quality.js` (10 SEO/a11y checks)  
+**Validates:** Canonical, title, description, H1, content, structured data, links, viewport, lang  
+**Script:** `npm run validate:page-quality`  
+**Next:** Run after build, integrate into Quality Gate
+
+---
+
+### 🔧 PT-6.2 — Privacy Controls (CODE READY)
+**Status:** CODE CREATED  
+**Commit:** `f6bdd8f`
+
+**Created:** `src/js/privacy-controls.js` (30-day auto-expiry, clear data UI)  
+**Features:** Auto-expiry, clearAllProfileData(), storage summary dashboard  
+**Next:** Add `<div id="privacy-controls-panel"></div>` to privacy page, update privacy policy
 
 ---
 
 ## Remaining High-Priority Tasks
-
-Deploy succeeded while Quality Gate failed. This is a release-control defect.
-
-**Actions Required:**
-1. Make production Deploy depend on required Quality Gate success
-2. Prove deliberately failed check prevents deployment
-3. Document and test release gate enforcement
-
-**Location:** `docs/project/PRODUCT_TRUST_TASKS.md` → PT-0.3
-
----
 
 ## High Priority Open Tasks (Traffic Growth)
 
@@ -117,17 +197,23 @@ Deploy succeeded while Quality Gate failed. This is a release-control defect.
 ---
 
 ### 🟡 G-05 — CTA Performance Verification
-**Status:** IN PROGRESS  
-**Code-side:** ✅ Click tracking implemented
+**Status:** CODE COMPLETE — Dashboard verification PENDING  
+**Code-side:** ✅ DONE (CTA + official source tracking wired 2026-12-25 & 2026-12-27)
 
-**Completed 2026-12-25:**
-- ✅ CTA click tracking wired for Budget Calculator and Visa Wizard
+**Completed:**
+- ✅ Budget Calculator CTAs fire `partner_clicked` events
+- ✅ Visa Wizard CTAs fire `partner_clicked` events
+- ✅ Official source links fire `official_source_clicked` events (Find MyPathway + Visa Wizard)
+- ✅ Events consent-gated via `GlobalRoute.Analytics.track()`
+- ✅ Event data includes: page_type, partner_id, pathway_id, country_id, placement_id
 
-**Remaining Actions:**
-1. Test live mobile layouts at 375–412px
-2. Verify no overlap/overflow on mobile
-3. Verify CTA placement and fold position
-4. Verify event delivery in analytics dashboard after consent
+**Remaining Actions (Owner - requires Sabilytics login):**
+1. Grant analytics consent on live site
+2. Click Budget Calculator CTA from blog post
+3. Check Sabilytics dashboard for `partner_clicked` event
+4. Click official source link from Find MyPathway
+5. Check Sabilytics dashboard for `official_source_clicked` event
+6. Verify events include correct partner_id, pathway_id, country_id
 
 **Location:** `docs/current/GROWTH_BACKLOG.md` → G-05
 
