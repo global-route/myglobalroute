@@ -129,7 +129,7 @@
       ${match.matchedTier ? renderMatchedTier(match.matchedTier) : ''}
       ${renderEvidenceTrail(match.pathway)}
       ${renderNextAction(match.pathway, match.country)}
-      <a href="${esc(match.pathway.sourceUrl)}" rel="noopener noreferrer">Review official source - ${esc(match.pathway.sourceAuthority || match.country.name)}</a>
+      <a href="${esc(match.pathway.sourceUrl)}" rel="noopener noreferrer" data-official-source="${esc(match.pathway.id)}" data-country="${esc(match.country.id)}">Review official source - ${esc(match.pathway.sourceAuthority || match.country.name)}</a>
       ${match.pathway.type === 'work' ? `<div class="waa-card-cta"><a href="/pages/work-abroad-agent.html" class="btn btn-secondary btn-small" style="margin-top:0.75rem;display:inline-block;">Find a verified agent for this route &rarr;</a></div>` : ''}
     </article>`;
   }
@@ -141,6 +141,23 @@
     ).join('');
     return `<section aria-labelledby="alt-heading"><h2 id="alt-heading">Nearby routes - current blockers</h2><p>These pathways match your goal but did not pass the current evidence gate. The blocker is shown for each.</p><ul>${items}</ul></section>`;
   }
+
+  // Track official source clicks
+  results.addEventListener('click', function(e) {
+    const link = e.target.closest('a[data-official-source]');
+    if (!link) return;
+    
+    const pathwayId = link.dataset.officialSource;
+    const countryId = link.dataset.country;
+    
+    if (window.GlobalRoute?.Analytics?.track) {
+      window.GlobalRoute.Analytics.track('official_source_clicked', {
+        page_type: 'find-mypathway',
+        pathway_id: pathwayId,
+        country_id: countryId
+      });
+    }
+  });
 
   // Persist + restore form inputs via localStorage
   const STORAGE_KEY = 'mp2g_fmp_inputs';

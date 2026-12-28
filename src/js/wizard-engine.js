@@ -147,6 +147,23 @@
       ? `<div class="wizard-info-note"><strong>Explore &amp; Nomad:</strong> These are countries with published, evidence-gated remote work or job-search visa routes. "Welcomed" means a structured pathway exists — not a subjective ranking.</div>`
       : '';
 
+    // Track official source clicks
+    resultsBody.addEventListener('click', function(e) {
+      const link = e.target.closest('a[data-official-source]');
+      if (!link) return;
+      
+      const pathwayId = link.dataset.officialSource;
+      const countryId = link.dataset.country;
+      
+      if (window.GlobalRoute?.Analytics?.track) {
+        window.GlobalRoute.Analytics.track('official_source_clicked', {
+          page_type: 'visa-wizard',
+          pathway_id: pathwayId,
+          country_id: countryId
+        });
+      }
+    });
+
     // Render
     let html = nomadNote + blockerNote;
 
@@ -189,7 +206,7 @@
       </div>
       ${staleWarn}
       ${reqItems ? `<ul class="route-requirements">${reqItems}</ul>` : ''}
-      <a href="${esc(match.pathway.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="wizard-source-link">Review official source &rarr;</a>
+      <a href="${esc(match.pathway.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="wizard-source-link" data-official-source="${esc(match.pathway.id)}" data-country="${esc(match.country.id)}">Review official source &rarr;</a>
     </article>`;
   }
 
