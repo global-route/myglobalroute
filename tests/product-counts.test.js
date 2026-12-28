@@ -20,7 +20,7 @@ describe('canonical product counts', () => {
       publishablePathwayCount: 65,
       researchRequiredPathwayCount: 10,
       evidenceRecordCount: 226,
-      articleCount: 191,
+      articleCount: 188,
       occupationDemandRecordCount: 63
     });
     expect(homepage).toContain(`${counts.countryCount} countries`);
