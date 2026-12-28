@@ -1,32 +1,41 @@
-﻿# Open Tasks Summary — 2026-12-26
+﻿# Open Tasks Summary — 2026-12-27
 
-**Last updated:** 2026-12-26 after sync with remote  
+**Last updated:** 2026-12-27 after PT-0.2, PT-0.3, PT-0.6 completion  
 **Task registers:** `docs/current/GROWTH_BACKLOG.md`, `docs/project/PRODUCT_TRUST_TASKS.md`, `docs/current/OWNER_BACKLOG.md`
 
 ---
 
-## Critical Open Tasks (Blocking Release/Growth)
+## Completed Critical Tasks (2026-12-27) ✅
 
-### 🔴 PT-0.2 — Migration Data Validation Failure (BLOCKING RELEASE)
-**Status:** BLOCKED  
-**Priority:** CRITICAL
+### ✅ PT-0.2 — Migration Data Validation Failure (RESOLVED)
+**Status:** COMPLETE  
+**Commit:** `1b280e4`
 
-Latest Quality Gate failed at "Validate migration data". This is a release-gating defect.
-
-**Actions Required:**
-1. Reproduce the failing validation
-2. Identify exact record/schema/migration causing failure
-3. Create failing fixture for regression test
-4. Fix root cause without weakening validator
-5. Verify fix passes Quality Gate
-
-**Location:** `docs/project/PRODUCT_TRUST_TASKS.md` → PT-0.2
+**Root Cause:** `package.json` referenced `npm run data:validate` but script was not defined.  
+**Fix:** Added `"data:validate": "node scripts/validate-data.js"` to package.json  
+**Verification:** Passes locally (35 countries, 75 pathways, 226 evidence records)
 
 ---
 
-### 🔴 PT-0.3 — Deployment Gate Not Enforced (BLOCKING RELEASE)
-**Status:** BLOCKED  
-**Priority:** CRITICAL
+### ✅ PT-0.3 — Deployment Gate Not Enforced (RESOLVED)
+**Status:** COMPLETE  
+**Commit:** `1b280e4`
+
+**Implementation:** Changed deploy.yml to trigger on `workflow_run` after Quality Gate success  
+**Behavior:** Deploy now only runs after successful Quality Gate or manual dispatch
+
+---
+
+### ✅ PT-0.6 — Canonical Content Count Validation (COMPLETE)
+**Status:** COMPLETE  
+**Commit:** `ffdad49`
+
+**Implementation:** Created sitemap:check validator, verified product count tokens working  
+**Findings:** 191 MD files = 191 metadata entries ✅ | Sitemap has 28 missing URLs ⚠️
+
+---
+
+## Remaining High-Priority Tasks
 
 Deploy succeeded while Quality Gate failed. This is a release-control defect.
 

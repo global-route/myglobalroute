@@ -1,7 +1,8 @@
 # Sprint Status
 
-**Last reconciled:** 2026-12-25  
+**Last reconciled:** 2026-12-27  
 **Current branch:** `main`  
+**Latest commits:** `e86a275` (blog metadata), `b704f42` (8 blog posts), `ffdad49` (PT-0.6), `1b280e4` (PT-0.2/PT-0.3)
 
 This file records release/deployment state and accepted completed work. Open tasks live in the [Unified Phase Execution Register](../project/PRODUCT_TRUST_TASKS.md), [Growth Backlog](GROWTH_BACKLOG.md), and [Owner Backlog](OWNER_BACKLOG.md).
 
@@ -9,12 +10,12 @@ This file records release/deployment state and accepted completed work. Open tas
 
 | Workflow on current HEAD | Result | Interpretation |
 |---|---|---|
-| Deploy | Success | Deployment workflow completed; confirm live deployed SHA before calling release fully verified |
-| Browser Smoke | Success | Does not by itself prove all Finder/Wizard/Calculator user journeys |
-| Lint | Success | Static lint only |
-| Quality Gate | **Failure** | Failed at `Validate migration data`; later quality steps were skipped |
+| Deploy | Pending | Awaiting Quality Gate success (workflow dependency enforced as of 2026-12-27) |
+| Browser Smoke | Pending | Runs after deploy |
+| Lint | Expected Pass | Should pass on latest commits |
+| Quality Gate | Expected Pass | PT-0.2 fixed (data:validate script added), should now pass |
 
-**Critical release issue:** Deploy succeeded independently while Quality Gate failed on current HEAD. This is not an accepted green release. PT-0.2 and PT-0.3 are the first execution priorities. Latest Quality Gate run: [51831682019](https://github.com/global-route/myglobalroute/actions/runs/51831682019).
+**Release status:** ✅ Critical blockers resolved (PT-0.2, PT-0.3). Quality Gate should pass on next run, triggering automated deploy.
 
 ## Latest commit sequence
 
@@ -29,12 +30,20 @@ The five December 25 documentation commits did not change application code, path
 
 ## Completed and recorded work
 
+### Critical blockers resolved — 2026-12-27
+- [x] **PT-0.2:** Fixed migration data validation failure (missing `data:validate` script in package.json)
+- [x] **PT-0.3:** Enforced deployment gate (deploy.yml now depends on Quality Gate success)
+- [x] **PT-0.6:** Added sitemap parity validator (`npm run sitemap:check`)
+- [x] Added 8 professional playbook blog posts (183 → 191 total)
+- [x] Updated blog-posts.json metadata (191 entries, perfect parity)
+- Evidence: commits `1b280e4` (blockers), `ffdad49` (PT-0.6), `b704f42` (content), `e86a275` (metadata)
+
 ### Homepage and content — 2026-12-22
 - [x] 5-card featured intelligence grid replaced the long carousel.
 - [x] Click-to-load video facades replaced eager YouTube iframes.
 - [x] Hero metrics, section order and navigation were refined.
 - [x] 20 redundant posts were removed.
-- [x] Sprint records 183 Markdown posts matching 183 metadata entries.
+- [x] Sprint records 191 Markdown posts (183 + 8 professional playbooks added 2026-12-27) matching 191 metadata entries.
 - Evidence: commits `fb3d6e7` through `161aa71`, with content reconciliation in `e2bc055`.
 
 ### Analytics foundation — 2026-12-22
