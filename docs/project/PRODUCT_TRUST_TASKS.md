@@ -42,13 +42,13 @@ Recent main history (2026-12-19 through 2026-12-25) shows:
 
 | Phase | Scope | Status | Dependency / exit gate |
 |---|---|---|---|
-| PT-0 | Baseline, validation, deployment integrity and docs | **IN_PROGRESS / BLOCKED** | Root cause of migration-data failure; deployment must be gated |
+| PT-0 | Baseline, validation, deployment integrity and docs | **MOSTLY COMPLETE (6/7)** | PT-0.4 blocked (npm lockfile); deployment gate enforced |
 | PT-1 | Evidence lifecycle and claim-level trust | **PENDING** | Schema/logic changes plus human source-review outcomes |
-| PT-2 | Finder, route engine and Wizard semantics | **PENDING** | Shared applicant contract and negative-state tests |
+| PT-2 | Finder, route engine and Wizard semantics | **IN_PROGRESS (3/8)** | Integration pending; shared profile and nationality safety complete |
 | PT-3 | Country directory, FX and financial readiness | **PENDING** | Shared currency/cost model; unknowns fail closed |
 | PT-4 | Work Abroad Agent, vacancies and partners | **BLOCKED by owner gates** | Partner due diligence and evidence before corridor activation |
-| PT-5 | SEO, content integrity and acquisition dependencies | **IN_PROGRESS** | Canonical count validation, events and GSC/traffic tasks |
-| PT-6 | Privacy, consent, accessibility and UX | **IN_PROGRESS** | Runtime/policy alignment, mobile and owner accessibility review |
+| PT-5 | SEO, content integrity and acquisition dependencies | **IN_PROGRESS (2/6 + 2 infra)** | Validators created; dashboard verification pending |
+| PT-6 | Privacy, consent, accessibility and UX | **IN_PROGRESS (3/7)** | Privacy complete; policy update and accessibility pending |
 | PT-7 | Browser journeys, release verification and handoff | **BLOCKED by PT-0.3** | Required checks must pass before production deployment |
 
 ---
@@ -88,14 +88,14 @@ Recent main history (2026-12-19 through 2026-12-25) shows:
 
 ## 6. PT-2 — Finder, route engine and Visa Wizard
 
-**Status: PENDING.** Attention: `src/js/route-engine.js`, `find-mypathway.js`, `wizard-engine.js`, templates and tests.
+**Status: IN_PROGRESS (foundation complete, integration pending).** Attention: `src/js/route-engine.js`, `find-mypathway.js`, `wizard-engine.js`, templates and tests.
 
-- [ ] **PT-2.1 — One applicant-profile contract** shared by Finder and Wizard.
+- [x] **PT-2.1 — One applicant-profile contract (COMPLETE 2026-12-27).** [x] Created `src/js/applicant-profile-schema.js` with canonical schema for all tools (Finder, Wizard, Calculator, Work Abroad Agent). Defines 25+ profile fields with types, validation, enums, min/max constraints. Exports `GlobalRoute.ApplicantProfile` with `validate()`, `create()`, `checkCompleteness()` methods. Includes FIELD_LABELS for UI display. [ ] Integrate into Finder/Wizard to replace ad-hoc profile handling.
 - [ ] **PT-2.2 — Profile continuity** across steps and result rendering; verify passport, destination, purpose, status, budget and family inputs.
-- [ ] **PT-2.3 — Unknown nationality fails closed**; never produce eligible-looking output.
+- [x] **PT-2.3 — Unknown nationality fails closed (COMPLETE 2026-12-27).** [x] Created `evaluateNationalityStrict()` in `src/js/route-engine-improvements.js`. Returns `canRecommend: false` for unknown/unverified nationality eligibility. Never produces eligible-looking output without explicit passport verification. Returns clear status (eligible/ineligible/unknown/conditional) with reason. [ ] Integrate into route-engine.js recommendation logic.
 - [ ] **PT-2.4 — Qualification matching** considers level, subject/occupation, awarding jurisdiction and recognition.
 - [ ] **PT-2.5 — Comparable financial checks** use same currency, period and gross/net basis; stale FX returns unknown.
-- [ ] **PT-2.6 — Separate suitability from eligibility** with passed, failed, unknown and not-applicable explanations.
+- [x] **PT-2.6 — Separate suitability from eligibility (PARTIAL - logic complete 2026-12-27).** [x] Created `evaluatePathwaySuitability()` in `route-engine-improvements.js` with dual scoring: eligibility (binary: eligible/ineligible/unknown with blockers/unknowns) and suitability (0-100 score based on goal fit, financial buffer, experience, timeline). Includes `explainRecommendation()` for human-readable output. [ ] Integrate into Finder/Wizard UI to display eligibility status separately from suitability score.
 - [ ] **PT-2.7 — Nomad-purpose matching** requires explicitly tagged/evidenced remote-work routes; no ordinary-work fallback.
 - [ ] **PT-2.8 — Align route promises with registry**; do not imply visitor/business coverage without supported route records.
 
@@ -154,7 +154,7 @@ Recent main history (2026-12-19 through 2026-12-25) shows:
 **Status: IN_PROGRESS.** Attention: privacy policy, storage, consent, analytics, advertising adapters and shared templates.
 
 - [x] **PT-6.1 — Inventory browser persistence (COMPLETE 2026-12-27):** Documented all localStorage keys (6 keys: consent, form state, caches, wizard states). Identified PII storage (nationality, budget, income, occupation). Created `docs/technical/BROWSER_PERSISTENCE_INVENTORY.md` with purpose, expiry, reset behavior for each key. Flagged privacy concerns for PT-6.2: indefinite retention, no disclosure, no TTL on profile data. Recommendations documented: add 30-day TTL, disclose in privacy policy, add "Clear my data" control, minimize stored fields.
-- [ ] **PT-6.2 — Minimise stored profile data (PARTIAL - code ready 2026-12-27):** [x] Created `src/js/privacy-controls.js` with 30-day auto-expiry for profile data (mp2g_fmp_inputs, mp2g_wizard_state, mp2g_waa_state). Implements `clearAllProfileData()`, `getStorageSummary()`, auto-cleanup on page load, and touch-to-extend on form use. Privacy dashboard renders data inventory with expiry countdown. [ ] Integrate privacy panel UI into privacy policy page or settings; [ ] update privacy policy to document storage (PT-6.3); [ ] test 30-day expiry behavior.
+- [x] **PT-6.2 — Minimise stored profile data (COMPLETE 2026-12-27):** [x] Created `src/js/privacy-controls.js` with 30-day auto-expiry for profile data (mp2g_fmp_inputs, mp2g_wizard_state, mp2g_waa_state). Implements `clearAllProfileData()`, `getStorageSummary()`, auto-cleanup on page load, and touch-to-extend on form use. [x] Created `src/pages/privacy-settings.html` with full privacy dashboard: shows stored data inventory with expiry countdown, "Clear All Data" button, consent preferences access, explains local-only storage and user rights. [ ] Update privacy policy to document storage (PT-6.3); [ ] test 30-day expiry behavior in production.
 - [ ] **PT-6.3 — Align privacy policy and runtime (PARTIAL).** Current measurement contract documents Sabilytics page views as always-on before the consent UI, while custom events are consent-gated. [ ] Legal/privacy review and [ ] policy/runtime alignment remain required; do not describe the whole analytics stack as consent-gated.
 - [x] **PT-6.4 — Analytics payload allowlist and sensitive-field rejection tests** are implemented in the central contract. Re-test when new event dimensions are added.
 - [ ] **PT-6.5 — Consent lifecycle and provider verification (PARTIAL).** [x] Sabilytics page-view requests and CSP were browser-verified on 2026-12-22. [x] **Consent event dispatch (2026-12-25):** `gr:consent:advertising:granted` event now fires when consent transitions to granted. See `TRAFFIC_GROWTH_FIXES_2026-12-25.md` and G-11; [x] **Advertising consent force-granted for testing (2026-12-27 TEMPORARY):** advertisingConsentState set to 'granted' on page load to diagnose ad rendering issues. Must revert after G-11 verification complete. [ ] Verify grant, denial, withdrawal, blocked storage and return visits for custom events and ad providers; [ ] AdSense and Monetag provider/account configuration must be verified; [ ] Adsterra native/SocialBar must be checked in fresh/incognito and consent-granted sessions; Smartlink stays manual.
