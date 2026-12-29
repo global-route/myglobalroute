@@ -1,0 +1,8 @@
+# Cloudflare Pages / Netlify style redirects
+# Consolidate duplicate pathway URLs to canonical /pages/pathways/ pattern
+
+# Redirect /pathways/<id>/ to /pages/pathways/<id>/
+/pathways/*  /pages/pathways/:splat  301
+
+# Legacy blog index redirect
+/pages/blog.html  /blog/  301
