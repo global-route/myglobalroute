@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /data/
 
 Sitemap: https://mypathway2global.org.uk/sitemap.xml

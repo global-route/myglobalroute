@@ -1,17 +1,79 @@
 # AdSense Eligibility & Low-Value Content Remediation Tasks
 
-**Created:** 2026-12-28  
-**Baseline audited:** `main` @ `4032cfb` (local, 1 commit ahead of `origin/main` @ `7d9ddba`)  
-**Fresh build verified:** `npm run build` → **400 HTML files** in `dist/` | `npm run validate:page-quality` → **FAILED (76 errors, 717 warnings)**  
-**Status:** `OPEN` — Action plan to resolve Google AdSense *"Low value content"* / *"Not eligible for ads serving"* blockers before re-submission.
+**Created:** 2026-12-28
+
+**Updated:** 2026-12-29 (current-state status reconciled against the worktree and fresh build checks)
+**Baseline status:** worktree at nested-repository HEAD `944ec38`, with active remediation changes in progress
+
+**Fresh build verified:** `2026-12-29` | `npm run build` → **400 HTML files** in `dist/` | `npm run validate:page-quality` → **1 error, 318 warnings** | `npm run sitemap:check` → **PASSED (299 URLs)**
+
+**Publisher / Author Attribution:** **Julius Oghenesuvwe** on behalf of **MyPathway2Global Org**
+**Overall status:** `PARTIALLY COMPLETE` — Several crawlability, consent, and indexing fixes are implemented; low-value content, ad-unit integrity, and remaining trust/content gaps must still be completed.
+
+> **Status rule:** `DONE` means the implementation and a reproducible code/build check confirm the task. `PARTIAL` means implementation exists but an acceptance criterion or a factual/runtime prerequisite remains open. `OPEN` means no sufficient implementation or verification evidence exists. Google approval is never inferred from passing local checks.
+>
+> The detailed `Verified Evidence` paragraphs below preserve the historical pre-remediation baseline. They are not current implementation claims. The task-level status line and “Current Remediation Status” matrix above control present-state reporting.
+
+## Current Remediation Status
+
+| Task | Status | Verified Current Evidence | Remaining Work |
+|---|---|---|---|
+| AS-1.1 — Duplicate `/pathways/<id>/` pages | **PARTIAL** | Legacy duplicate template is `noindex,follow` with a canonical to `/pages/pathways/<id>/`; evidence is filtered by `pathway.id` with `filterByPathway`; sitemap generation derives indexable URLs from built HTML and excludes noindex pages. | The URL pair is consolidated, but HTTP 301 redirect handling for every retired URL must be verified on the deployed origin. |
+| AS-1.2 — Thin canonical pathway pages | **PARTIAL** | Research-required pages emit `noindex,follow`; publishable pages render overview, requirements, filtered evidence, and official-source links. | Verify and enrich every indexed publishable pathway beyond boilerplate. Do not report the task as done based only on word-count scripts or template presence. |
+| AS-1.3 — Category archives and duplicate blog index | **PARTIAL** | Category and `/pages/blog.html` pages are `noindex,follow`; `/blog/` is indexable and shows a dynamic collection count. | Category pages remain JS-rendered shells and have not been converted to server-rendered `.njk` archives. |
+| AS-1.4 — Route-cluster HTML shells | **PARTIAL** | Valid `<head>`/`<body>` structure and canonical metadata now exist for funded-study and regional-skilled pages. | Both pages still start with “Loading pathways…” and depend on `/data/pathways.json`; add meaningful static editorial/route content or intentionally noindex/consolidate them. |
+| AS-1.5 — Country page boilerplate | **PARTIAL** | Countries with no publishable pathway emit `noindex,follow`, and country-specific summary blocks remain server-rendered. | Remove or replace residual repeated boilerplate and verify that every indexed country has accurate, substantial country-specific data and sources. |
+| AS-1.6 — Short posts and visible FAQs | **PARTIAL** | Blog template renders matching frontmatter FAQs visibly in `<details>` and emits matching FAQ JSON-LD. | Review/enrich short posts and 3 missing cover-image assets; add and verify accurate read-time data. |
+| AS-1.7 — Sparse interactive/tool pages | **PARTIAL** | Static tool pages and explanatory sections exist; the calculator still needs a consent-safe ad review. | Remove the ad-slot/AdSense/Monetag loader from workflow/form steps where ads are not allowed; complete static fallback content for every tool. |
+| AS-2.1 — Robots `/data/` crawlability | **DONE** | [public/robots.txt](/C:/github/mypathway/myglobalroute/public/robots.txt) allows `/` and contains no `/data/` disallow. | None. |
+| AS-2.2 — Sitemap integrity | **DONE** | Sitemap generator derives entries from `dist/`; validator checks duplicates and every `<loc>` target in `dist/`; current check passes 299 URLs. | Keep sitemap regeneration as a required release step; verify the final deployed origin separately. |
+| AS-3.1 — Consent and page blocking | **DONE** | Advertising/analytics consent both start `unknown`; initial page content is not inert; a Reject option persists denial; page-blocking/force-grant code is absent. | Add a Google-certified CMP before personalized ads in EEA/UK/CH if the final implementation cannot satisfy local requirements. |
+| AS-3.2 — Monetag/Adsterra/push ads | **PARTIAL** | Monetag adapter is now a no-op; root `sw.js` no longer installs push-ad behavior; `ads.txt` contains only the Google entry. | Remove remaining AdSense-unsafe references/loaders from production templates and confirm no Adsterra, push, popunder, vignette, or social-bar scripts execute on the live origin. |
+| AS-3.3 — AdSense loader, units, and CSP | **OPEN** | CSP includes AdSense/Google required hosts and the publisher script loader exists. | Replace `ad-slot-id` with numeric `data-ad-slot` values, map real dashboard unit IDs, remove unconfigured slots, and verify browser loading/CSP and live AdSense rendering. |
+| AS-4.1 — Privacy and legal disclosures | **PARTIAL** | Privacy policy now discloses Google AdSense, cookies, Sabilytics, opt-out settings, and privacy controls; terms/disclaimer/about were expanded. | Complete runtime-to-disclosure reconciliation, retention details, and owner/legal review; remove generic “no live advertising should be assumed” language if AdSense is active. |
+| AS-4.2 — Authorship and agency registry | **PARTIAL** | Named Person/Organization authorship is visible in the article template and organization context is added to About/index surfaces. | Remove or reverify the placeholder and “verified” agency registry entries; a sequential licence-looking format does not prove their validity. |
+
+---
+
+## AdSense Rejection Mirror (From Screenshots)
+
+> **Historical baseline:** The screenshot requirements and “Where Our Codebase Fails” cells below document the findings that initiated remediation. They are not a fresh pass on the current worktree.
+
+| Screenshot / Google Policy Source | Exact Requirement Flagged by Google | Where Our Codebase Fails | Mapped Task(s) |
+|---|---|---|---|
+| **AdSense Sites Page** (*"Needs attention" — **Low value content***) | Ownership ✅ **Verified**. Must provide *(1) authentic, high-quality information, tools, or services*, *(2) ongoing curation and structural maintenance*, *(3) genuine user interest*. | 75 broken duplicate pathway pages + 66/75 thin stubs; 129/368 sitemap 404s; stale `102 Posts` badge; missing `</head>`/`<body>` on 2 pages; generic org authorship. | `AS-1.1`–`AS-1.7`, `AS-2.2`, `AS-4.2` |
+| **AdSense Content & UX Guide** (*Provide enough unique content*) | Avoid doorway pages, pages with little/no content, and thin keyword pages. Keep content fresh & original. | 66/75 `/pages/pathways/*/` < 100w (avg 67w); 10 `research_required` stubs indexed; 7 category archives at 18w; 13 blog posts < 500w; `pathways-regional-skilled.html` (44w) & `pathways-funded-study.html` (57w). | `AS-1.2`, `AS-1.3`, `AS-1.4`, `AS-1.6` |
+| **AdSense Content & UX Guide** (*No duplicate content & embedded media*) | Do not duplicate content across pages; consolidate similar pages; minimize repeated long boilerplate; add substantial value around embedded videos. | `content/pathways.njk` dumps **all 226 evidence records** (~15,494w) onto all 75 `/pathways/*/` pages; duplicates `/pages/pathways/*/`; duplicate `/pages/blog.html` vs `/blog/`; identical boilerplate across 35 country pages; short posts (e.g. Malta 190w) embed YouTube iframes with minimal surrounding analysis. | `AS-1.1`, `AS-1.3`, `AS-1.5`, `AS-1.6` |
+| **AdSense Content & UX Guide** (*Good UX & navigation*) | Clear, working navigation; no links to missing pages (404s); consistent layout across browsers; content reachable without obstruction. | `content/pathways.njk` links to 404 `/content/blog/`; 129/368 sitemap URLs missing; `robots.txt` blocks `/data/`; full-page `inert` consent wall blocks crawlers & users; missing `</head>`/`<body>` on 2 pages. | `AS-1.1`, `AS-1.4`, `AS-2.1`, `AS-2.2`, `AS-3.1` |
+| **Search Console Manual Actions** (*Thin content / Spam policies*) | Avoid thin content with little/no added value, doorway pages, **structured data issues**, and hidden text/cloaking. | `blog-post.njk` emits `FAQPage` JSON-LD **without visible FAQ HTML**; `inert` modal obscures page content; stub pathway pages act like doorway pages. | `AS-1.2`, `AS-1.6`, `AS-3.1` |
+
+---
+
+## Stub Remediation Strategy (Enrich vs. Consolidate vs. `noindex`)
+
+> **Historical strategy table:** Counts and “current state” entries below were captured during the baseline audit. Cross-check against the task-level status matrix and rerun build/content measurements before using them as live facts.
+
+| Stub Group | Count | Current State | Fix Strategy |
+|---|---|---|---|
+| **Duplicate `/pathways/<id>/`** (`content/pathways.njk`) | 75 | Dumps all 226 evidence records (~15.5k w each), no canonical, broken `/content/blog/` link | **Fix Nunjucks filter + canonicalize + `noindex`** (consolidate canonical SEO authority onto `/pages/pathways/<id>/`, fix evidence filter so only that pathway's records render) |
+| **Pathway `research_required` stubs** (`/pages/pathways/<id>/`) | 10 | 30–60w blocker note, currently `index,follow` | **`noindex,follow`** until promoted to `publishable` with primary-source evidence and full editorial copy |
+| **Pathway `publishable` stubs** (`/pages/pathways/<id>/`) | 65 | Avg 67w in `<main>`, lacks context/evidence trail | **Fix template to include pathway's own filtered `migrationEvidence` trail, structured requirements, related country link & editorial context** (and `noindex,follow` any thin record lacking sufficient content until enriched) |
+| **0-pathway Country pages** (`RU`, `BG`, `HR`, `GY`, `OM`) | 5 | Mostly generic boilerplate + blocker | **`noindex,follow`** until >= 1 publishable pathway exists |
+| **JS-only category archives** (`blog-category-*.html`) | 7 | 18w static `<main>`, JS blocked by `robots.txt` | **Unblock `/data/` in `robots.txt`** + add **`noindex,follow`** (or convert to SSR `.njk` archive pages) so Google doesn't index 18-word shells |
+| **Duplicate blog index** (`pages/blog.html`) | 1 | 50w static shell duplicating `/blog/` | **`noindex,follow` + canonical to `/blog/`**; remove ad scripts from `pages/blog.html` |
+| **Broken route-cluster pages** (`pathways-regional-skilled.html`, `pathways-funded-study.html`) | 2 | Missing `</head>`/`<body>`, 44–57w JS shell | **Fix HTML structure (`</head><body>`)** + add static editorial overview/methodology context + unblock `/data/` |
+| **Short country-audit & guide MD posts** | 12 | 190–398w MD body (e.g. Malta embeds YouTube iframe with 190w text) | **Enrich** to 600+ words (fees, documents, steps, rejection risks, clickable sources) + render `faqs` visibly via `blog-post.njk` + compute honest `readTime` |
+| **Legal stubs** (`terms.html`, `disclaimer.html`, `privacy.html`) | 3 | 82w / 108w / 363w, missing AdSense/Sabilytics disclosures | **Expand** with real AdSense/cookie/Sabilytics/opt-out disclosures, governing terms, liability, accuracy standards, and link to `privacy-settings.html` |
 
 ---
 
 ## Summary of Verified Findings
 
+> **Historical baseline only:** The findings below describe the pre-remediation audit used to create this task register. Use the “Current Remediation Status” matrix and task-level `DONE/PARTIAL/OPEN` lines above for present status. Do not compare the old numerical baseline with the latest build unless the test is rerun and documented.
+
 | Area | Verified Symptom in Codebase & Fresh Build | Primary AdSense Impact |
 |---|---|---|
-| **1. Thin & Stub Pages** | 66/75 `/pages/pathways/*/` < 100w (avg 67w); 7 `blog-category-*.html` at 18w; `pathways-regional-skilled.html` (44w) & `pathways-funded-study.html` (57w) missing `</head>`/`<body>`; 8 blog MD files < 300w | **"Low value content"** rejection due to high ratio of thin/empty indexable pages |
+| **1. Thin & Stub Pages** | 66/75 `/pages/pathways/*/` < 100w (avg 67w); 7 `blog-category-*.html` at 18w; `pathways-regional-skilled.html` (44w) & `pathways-funded-study.html` (57w) missing `</head>`/`<body>`; 8 blog MD files < 300w | **"Low value content"** rejection due to high ratio of thinx/empty indexable pages |
 | **2. Duplicate & Broken Pathway Templates** | `content/pathways.njk` uses Jinja2 `selectattr`, dumping all 226 evidence records (~15,494w avg) onto all 75 `/pathways/*/` pages with **no canonical tag** (75 errors in `validate:page-quality`), duplicating `/pages/pathways/*/` | **Massive duplicate boilerplate** across 75 URLs + 3-way overlap with `/pathways/<country>/<slug>/` |
 | **3. Crawlability & Sitemap Parity** | `public/robots.txt` blocks `/data/`; **129 of 368** URLs in `public/sitemap.xml` are **404s in `dist/`**; duplicate blog indexes (`/blog/` vs `/pages/blog.html`) | **Empty JS-rendered pages** to crawlers + Google Search Console 404/indexing errors |
 | **4. Consent Wall & Force-Grant** | `src/js/analytics.js` blocks the entire page (`inert = true` + backdrop) with no Reject button, while temporarily force-granting `advertisingConsentState = 'granted'` | **Crawler/reviewer obstruction** + non-compliant consent UX / missing certified IAB TCF CMP |
@@ -24,6 +86,7 @@
 ## Part 1 — Low-Value Content, Thin Pages & Template Duplication
 
 ### Task AS-1.1 — Eliminate Duplicate & Broken `/pathways/<id>/` Dump (`content/pathways.njk`)
+* **Status:** `PARTIAL`
 * **Verified Evidence:**
   * `content/pathways.njk` (generates 75 pages at `/pathways/<id>/index.html`):
     * Line 62 uses Jinja2 syntax `selectattr("pathwayId", "equalto", pathway.id) | list`, which fails in Nunjucks and dumps **all 226 `migrationEvidence.records`** onto every single pathway page (**15,494 words average, up to 16,126 words**, verified in `dist/pathways/GB-student/index.html` containing 226 `.evidence-item` blocks).
@@ -39,6 +102,7 @@
   * Zero duplicate pathway URL pairs; each pathway renders only its own evidence records; `validate:page-quality` has 0 missing canonical errors on pathway pages.
 
 ### Task AS-1.2 — Fix or `noindex` 75 Thin `/pages/pathways/<id>/` Stub Pages (`content/pathways/pathway.njk`)
+* **Status:** `PARTIAL`
 * **Verified Evidence:**
   * All 75 `/pages/pathways/<id>/index.html` pages are marked `<meta name="robots" content="index,follow">`.
   * Fresh `dist/` word counts in `<main>`: **min 30w, max 226w, avg 67w**; **66 of 75 < 100w**; **74 of 75 < 200w**.
@@ -50,6 +114,7 @@
   * Zero indexed pages under `/pages/pathways/` with `< 300` unique words in `<main>`.
 
 ### Task AS-1.3 — Fix JS-Only Empty Category Archives (`src/pages/blog-category-*.html`) & Duplicate Blog Index
+* **Status:** `PARTIAL`
 * **Verified Evidence:**
   * All 7 category archive pages (`blog-category-business-playbooks.html`, `blog-category-case-studies.html`, `blog-category-country-audits.html`, `blog-category-guides.html`, `blog-category-policy-updates.html`, `blog-category-professional-playbooks.html`, `blog-category-student-playbooks.html`) have **18 words in `<main>`** statically and fetch `/data/blog-posts.json` via `category-loader.js` (which is blocked by `robots.txt`).
   * `src/pages/blog.html` has **50 words in `<main>`** statically (JS-loaded via `blog-loader.js`), loads `monetag-adapter.js` + `admob-loader.js`, and duplicates `/blog/` (`content/blog/index.njk`, 10,711w server-rendered).
@@ -61,6 +126,7 @@
   * All category archives contain full server-rendered post cards (> 250 words) without requiring JS; only one canonical blog index (`/blog/`).
 
 ### Task AS-1.4 — Fix Broken HTML & Empty Shells on `pathways-regional-skilled.html` and `pathways-funded-study.html`
+* **Status:** `PARTIAL`
 * **Verified Evidence:**
   * `src/pages/pathways-regional-skilled.html` (**44w** in `<main>`) and `src/pages/pathways-funded-study.html` (**57w** in `<main>`):
     * Both are **missing `</head>` and `<body>` closing/opening tags** between line 15 (`<script type="application/ld+json">...`) and line 16 (`<a href="#main" class="skip-link">...`).
@@ -72,6 +138,7 @@
   * Valid HTML structure (`</head><body>`); pathways render statically in `dist/` with > 400 words.
 
 ### Task AS-1.5 — De-Boilerplate Country Pages (`content/countries.njk`)
+* **Status:** `PARTIAL`
 * **Verified Evidence:**
   * All 35 country pages (`/pages/countries/<ID>/`) average **411 words** in `<main>` (345–580w).
   * The *"Common rejection reasons"* (6 generic bullets) and *"Typical application timeline"* (4 generic steps, with only 4 country-specific sentences for DE/CA/GB/AU) are **identical boilerplate across all 35 countries**. Countries with 0 publishable pathways (`RU`, `BG`, `HR`, `GY`, `OM`) consist almost entirely of boilerplate plus a single blocker note.
@@ -82,6 +149,7 @@
   * Zero `0-publishable-pathway` country pages indexed; all remaining country pages have country-specific data and links to matching blog audits/guides.
 
 ### Task AS-1.6 — Enrich Short Blog Posts & Render `faqs` Visibly (`content/blog/` & `blog-post.njk`)
+* **Status:** `PARTIAL`
 * **Verified Evidence:**
   * 13 blog posts in `dist/` have `< 500` words in `<main>`; 8 markdown files have `< 300` words in body:
     * `content/blog/country-audits/malta/malta-visa-from-nigeria-2026.md` (190w MD / 283w `<main>`, claims `readTime: "8 min"`)
@@ -101,6 +169,7 @@
   * All 183 blog posts have `>= 500` words of visible body content, accurate read times, and visible FAQ sections matching JSON-LD.
 
 ### Task AS-1.7 — Handle Sparse Interactive Tool Pages (`countries.html`, `calculator.html`, `work-abroad-agent.html`, `find-mypathway.html`, `visa-wizard.html`)
+* **Status:** `PARTIAL`
 * **Verified Evidence:**
   * Static `<main>` word counts before JS runs: `pages/countries.html` (201w), `pages/work-abroad-agent.html` (246w), `pages/calculator.html` (251w), `pages/find-mypathway.html` (356w), `pages/visa-wizard.html` (380w).
   * Note: `ADSENSE_STRATEGY.md` explicitly states AdSense should be **OFF** on Find My Route, Calculator inputs, Search, and Forms—yet `calculator.html` loads `admob-loader.js` + `monetag-adapter.js`, and `find-mypathway.html`, `visa-wizard.html`, `countries.html` load `monetag-adapter.js`.
@@ -115,6 +184,7 @@
 ## Part 2 — Crawlability, `robots.txt` & Sitemap Integrity
 
 ### Task AS-2.1 — Remove `Disallow: /data/` from `public/robots.txt`
+* **Status:** `DONE`
 * **Verified Evidence:**
   * `public/robots.txt` line 3 blocks `Disallow: /data/`.
   * At least 7 public JS modules (`app.js`, `blog-loader.js`, `category-loader.js`, `featured-videos.js`, `find-mypathway.js`, `search-modal.js`, `wizard-engine.js`, `work-abroad-agent.js`) fetch `/data/*.json` to populate visible page content.
@@ -124,6 +194,7 @@
   * `public/robots.txt` allows `/data/` (and `/js/`, `/css/`, `/assets/`).
 
 ### Task AS-2.2 — Fix 129 Broken/404 URLs in `public/sitemap.xml` & Strengthen `validate-sitemap-parity.js`
+* **Status:** `DONE`
 * **Verified Evidence:**
   * Checking all 368 `<loc>` entries in `public/sitemap.xml` against fresh `dist/` reveals **129 missing URLs (35% 404 rate!)**:
     * **1** `/pages/privacy-policy` (`scripts/generate-sitemap.js:23` — actual file is `/pages/privacy.html`).
@@ -144,6 +215,7 @@
 ## Part 3 — Consent Wall, Competing Ad Networks, AdSense Code & CSP
 
 ### Task AS-3.1 — Revert Force-Grant Consent & Remove Full-Page Blocking Modal (`src/js/analytics.js`)
+* **Status:** `DONE`
 * **Verified Evidence:**
   * Commit `4361b50` (live on `origin/main`) in `src/js/analytics.js`:
     * Line 43: `let advertisingConsentState = 'granted';`
@@ -156,6 +228,7 @@
   * Content is 100% visible and interactive (`inert` not set on page content) on initial load; advertising scripts never fire without explicit consent; users can reject without losing site access.
 
 ### Task AS-3.2 — Disable Monetag & Adsterra During AdSense Review (`monetag-adapter.js`, `adsterra-adapter.js`, `sw.js`, `ads.txt`)
+* **Status:** `PARTIAL`
 * **Verified Evidence:**
   * `src/js/monetag-adapter.js` loads MultiTag (`quge5.com`), In-Page Push (`nap5k.com`), Vignette Banner (`n6wxm.com`), and **OnClick Popunder (`al5sm.com`)**.
   * `src/js/adsterra-adapter.js` loads Native + Social Bar (`bauval.org`).
@@ -169,6 +242,7 @@
   * Zero popunders, vignettes, social bars, or push-ad service workers load anywhere on the site; no provider conflict on `setAdProvider`.
 
 ### Task AS-3.3 — Fix AdSense Loader, Unit IDs, Placement Scope & CSP (`admob-loader.js`, templates, `public/_headers`)
+* **Status:** `OPEN`
 * **Verified Evidence:**
   * `src/js/admob-loader.js` line 27 uses `ins.dataset.adSlotId = slotId` (invalid attribute; AdSense requires `data-ad-slot="<numeric-id>"`).
   * `adsbygoogle.js` is never in static `<head>` HTML (breaks automated site-verification crawlers if consent blocks JS injection).
@@ -187,6 +261,7 @@
 ## Part 4 — Trust, Privacy Policy & YMYL E-E-A-T Signals
 
 ### Task AS-4.1 — Update Privacy Policy & Legal Pages (`privacy.html`, `terms.html`, `disclaimer.html`, `privacy-settings.html`)
+* **Status:** `PARTIAL`
 * **Verified Evidence:**
   * `src/pages/privacy.html` (363w) does **not** disclose Google AdSense, DoubleClick cookies, third-party ad networks, or **Sabilytics** (which loads in `<head>` on every page before consent), lacks required Google Ad Settings / YourAdChoices opt-out links, contains draft disclaimer text on line 61, and does not wire `src/js/privacy-controls.js`.
   * `src/pages/terms.html` (82w) and `src/pages/disclaimer.html` (108w) are minimal stubs (`< 150` words).
@@ -198,12 +273,13 @@
   * Privacy policy satisfies AdSense required disclosures and aligns 100% with actual runtime scripts.
 
 ### Task AS-4.2 — Strengthen Editorial Authorship, About Page & Agent Registry Hygiene (`blog-post.njk`, `about.html`, `agents.json`)
+* **Status:** `PARTIAL`
 * **Verified Evidence:**
   * `src/templates/blog-post.njk` lines 40–43 hardcodes `Organization` authorship (`"MyPathway2Global"`) rather than named authors/reviewers.
   * `src/pages/about.html` describes methodology well (668w) but names no editorial team, reviewers, or operating entity/address.
   * `src/data/agents.json` contains a `_template` object alongside 3 `"verified"` entries with sequential placeholder-style licence numbers (`DE-REG-2024-001`, `CA-ONT-2024-567`, `UK-REC-2024-089`).
 * **Fix:**
-  1. Add editorial/reviewer attribution, last-verified dates, and clear editorial policy/fact-checking methodology on `about.html` and `blog-post.njk`.
+  1. Add editorial/reviewer attribution naming **Julius Oghenesuvwe** (Founder & Editor, on behalf of **MyPathway2Global Org**) in `src/templates/blog-post.njk` (`Person` author + `Organization` publisher JSON-LD and visible byline), `src/pages/about.html`, and `src/index.html` (`Organization` schema with founder).
   2. Audit `src/data/agents.json` and remove or set `verificationStatus: "pending"` on any placeholder/unverified entries (also tracked in `OWNER_BACKLOG.md`).
 * **Acceptance Criteria:**
   * No placeholder agency records surfaced in UI; clear editorial provenance and contact/entity transparency across About and Blog templates.
@@ -215,9 +291,16 @@
 1. **Immediate (Policy & Crawl Blockers):** `AS-3.1` (consent wall/force-grant) → `AS-3.2` (disable Monetag/Adsterra/push SW) → `AS-2.1` (`robots.txt`) → `AS-3.3` (AdSense loader + CSP).
 2. **Low-Value Content & Sitemap Cleanup:** `AS-1.1` (fix `content/pathways.njk` duplicate dump) → `AS-1.2` (`noindex`/enrich pathway stubs) → `AS-1.3` & `AS-1.4` (fix HTML & SSR category/route pages) → `AS-2.2` (fix `generate-sitemap.js` 129 404s) → `AS-1.5` & `AS-1.6` (enrich short posts, render `faqs`, `noindex` 0-pathway countries) → `AS-1.7`.
 3. **Trust & E-E-A-T:** `AS-4.1` → `AS-4.2`.
-4. **Release Verification Gate (run before re-requesting AdSense review):**
-   * `npm run build`
-   * `npm run validate:page-quality` → **0 errors**
-   * `npm run sitemap:check` → **0 missing URLs in `dist/`**
-   * `npm run verify` → **all checks green**
-   * Browser incognito audit on live `https://mypathway2global.org.uk`: verify non-blocking consent UI, zero Monetag/Adsterra/popunder/SW requests, zero CSP errors, valid `ads.txt`, and AdSense `<ins data-ad-slot="<numeric>">` rendering on editorial posts.
+4. **Release Verification Gate (must run before re-requesting AdSense review):**
+   * `npm run build` → **PASSED; 400 HTML files generated**
+   * `npm run validate:page-quality` → **OPEN; 1 canonical error on `pages/404.html` plus 318 warnings**
+   * `npm run sitemap:check` → **PASSED; 299 URLs, zero missing in `dist/`**
+   * `npm run verify` → **OPEN; targeted tests and full repository verification still require a clean rerun**
+   * Missing cover-image test → **OPEN; `finland-specialist`, `norway-skilled-worker`, and `sweden-standard-work-permit` images are missing**
+   * Live-origin browser audit → **OPEN; verify non-blocking consent, zero active third-party ad networks/push requests, zero CSP violations, valid `ads.txt`, and real numeric AdSense units**
+
+## Re-Review Readiness
+
+**NOT READY**
+
+Do not submit or re-submit for AdSense review until all `OPEN` items and all blocking `PARTIAL` items are resolved and the release verification gate is rerun. Passing build, sitemap, and consent tests does not prove that Google will approve the site.

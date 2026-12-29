@@ -24,7 +24,7 @@
       ins.className = 'adsbygoogle';
       ins.style.display = 'block';
       ins.dataset.adClient = PUBLISHER_ID;
-      ins.dataset.adSlotId = slotId;
+      ins.dataset.adSlot = slotId;
       ins.dataset.adFormat = 'auto';
       ins.dataset.fullWidthResponsive = 'true';
       host.appendChild(ins);

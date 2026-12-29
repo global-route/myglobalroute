@@ -2,27 +2,9 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const root = path.join(__dirname, '..');
-const { getProductCounts } = require('../src/data/product-counts');
-const counts = getProductCounts(root);
+const distDir = path.join(root, 'dist');
+const baseUrl = 'https://mypathway2global.org.uk';
 
-// Also count ALL markdown files (including untracked)
-const glob = require('node:fs');
-const contentPath = path.join(root, 'content', 'blog');
-function countAllMdFiles(dir) {
-  let count = 0;
-  const items = glob.readdirSync(dir, { withFileTypes: true });
-  for (const item of items) {
-    if (item.isDirectory()) {
-      count += countAllMdFiles(path.join(dir, item.name));
-    } else if (item.name.endsWith('.md')) {
-      count++;
-    }
-  }
-  return count;
-}
-const actualMdCount = countAllMdFiles(contentPath);
-
-// Read sitemap
 const sitemapPath = path.join(root, 'public', 'sitemap.xml');
 if (!fs.existsSync(sitemapPath)) {
   console.error('ERROR: public/sitemap.xml does not exist');
@@ -33,31 +15,12 @@ const sitemap = fs.readFileSync(sitemapPath, 'utf8');
 const urlMatches = sitemap.match(/<loc>([^<]+)<\/loc>/g) || [];
 const sitemapUrls = urlMatches.map(match => match.replace(/<\/?loc>/g, ''));
 
-// Count blog URLs in sitemap
-const blogUrls = sitemapUrls.filter(url => url.includes('/blog/') && url !== sitemapUrls.find(u => u.endsWith('/blog/')));
-
 console.log('SITEMAP PARITY CHECK');
 console.log('===================');
 console.log(`Total URLs in sitemap: ${sitemapUrls.length}`);
-console.log(`Blog post URLs in sitemap: ${blogUrls.length}`);
-console.log(`Blog markdown files (product counts): ${counts.articleCount}`);
-console.log(`Blog markdown files (actual count): ${actualMdCount}`);
-console.log('');
 
 const errors = [];
 const warnings = [];
-
-// Check if blog post count matches actual markdown files
-if (blogUrls.length !== actualMdCount) {
-  const diff = actualMdCount - blogUrls.length;
-  warnings.push(`Blog post count mismatch: ${blogUrls.length} URLs in sitemap vs ${actualMdCount} markdown files (${diff > 0 ? `${diff} missing` : `${Math.abs(diff)} extra`})`);
-}
-
-// Check for minimum expected URLs (pages + countries + pathways + blog)
-const minExpectedUrls = 15 + 35 + 130 + actualMdCount; // ~15 static pages, 35 countries, 65*2 pathways, actual MD files
-if (sitemapUrls.length < minExpectedUrls) {
-  warnings.push(`Total URL count seems low: ${sitemapUrls.length} vs expected minimum ~${minExpectedUrls}`);
-}
 
 // Check for duplicate URLs
 const urlCounts = {};
@@ -69,23 +32,35 @@ if (duplicates.length > 0) {
   errors.push(`Duplicate URLs in sitemap: ${duplicates.map(([url, count]) => `${url} (${count}x)`).join(', ')}`);
 }
 
+// Verify every <loc> resolves to a real file in dist/ (when dist/ exists)
+if (fs.existsSync(distDir)) {
+  const missing = [];
+  for (const url of sitemapUrls) {
+    const rel = url.replace(baseUrl, '').replace(/^\/+/, '');
+    let exists = false;
+    if (!rel) exists = fs.existsSync(path.join(distDir, 'index.html'));
+    else if (rel.endsWith('/')) exists = fs.existsSync(path.join(distDir, rel, 'index.html'));
+    else exists = fs.existsSync(path.join(distDir, rel)) || fs.existsSync(path.join(distDir, `${rel}.html`)) || fs.existsSync(path.join(distDir, rel, 'index.html'));
+    if (!exists) missing.push(url);
+  }
+  if (missing.length > 0) {
+    errors.push(`${missing.length} sitemap URL(s) missing in dist/: ${missing.slice(0, 10).join(', ')}${missing.length > 10 ? ' ...' : ''}`);
+  } else {
+    console.log('✅ All sitemap URLs resolve to real files in dist/');
+  }
+} else {
+  warnings.push('dist/ directory not found; skipped file-existence verification');
+}
+
 if (errors.length > 0) {
   console.error('ERRORS:');
   errors.forEach(err => console.error(`  ❌ ${err}`));
-  console.log('');
+  process.exit(1);
 }
 
 if (warnings.length > 0) {
   console.warn('WARNINGS:');
   warnings.forEach(warn => console.warn(`  ⚠️  ${warn}`));
-  console.log('');
 }
 
-if (errors.length === 0 && warnings.length === 0) {
-  console.log('✅ SITEMAP PARITY CHECK PASSED');
-} else if (errors.length > 0) {
-  console.error('❌ SITEMAP PARITY CHECK FAILED');
-  process.exit(1);
-} else {
-  console.warn('⚠️  SITEMAP PARITY CHECK PASSED WITH WARNINGS');
-}
+console.log('✅ SITEMAP PARITY CHECK PASSED');

@@ -1,33 +1,20 @@
-/* Adsterra native and social-bar placements — consent-aware. */
+/**
+ * Adsterra adapter — disabled during Google AdSense policy review.
+ *
+ * Native ads and social bar scripts are intentionally paused to comply with
+ * Google Better Ads Standards and prevent provider conflicts with AdSense.
+ */
 (function (root) {
   'use strict';
 
-  const NATIVE_SCRIPT = 'https://bauval.org/21/7cf6f927186abea0c8c7cbcc8ccd4195d';
-  const NATIVE_CONTAINER = 'container-7cf6f927186abea0c8c7cbcc8ccd4195d';
-  const SOCIAL_BAR_SCRIPT = 'https://bauval.org/14/c86cb227133a9244abcced169d5dbf8f';
-  // Smartlink is intentionally not activated automatically: Adsterra Smartlinks
-  // require a deliberate user-facing link placement.
-  const SMARTLINK_URL = 'https://araphn.org/4/3d445bf5453280793a68e94bed64b823';
-  let loaded = false;
+  const adapter = Object.freeze({
+    mount() {
+      return false;
+    }
+  });
 
-  function loadScript(src, dataset) {
-    if (document.querySelector(`script[src="${src}"]`)) return;
-    const script = document.createElement('script');
-    script.async = true;
-    script.src = src;
-    Object.entries(dataset || {}).forEach(([key, value]) => {
-      script.dataset[key] = value;
-    });
-    document.head.appendChild(script);
-  }
-
-  function mountNative() {
-    if (document.getElementById(NATIVE_CONTAINER)) return;
-    const host = document.querySelector('[data-ad-slot="ad_article_top"]')
-      || document.querySelector('[data-ad-slot]');
-    if (!host) return;
-    loadScript(NATIVE_SCRIPT, { cfasync: 'false' });
-    const container = document.createElement('div');
+  root.GlobalRoute = root.GlobalRoute || {};
+  root.GlobalRoute.AdsterraAdapter = adapter;
     container.id = NATIVE_CONTAINER;
     host.hidden = false;
     host.replaceChildren(container);

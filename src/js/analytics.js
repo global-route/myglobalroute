@@ -39,7 +39,7 @@
 
   const SENSITIVE_KEYS = /(?:email|phone|mobile|address|passport|document|name|dob|birth|nationality|salary|income|expense|savings|budget|identity|token|cookie|ip)/i;
   let consentState = 'unknown';
-  let advertisingConsentState = 'granted'; // TEMPORARY: Auto-grant for ad testing (TODO: Revert to 'unknown' after G-11 verification)
+  let advertisingConsentState = 'unknown';
   let provider = null;
 
   function isKnownEvent(eventName) {
@@ -83,15 +83,6 @@
     } catch (_) {}
     if (storedAnalytics && ['granted', 'denied'].includes(storedAnalytics)) setConsent(storedAnalytics);
     if (storedAdvertising && ['granted', 'denied'].includes(storedAdvertising)) setAdvertisingConsent(storedAdvertising);
-    // TEMPORARY: Force advertising consent to 'granted' for ad testing
-      // TODO: Remove this after G-11 verification complete
-      if (!storedAdvertising || storedAdvertising === 'unknown') {
-        setAdvertisingConsent('granted');
-        try {
-          window.localStorage.setItem(advertisingKey, 'granted');
-        } catch (_) {}
-      }
-      if (advertisingConsentState === 'granted') loadAdsterraAdapter();
 
     const mount = document.body;
     if (!mount) return;
@@ -110,9 +101,6 @@
           syncConsentInputs(panel);
           panel.hidden = false;
           settings.hidden = true;
-          document.body?.classList.add('analytics-consent-required');
-          updateConsentBackdrop(true);
-          updateConsentPageBlocking(true);
           panel.querySelector('[data-consent-option="analytics"]')?.focus();
         }
       });
@@ -125,37 +113,38 @@
       banner.setAttribute('role', 'region');
       banner.setAttribute('aria-label', 'Analytics and advertising preferences');
       banner.setAttribute('aria-live', 'polite');
-      banner.innerHTML = '<p>Allow analytics measurement to continue. Advertising storage is optional and can remain off.</p><div class="consent-options"><label><input type="checkbox" data-consent-option="analytics"> Allow analytics measurement</label><label><input type="checkbox" data-consent-option="advertising"> Allow advertising storage and eligible ad placements</label></div><p id="analytics-consent-error" role="alert" hidden>Analytics consent is required to continue.</p><div class="consent-actions"><button type="button" data-save-consent>Allow and continue</button></div>';
+      banner.innerHTML = '<p>We use optional analytics and advertising storage to improve MyPathway2Global. You can browse all migration guides without accepting optional cookies.</p><div class="consent-options"><label><input type="checkbox" data-consent-option="analytics"> Allow analytics measurement</label><label><input type="checkbox" data-consent-option="advertising"> Allow advertising storage and eligible ad placements</label></div><div class="consent-actions"><button type="button" data-reject-consent>Reject optional</button><button type="button" data-save-consent>Save preferences</button></div>';
       mount.appendChild(banner);
     }
 
     syncConsentInputs(banner);
 
+    const rejectButton = banner.querySelector('[data-reject-consent]');
+    if (rejectButton && rejectButton.dataset.consentBound !== 'true') {
+      rejectButton.dataset.consentBound = 'true';
+      rejectButton.addEventListener('click', () => {
+        persistConsentChoices('denied', 'denied', analyticsKey, advertisingKey, banner, settings);
+      });
+    }
+
     const saveButton = banner.querySelector('[data-save-consent]');
     if (saveButton && saveButton.dataset.consentBound !== 'true') {
       saveButton.dataset.consentBound = 'true';
       saveButton.addEventListener('click', () => {
-        const analyticsAllowed = banner.querySelector('[data-consent-option="analytics"]')?.checked;
-        const error = banner.querySelector('#analytics-consent-error');
-        if (!analyticsAllowed) {
-          if (error) error.hidden = false;
-          banner.querySelector('[data-consent-option="analytics"]')?.focus();
-          return;
-        }
-        if (error) error.hidden = true;
-        const analyticsChoice = 'granted';
+        const analyticsChoice = banner.querySelector('[data-consent-option="analytics"]')?.checked ? 'granted' : 'denied';
         const advertisingChoice = banner.querySelector('[data-consent-option="advertising"]')?.checked ? 'granted' : 'denied';
         persistConsentChoices(analyticsChoice, advertisingChoice, analyticsKey, advertisingKey, banner, settings);
       });
     }
 
-    const requiresChoice = consentState !== 'granted';
+    const requiresChoice = !['granted', 'denied'].includes(consentState);
     banner.hidden = !requiresChoice;
     settings.hidden = requiresChoice;
     settings.setAttribute('aria-label', `Privacy settings; analytics ${consentState}, advertising ${advertisingConsentState}`);
-    document.body?.classList.toggle('analytics-consent-required', requiresChoice);
-    updateConsentBackdrop(requiresChoice);
-    updateConsentPageBlocking(requiresChoice);
+    // Never block page content or crawlers with a full-screen inert overlay.
+    document.body?.classList.remove('analytics-consent-required');
+    updateConsentBackdrop(false);
+    updateConsentPageBlocking(false);
   }
 
   function updateConsentBackdrop(required) {
@@ -208,18 +197,7 @@
     updateConsentBackdrop(false);
     updateConsentPageBlocking(false);
     root.GlobalRoute?.Monetization?.refreshAfterConsent?.();
-    if (advertisingChoice === 'granted') loadAdsterraAdapter();
     settings.focus();
-  }
-
-  function loadAdsterraAdapter() {
-    if (typeof document === 'undefined') return;
-    if (document.querySelector('script[data-adsterra-adapter]')) return;
-    const script = document.createElement('script');
-    script.defer = true;
-    script.dataset.adsterraAdapter = '1';
-    script.src = '/js/adsterra-adapter.js?v=2';
-    document.head.appendChild(script);
   }
 
   function setConsent(state) {
@@ -242,14 +220,13 @@
     const previousState = advertisingConsentState;
     advertisingConsentState = state;
     if (provider && typeof provider.setAdvertisingConsent === 'function') provider.setAdvertisingConsent(state);
-    
-    // Dispatch custom event when consent is granted
+
     if (state === 'granted' && previousState !== 'granted' && typeof window !== 'undefined') {
-      window.dispatchEvent(new CustomEvent('gr:consent:advertising:granted', { 
-        detail: { previousState, newState: state } 
+      window.dispatchEvent(new CustomEvent('gr:consent:advertising:granted', {
+        detail: { previousState, newState: state }
       }));
     }
-    
+
     return advertisingConsentState;
   }
 
@@ -310,7 +287,6 @@
 
   root.GlobalRoute = root.GlobalRoute || {};
   root.GlobalRoute.Analytics = api;
-  // Consent controls must work on pages that use analytics without app.js too.
   if (typeof document !== 'undefined') {
     const initializeConsent = () => api.initConsentUI();
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initializeConsent, { once: true });

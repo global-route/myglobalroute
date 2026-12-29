@@ -60,6 +60,10 @@ module.exports = function(eleventyConfig) {
     const excerpt = content.substring(0, 200);
     return excerpt.substring(0, excerpt.lastIndexOf(" ")) + "...";
   });
+  eleventyConfig.addFilter("filterByPathway", (records, pathwayId) => {
+    if (!Array.isArray(records)) return [];
+    return records.filter(record => record && record.pathwayId === pathwayId);
+  });
 
   return {
     dir: {

@@ -2,115 +2,83 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const root = path.join(__dirname, '..');
+const distDir = path.join(root, 'dist');
 const baseUrl = 'https://mypathway2global.org.uk';
 
-// Read data sources
-const countries = JSON.parse(fs.readFileSync(path.join(root, 'src/data/countries.json'), 'utf8')).countries;
-const pathways = JSON.parse(fs.readFileSync(path.join(root, 'src/data/pathways.json'), 'utf8')).pathways;
-const blogPosts = JSON.parse(fs.readFileSync(path.join(root, 'src/data/blog-posts.json'), 'utf8'));
+if (!fs.existsSync(distDir)) {
+  console.error('ERROR: dist/ does not exist. Run "npm run build" before generating sitemap.xml.');
+  process.exit(1);
+}
 
-// Static pages
-const staticPages = [
-  { loc: '/', priority: 1.0, changefreq: 'weekly' },
-  { loc: '/pages/find-mypathway', priority: 0.9, changefreq: 'weekly' },
-  { loc: '/pages/visa-wizard', priority: 0.9, changefreq: 'weekly' },
-  { loc: '/pages/countries', priority: 0.9, changefreq: 'weekly' },
-  { loc: '/pages/calculator', priority: 0.9, changefreq: 'monthly' },
-  { loc: '/pages/work-abroad-agent', priority: 0.8, changefreq: 'monthly' },
-  { loc: '/pages/about', priority: 0.7, changefreq: 'monthly' },
-  { loc: '/pages/faq', priority: 0.7, changefreq: 'monthly' },
-  { loc: '/pages/contact', priority: 0.7, changefreq: 'monthly' },
-  { loc: '/pages/privacy-policy', priority: 0.5, changefreq: 'yearly' },
-  { loc: '/pages/disclaimer', priority: 0.5, changefreq: 'yearly' },
-  { loc: '/pages/student-playbook', priority: 0.8, changefreq: 'monthly' },
-  { loc: '/pages/professional-playbook', priority: 0.8, changefreq: 'monthly' },
-  { loc: '/pages/business-playbook', priority: 0.8, changefreq: 'monthly' },
-  { loc: '/blog/', priority: 0.9, changefreq: 'daily' }
-];
-
-// Generate sitemap entries
-const entries = [];
-
-// Add static pages
-staticPages.forEach(page => {
-  entries.push({
-    loc: `${baseUrl}${page.loc}`,
-    lastmod: new Date().toISOString().split('T')[0],
-    changefreq: page.changefreq,
-    priority: page.priority
-  });
-});
-
-// Add country pages
-countries.forEach(country => {
-  entries.push({
-    loc: `${baseUrl}/pages/countries/${country.id}/`,
-    lastmod: new Date().toISOString().split('T')[0],
-    changefreq: 'monthly',
-    priority: 0.8
-  });
-});
-
-// Add pathway pages (publishable only)
-pathways.filter(p => p.status === 'publishable').forEach(pathway => {
-  entries.push({
-    loc: `${baseUrl}/pathways/${pathway.id}/`,
-    lastmod: new Date().toISOString().split('T')[0],
-    changefreq: 'monthly',
-    priority: 0.8
-  });
-  entries.push({
-    loc: `${baseUrl}/pages/pathways/${pathway.id}/`,
-    lastmod: new Date().toISOString().split('T')[0],
-    changefreq: 'monthly',
-    priority: 0.7
-  });
-});
-
-// Add blog posts
-blogPosts.forEach(post => {
-  const slug = post.slug || post.id;
-  const category = post.category.toLowerCase().replace(/\s+/g, '-');
-  
-  // Determine blog URL structure based on category
-  let blogUrl;
-  if (category === 'country-audits') {
-    // Country audits: /blog/country-audits/{country}/{slug}/
-    const country = post.country?.toLowerCase().replace(/\s+/g, '-') || 'general';
-    blogUrl = `/blog/country-audits/${country}/${slug}/`;
-  } else if (category === 'professional-playbooks' || category === 'student-playbooks' || category === 'business-playbooks') {
-    // Playbooks: /blog/playbooks/{type}/{slug}/
-    const type = category.replace('-playbooks', '');
-    blogUrl = `/blog/playbooks/${type}/${slug}/`;
-  } else if (category === 'guides') {
-    // Guides: /blog/guides/{subcategory}/{slug}/
-    const subcategory = post.tags?.[0] || 'general';
-    blogUrl = `/blog/guides/${subcategory}/${slug}/`;
-  } else if (category === 'case-studies') {
-    // Case studies: /blog/case-studies/{subcategory}/{slug}/
-    const subcategory = post.tags?.[0] || 'success-stories';
-    blogUrl = `/blog/case-studies/${subcategory}/${slug}/`;
-  } else if (category === 'policy-updates') {
-    // Policy updates: /blog/policy-updates/{year}/{slug}/
-    const year = post.date.split('-')[0];
-    blogUrl = `/blog/policy-updates/${year}/${slug}/`;
-  } else {
-    // Default: /blog/{category}/{slug}/
-    blogUrl = `/blog/${category}/${slug}/`;
+function walkHtml(dir) {
+  let out = [];
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) out = out.concat(walkHtml(full));
+    else if (entry.isFile() && entry.name.endsWith('.html')) out.push(full);
   }
-  
+  return out;
+}
+
+function fileToUrlPath(relativeFile) {
+  if (relativeFile === 'index.html') return '/';
+  if (relativeFile.endsWith('/index.html')) {
+    return '/' + relativeFile.slice(0, -'index.html'.length);
+  }
+  return '/' + relativeFile;
+}
+
+function priorityFor(urlPath) {
+  if (urlPath === '/') return 1.0;
+  if (urlPath === '/blog/' || urlPath.startsWith('/pages/find-mypathway') || urlPath.startsWith('/pages/visa-wizard') || urlPath.startsWith('/pages/countries.html') || urlPath.startsWith('/pages/calculator')) return 0.9;
+  if (urlPath.startsWith('/blog/') || urlPath.startsWith('/pages/countries/') || urlPath.startsWith('/pages/pathways/')) return 0.8;
+  if (urlPath.startsWith('/pages/about') || urlPath.startsWith('/pages/faq') || urlPath.startsWith('/pages/contact') || urlPath.includes('playbook')) return 0.7;
+  return 0.5;
+}
+
+function changefreqFor(urlPath) {
+  if (urlPath === '/blog/') return 'daily';
+  if (urlPath === '/' || urlPath.startsWith('/pages/find-mypathway') || urlPath.startsWith('/pages/countries.html')) return 'weekly';
+  if (urlPath.includes('privacy') || urlPath.includes('terms') || urlPath.includes('disclaimer')) return 'yearly';
+  return 'monthly';
+}
+
+const today = new Date().toISOString().split('T')[0];
+const entries = [];
+const skippedNoindex = [];
+
+for (const file of walkHtml(distDir).sort()) {
+  const rel = path.relative(distDir, file).replace(/\\/g, '/');
+  const html = fs.readFileSync(file, 'utf8');
+
+  // Exclude noindex pages (404, privacy-settings, research_required stubs, duplicate /pathways/<id>/, JS shells)
+  if (/<meta[^>]+name=["']robots["'][^>]+content=["'][^"']*noindex/i.test(html)) {
+    skippedNoindex.push(rel);
+    continue;
+  }
+
+  const urlPath = fileToUrlPath(rel);
+  const fullUrl = `${baseUrl}${urlPath}`;
+
   entries.push({
-    loc: `${baseUrl}${blogUrl}`,
-    lastmod: post.updated || post.date,
-    changefreq: 'monthly',
-    priority: post.featured ? 0.9 : 0.8
+    loc: fullUrl,
+    lastmod: today,
+    changefreq: changefreqFor(urlPath),
+    priority: priorityFor(urlPath)
   });
+}
+
+// Deduplicate by loc just in case
+const seen = new Set();
+const uniqueEntries = entries.filter(e => {
+  if (seen.has(e.loc)) return false;
+  seen.add(e.loc);
+  return true;
 });
 
-// Generate XML
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${entries.map(entry => `  <url>
+${uniqueEntries.map(entry => `  <url>
     <loc>${entry.loc}</loc>
     <lastmod>${entry.lastmod}</lastmod>
     <changefreq>${entry.changefreq}</changefreq>
@@ -118,13 +86,7 @@ ${entries.map(entry => `  <url>
   </url>`).join('\n')}
 </urlset>`;
 
-// Write sitemap
 const outputPath = path.join(root, 'public', 'sitemap.xml');
 fs.writeFileSync(outputPath, xml, 'utf8');
 
-console.log(`✅ Sitemap generated: ${entries.length} URLs`);
-console.log(`   - Static pages: ${staticPages.length}`);
-console.log(`   - Countries: ${countries.length}`);
-console.log(`   - Pathways: ${pathways.filter(p => p.status === 'publishable').length * 2}`);
-console.log(`   - Blog posts: ${blogPosts.length}`);
-console.log(`   - Total: ${entries.length}`);
+console.log(`✅ Sitemap generated from dist/: ${uniqueEntries.length} indexable URLs (${skippedNoindex.length} noindex pages excluded)`);
