@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Settings | MyPathway2Global</title>
+  <meta name="description" content="Manage your data storage and consent preferences. View what data is stored locally and control how long it's kept.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://mypathway2global.org.uk/pages/privacy-settings.html">
+  <link rel="stylesheet" href="/css/styles.css?v=4">
+  <link rel="stylesheet" href="/css/enhancements.css?v=20">
+  <style>
+    .privacy-panel-content {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .privacy-section {
+      margin: 2rem 0;
+      padding: 1.5rem;
+      background: var(--color-neutral-50, #f9fafb);
+      border-radius: 6px;
+    }
+    .privacy-section h4 {
+      margin-top: 0;
+      color: var(--color-primary, #0b409c);
+    }
+    .privacy-data-list {
+      list-style: none;
+      padding: 0;
+      margin: 0.5rem 0;
+    }
+    .privacy-data-list li {
+      padding: 0.75rem;
+      margin: 0.5rem 0;
+      background: white;
+      border-left: 3px solid var(--color-primary, #0b409c);
+      border-radius: 4px;
+    }
+    .privacy-expired {
+      color: var(--color-warning, #f59e0b);
+      font-weight: 600;
+    }
+    .privacy-no-data {
+      color: var(--color-neutral-500, #6b7280);
+      font-style: italic;
+      padding: 1rem;
+      text-align: center;
+    }
+    .privacy-actions {
+      margin-top: 2rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--color-neutral-200, #e5e7eb);
+    }
+    .privacy-note {
+      margin-top: 1rem;
+      padding: 1rem;
+      background: var(--color-neutral-100, #f3f4f6);
+      border-radius: 4px;
+      font-size: 0.875rem;
+      color: var(--color-neutral-600, #4b5563);
+    }
+    .btn-secondary {
+      background: var(--color-neutral-200, #e5e7eb);
+      color: var(--color-neutral-900, #111827);
+      border: none;
+      padding: 0.75rem 1.5rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .btn-secondary:hover {
+      background: var(--color-neutral-300, #d1d5db);
+    }
+  </style>
+</head>
+<body data-page-type="privacy-settings">
+  <a href="#main" class="skip-link">Skip to main content</a>
+  
+  <!-- Header -->
+  <header class="header">
+    <div class="header-container">
+      <div class="logo">
+        <a href="/" class="logo-link"><span class="logo-wordmark">MyPathway<span>2Global</span></span></a>
+      </div>
+      <nav class="navigation" aria-label="Primary">
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-menu">
+          <li><a href="/">Home</a></li>
+          <li><a href="/pages/countries.html">Countries</a></li>
+          <li><a href="/pages/work-abroad-agent.html">Work Abroad</a></li>
+          <li><a href="/pages/calculator.html">Calculator</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/pages/about.html">About</a></li>
+          <li><a href="/pages/find-mypathway.html" class="nav-cta">Find MyPathway</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="main">
+    <div class="container">
+      <h1 style="margin-top: 2rem; text-align: center;">Privacy Settings</h1>
+      <p style="text-align: center; color: var(--color-neutral-600); max-width: 600px; margin: 0 auto 2rem;">
+        Manage your stored data and consent preferences. All data is stored locally in your browser and never transmitted to our servers.
+      </p>
+      
+      <!-- Privacy Controls Panel (populated by privacy-controls.js) -->
+      <div id="privacy-controls-panel"></div>
+      
+      <div class="privacy-panel-content" style="margin-top: 2rem;">
+        <h3>Consent Preferences</h3>
+        <p>Your current consent choices control analytics tracking and advertising. You can change these at any time.</p>
+        <button type="button" id="open-consent-settings-btn" class="btn-secondary">
+          Change Consent Preferences
+        </button>
+      </div>
+      
+      <div class="privacy-panel-content">
+        <h3>How We Use Your Data</h3>
+        <ul style="list-style: disc; padding-left: 1.5rem; line-height: 1.8;">
+          <li><strong>Form Data:</strong> Saved inputs (nationality, budget, goals) are stored locally to save you time when you return. They expire after 30 days of inactivity.</li>
+          <li><strong>Cache Data:</strong> Pathway information is cached for 24 hours to speed up page loads.</li>
+          <li><strong>Consent Choices:</strong> Your analytics and advertising consent choices are stored until you change them.</li>
+          <li><strong>No Server Transmission:</strong> Your profile data (nationality, budget, income) is never sent to our servers. It stays in your browser.</li>
+          <li><strong>Analytics Events:</strong> If you grant analytics consent, we track page views and button clicks (CTA interactions, official source visits) to improve our tools. These events do not include your personal profile data.</li>
+        </ul>
+        
+        <h3 style="margin-top: 2rem;">Your Rights</h3>
+        <ul style="list-style: disc; padding-left: 1.5rem; line-height: 1.8;">
+          <li>View what data is stored (see above)</li>
+          <li>Clear all profile data with one click</li>
+          <li>Change consent preferences at any time</li>
+          <li>Data auto-expires after 30 days of inactivity</li>
+        </ul>
+        
+        <p style="margin-top: 2rem;">
+          <a href="/pages/privacy.html">Read our full Privacy Policy</a> |
+          <a href="/pages/about.html">About MyPathway2Global</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="footer-logo"><span class="logo-wordmark">MyPathway<span>2Global</span></span></div>
+        <p>Evidence-gated migration intelligence for African students, professionals and entrepreneurs.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-column">
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="/pages/find-mypathway.html">Find MyPathway</a></li>
+            <li><a href="/pages/visa-wizard.html">Visa Wizard</a></li>
+            <li><a href="/pages/calculator.html">Budget Calculator</a></li>
+            <li><a href="/pages/work-abroad-agent.html">Work Abroad Agent</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/pages/countries.html">Countries</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/pages/about.html">About</a></li>
+            <li><a href="/pages/faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="/pages/privacy.html">Privacy Policy</a></li>
+            <li><a href="/pages/terms.html">Terms of Service</a></li>
+            <li><a href="/pages/disclaimer.html">Disclaimer</a></li>
+            <li><a href="/pages/privacy-settings.html">Privacy Settings</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 MyPathway2Global. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+  <script src="/js/analytics.js"></script>
+  <script src="/js/privacy-controls.js"></script>
+  <script>
+    // Wire up consent settings button
+    document.getElementById('open-consent-settings-btn')?.addEventListener('click', () => {
+      const settings = document.getElementById('analytics-consent-settings');
+      if (settings) settings.click();
+    });
+  </script>
+</body>
+</html>
