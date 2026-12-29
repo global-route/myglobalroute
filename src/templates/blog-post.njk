@@ -197,10 +197,16 @@
         </div>
       </header>
 
+      <!-- Ad: Article Top -->
+      <aside data-ad-slot="ad_article_top" hidden aria-label="Advertisement"></aside>
+
       <!-- Article Body -->
       <div class="article-body" id="article-content">
         {{ content | safe }}
       </div>
+
+      <!-- Ad: Article Mid -->
+      <aside data-ad-slot="ad_article_mid" hidden aria-label="Advertisement"></aside>
 
       {% if faqs and faqs.length %}
       <!-- Visible FAQ section matching FAQPage JSON-LD -->
@@ -239,6 +245,9 @@
 
       <!-- Back to top -->
       <button class="back-to-top" id="back-to-top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">&#8593; Top</button>
+
+      <!-- Ad: Article End -->
+      <aside data-ad-slot="ad_article_end" hidden aria-label="Advertisement"></aside>
 
     </article>
   </main>
