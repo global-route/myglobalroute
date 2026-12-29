@@ -11,6 +11,7 @@ Source code, tests, configuration and live verification remain authoritative for
 - [Engineering execution index](current/ENGINEERING_BACKLOG.md) — links engineering work to PT task IDs; no duplicate task ledger.
 - [Growth backlog](current/GROWTH_BACKLOG.md) — canonical traffic, GSC, crawler, SEO, distribution and advertising verification checklist (G-01–G-11).
 - [Owner actions](current/OWNER_BACKLOG.md) — human, legal, partner, provider and account actions (OA-01–OA-09).
+- [AdSense eligibility & low-content remediation](project/ADSENSE_LOW_CONTENT_AND_ELIGIBILITY_TASKS.md) — verified audit and fix plan (AS-1–AS-4) for AdSense serving eligibility, thin/duplicate pages, sitemap 404s, consent wall, CSP and ad networks.
 
 ## Project plans and workstream details
 
