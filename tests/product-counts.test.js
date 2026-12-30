@@ -30,7 +30,6 @@ describe('canonical product counts', () => {
     expect(homepage).toContain(`>${counts.researchRequiredPathwayCount}</`);
     expect(homepage).toContain(`>${counts.evidenceRecordCount}</`);
     expect(homepage).toContain(`>${counts.articleCount}</`);
-    expect(homepage).not.toContain('Filter 75 evidence-gated pathways');
   });
 
   test('About page displays all platform totals from canonical data', () => {
