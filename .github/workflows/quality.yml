@@ -35,6 +35,8 @@ jobs:
         run: npm test -- --coverage --runInBand
       - name: Build site
         run: npm run build
+      - name: List dist directory
+        run: ls dist/ && ls dist/pages/ && ls dist/js/
       - name: Verify generated artifacts
         run: npm run build:verify
       - name: Verify SEO and accessibility smoke requirements
