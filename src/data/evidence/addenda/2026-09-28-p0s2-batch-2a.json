@@ -16,7 +16,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current NDGAP factsheet for residence permit for the purpose of studies.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "HU-study-finance-2026-09-28",
@@ -31,7 +31,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current NDGAP factsheet financial-means requirements for study residence permits.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "HU-study-process-2026-09-28",
@@ -46,7 +46,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current NDGAP factsheet application process for study residence permits.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "HU-work-eligibility-2026-09-28",
@@ -61,7 +61,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current NDGAP factsheet for residence permit for the purpose of employment.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "HU-work-finance-2026-09-28",
@@ -76,7 +76,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current NDGAP factsheet financial requirements for employment residence permits.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "HU-work-process-2026-09-28",
@@ -91,7 +91,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current NDGAP factsheet application process for employment residence permits.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "LU-study-eligibility-2026-09-28",
@@ -106,7 +106,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Guichet.lu student immigration guidance for third-country nationals.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "LU-study-finance-2026-09-28",
@@ -121,7 +121,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Guichet.lu financial-means requirements for student immigration.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "LU-study-process-2026-09-28",
@@ -136,7 +136,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Guichet.lu application process for student immigration.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "LT-study-eligibility-2026-09-28",
@@ -151,7 +151,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Migration Department of Lithuania guidance for temporary residence permit for studies.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "LT-study-finance-2026-09-28",
@@ -166,7 +166,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Migration Department of Lithuania financial-means requirements for study permits.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "LT-study-process-2026-09-28",
@@ -181,7 +181,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Migration Department of Lithuania application process for study permits.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "LT-work-eligibility-2026-09-28",
@@ -196,7 +196,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Migration Department of Lithuania guidance for temporary residence permit for work.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "LT-work-finance-2026-09-28",
@@ -211,7 +211,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Migration Department of Lithuania financial requirements for work permits.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "LT-work-process-2026-09-28",
@@ -226,7 +226,8 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Migration Department of Lithuania application process for work permits.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     }
   ]
 }
+

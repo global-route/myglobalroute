@@ -16,7 +16,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Korea Immigration Service guidance for D-2 student visa.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "KR-study-finance-2026-09-28",
@@ -31,7 +31,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Korea Immigration Service financial-means requirements for D-2 student visa.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "KR-study-process-2026-09-28",
@@ -46,7 +46,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Korea Immigration Service application process for D-2 student visa.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "KR-work-eligibility-2026-09-28",
@@ -61,7 +61,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Korea Immigration Service guidance for employment visa categories.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "KR-work-finance-2026-09-28",
@@ -76,7 +76,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Korea Immigration Service financial requirements for employment visas.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "KR-work-process-2026-09-28",
@@ -91,7 +91,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Korea Immigration Service application process for employment visas.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "CN-study-eligibility-2026-09-28",
@@ -106,7 +106,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current National Immigration Administration of China guidance for student visa categories.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "CN-study-finance-2026-09-28",
@@ -121,7 +121,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current National Immigration Administration of China financial-means requirements for student visas.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "CN-study-process-2026-09-28",
@@ -136,7 +136,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current National Immigration Administration of China application process for student visas.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "CN-work-eligibility-2026-09-28",
@@ -151,7 +151,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current National Immigration Administration of China guidance for work visa and permit.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "CN-work-finance-2026-09-28",
@@ -166,7 +166,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current National Immigration Administration of China financial requirements for work visa.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "CN-work-process-2026-09-28",
@@ -181,7 +181,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current National Immigration Administration of China application process for work visa.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "IT-work-eligibility-2026-09-28",
@@ -196,7 +196,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Italian Ministry of Foreign Affairs visa guidance for work authorisation routes.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "IT-work-finance-2026-09-28",
@@ -211,7 +211,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Italian Ministry of Foreign Affairs work visa financial requirements. No unsupported universal salary figure is asserted.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "IT-work-process-2026-09-28",
@@ -226,7 +226,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Italian Ministry of Foreign Affairs work visa application process.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "RU-study-eligibility-2026-09-28",
@@ -241,7 +241,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Russian Ministry of Foreign Affairs student visa guidance. Confidence is medium due to geopolitical context and potential access restrictions.",
       "confidence": "medium",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "RU-study-finance-2026-09-28",
@@ -256,7 +256,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Russian Ministry of Foreign Affairs student visa financial requirements. Confidence is medium due to geopolitical context.",
       "confidence": "medium",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "RU-work-eligibility-2026-09-28",
@@ -271,7 +271,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Russian Ministry of Foreign Affairs work visa guidance. Confidence is medium due to geopolitical context.",
       "confidence": "medium",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "RU-work-finance-2026-09-28",
@@ -286,7 +286,8 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Russian Ministry of Foreign Affairs work visa financial requirements. Confidence is medium due to geopolitical context.",
       "confidence": "medium",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     }
   ]
 }
+

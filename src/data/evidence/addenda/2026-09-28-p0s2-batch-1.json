@@ -17,7 +17,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Austrian federal Red-White-Red Card application process guidance.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "AU-skilled-process-2026-09-28",
@@ -32,7 +32,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Department of Home Affairs SkillSelect and skilled migration programme guidance.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "AU-skilled-finance-2026-09-28",
@@ -47,7 +47,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Department of Home Affairs skilled migration programme overview. No universal proof-of-funds figure is asserted; subclass-specific financial requirements must be verified per exact subroute.",
       "confidence": "medium",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "CH-study-eligibility-2026-09-28",
@@ -62,7 +62,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Swiss federal study residence permit guidance for third-country nationals.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "CH-study-finance-2026-09-28",
@@ -77,7 +77,7 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Swiss federal study residence permit financial-means guidance. No unsupported universal figure is asserted.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     },
     {
       "id": "CH-study-process-2026-09-28",
@@ -92,7 +92,8 @@
       "retrievedAt": "2026-09-28",
       "methodology": "Direct review of current Swiss federal study residence permit application process guidance.",
       "confidence": "high",
-      "reviewAfter": "2026-12-28"
+      "reviewAfter": "2027-03-28"
     }
   ]
 }
+
