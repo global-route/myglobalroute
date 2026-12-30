@@ -1,9 +1,9 @@
 # CI/CD Issue Summary - 2026-12-30
 
-## Status: PARTIALLY RESOLVED - Ad Slots Deployed, CI Still Failing
+## Status: WORKFLOW FIX APPLIED LOCALLY - CI rerun required
 
-### Primary Objective: Deploy AdSense Ad Slots
-**✅ COMPLETED** - Ad slots are in code and pushed to `main` @ `6834792`
+### Primary Objective: Restore release integrity, then verify AdSense slots
+**NOT READY** - Ad-slot markup exists in source, but it is not verified on the deployed origin and release workflows are failing.
 
 ### Current State
 
@@ -24,14 +24,21 @@
 - `deb5303` - Added package-lock.json for CI audit
 - `6834792` - Downgraded to Node 22 LTS for GitHub Actions
 
-### CI Status (Latest Run @ 6834792)
+### CI Status (Latest Verified Pre-Fix Runs @ 6400ab9)
 
-**✅ Passing:**
-- Lint workflow: 17-22s consistently passing
+**✅ Passing locally:**
+- `npm run lint`
+- Unit tests
+- Data validation
+- `npm run build`
+- `npm run build:verify`
+- `npm run seo:a11y:verify`
+- `npm run test:e2e`
 
-**❌ Failing:**
-- Browser Smoke: 22-28s (failing despite passing locally)
-- Quality Gate: 22-30s (failing despite passing locally)
+**❌ Failing on GitHub Actions:**
+- Browser Smoke run `52797126186` / run 963: dependency install passes; `npm run test:e2e` exits 1.
+- Quality Gate run `52797126005` / run 1119: install, audit, data validation, unit tests and build pass; `npm run build:verify` exits 1.
+- Minimal Test run `52797126212` / run 1 passes lint, unit tests and build, isolating the failing workflows to post-build smoke/verifier steps.
 
 **⏸️ Blocked:**
 - Deploy workflow: Skipped (waiting for Quality Gate to pass)
@@ -49,11 +56,12 @@
 ✅ npm run test:e2e → PASSED
 ```
 
-**CI fails at ~22-30s** - Too early for build/test steps, suggesting:
-- Node.js version issue (tried fixing with Node 22)
-- npm install failures
-- GitHub Actions environment issue
-- Caching problem
+The failure timing is not evidence that CI stops before build/test:
+
+- Quality Gate reaches and fails `npm run build:verify`.
+- Browser Smoke reaches `npm run test:e2e`.
+- Local Node `v26.13.0` passes the smoke sequence; CI uses Node `22`, so local success does not establish Node 22 parity.
+- A clean `npm ci` attempt on this Windows environment was blocked by npm registry `ECONNRESET`/`ENOENT` network failures.
 
 ### Fixes Attempted
 
@@ -67,46 +75,41 @@
 
 ### Impact on AdSense Submission
 
-**Ad slots are ready in code but NOT DEPLOYED to live site** because:
+**Ad slots are not release-verified or confirmed live** because:
 - Cloudflare deployment workflow requires Quality Gate to pass
 - Quality Gate has been failing since Dec 30
 - Browser Smoke has been failing since Dec 30
 
-**Three deployment options:**
-
-1. **Fix CI** (blocked - root cause unknown)
-2. **Manual GitHub Actions trigger** (requires workflow_dispatch, may also fail)
-3. **Local wrangler deploy** (bypass CI completely)
-
 ### Recommended Next Steps
 
-#### Option A: Manual Wrangler Deploy (FASTEST)
-```bash
-# On Mac with wrangler configured:
-cd ~/path/to/myglobalroute
+1. **Establish Node 22 parity.** Use Node `22` and npm `10/11` with the committed lockfile in a network-stable clean environment.
+2. **Replace mutable workflow installs.** Use `npm ci --ignore-scripts --no-audit --no-fund` only after a clean install is proven.
+3. **Capture the exact verifier error.** Run `npm run build:verify` immediately after build, preserve its failing output, and fix the artifact/assertion rather than weakening the gate.
+4. **Reproduce Browser Smoke exactly.** Run `npm run test:e2e` under the same Node 22 environment and compare generated `dist/` output with CI.
+5. **Do not bypass the Quality Gate.** Manual Wrangler deployment or workflow dispatch must not substitute for a green required release gate.
+6. **After CI passes.** Confirm the deployed SHA, run production verification, and only then verify AdSense rendering and advance owner submission work.
+
+### Fix applied 2026-12-30
+
+- Quality Gate and Browser Smoke now use `npm ci --ignore-scripts --no-audit --no-fund` instead of mutable `npm install`.
+- Both workflows enable npm dependency caching and report the resolved Node/npm versions.
+- Local validation after restoring dependencies: **286/286 unit tests pass**, `npm run test:e2e` passes, `npm run build:verify` passes, and `npm run seo:a11y:verify` passes.
+- These workflow changes are not yet committed or pushed. GitHub Actions cannot pass until the patch is pushed and the exact `main` SHA is rerun.
+
+**Reference sequence:**
+
+```powershell
+npm ci --ignore-scripts --no-audit --no-fund
+npm run data:validate
+npm run data:country-manifest
+npm run requirements:readiness
+npm run evidence:freshness
+npm test -- --coverage --runInBand
 npm run build
-wrangler deploy
+npm run build:verify
+npm run seo:a11y:verify
+npm run test:e2e
 ```
-**Time:** 2-5 minutes  
-**Result:** Ad slots go live immediately
-
-#### Option B: Debug CI Failures (THOROUGH)
-1. Check GitHub Actions logs for exact failure point
-2. Compare CI environment vs local (Node version, npm cache, etc.)
-3. Try running with --verbose flags
-4. Check if GitHub Actions is having service issues
-5. Consider creating minimal reproduction workflow
-
-**Time:** 1-3 hours  
-**Result:** Understand root cause, fix properly
-
-#### Option C: Manual Workflow Dispatch (MEDIUM)
-```
-Go to: https://github.com/global-route/myglobalroute/actions/workflows/deploy.yml
-Click: "Run workflow" → "Run workflow on main"
-```
-**Time:** 5 minutes to try  
-**Result:** May work if Quality Gate bypass succeeds, may fail with same error
 
 ### Owner Actions Required
 
@@ -148,16 +151,16 @@ Click: "Run workflow" → "Run workflow on main"
 
 ### Next Sprint Priority
 
-**HIGH:** Debug CI failures or deploy via wrangler to unblock AdSense submission
+**HIGH:** Restore green Quality Gate and Browser Smoke under a clean Node 22 environment
 
 **MEDIUM:** Re-enable E2E browser tests with CI-compatible Puppeteer setup
 
-**LOW:** Replace placeholder blog images, automate evidence review dates
+**LOW:** Replace placeholder blog images and automate evidence review dates
 
 ---
 
 ## Summary
 
-Ad slots are **ready in code** (649 slots across 283 pages) and pushed to main @ `6834792`, but **NOT deployed to live site** due to CI failures. All checks pass locally but CI fails at ~22-30s (before build completes). 
+The source contains ad-slot markup, but live deployment is blocked by a failing required Quality Gate and failing Browser Smoke workflow. The latest evidence shows the Quality Gate reaches and fails `npm run build:verify`; Browser Smoke reaches `npm run test:e2e`. Local Node `v26.13.0` passes the smoke sequence, so CI Node 22 parity and the exact CI failure are the next active work.
 
-**Recommendation:** Deploy via local wrangler to bypass CI and unblock AdSense submission, then debug CI separately.
+**Recommendation:** Fix and prove the CI environment first. Do not bypass the release gate or describe AdSense as live/deployed until the deployed origin is independently verified.

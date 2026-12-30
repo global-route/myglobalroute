@@ -19,9 +19,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          # No npm cache until the repository has a committed lockfile.
+          cache: npm
       - name: Install dependencies
-        run: npm install --ignore-scripts --no-audit --no-fund
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Report Node and npm versions
+        run: node --version && npm --version
       - name: Dependency audit
         run: npm audit --audit-level=high --omit=dev
       - name: Validate migration data

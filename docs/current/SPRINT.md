@@ -1,9 +1,11 @@
 # Sprint Status
 
-**Last reconciled:** 2026-12-27 EOD  
-**Current branch:** `main`  
-**Latest commit:** `382fb8b` (docs update)  
-**Production SHA:** `382fb8b` (pending Cloudflare auto-deploy)
+> **AdSense status superseded:** This file contains historical AdSense and deployment notes. For current AdSense task ownership and readiness, use [the AdSense remediation register](../project/ADSENSE_LOW_CONTENT_AND_ELIGIBILITY_TASKS.md). Repository code is only one part of readiness; account setup, editorial/source review, legal review, live-origin verification and Google's review decision remain separate gates.
+
+**Last reconciled:** 2026-12-30
+**Current branch:** `main`
+**Latest commit:** `6400ab9` (CI minimal-test workflow)
+**Production SHA:** unverified; latest CI run is failing and Deploy is skipped
 
 This file records release/deployment state and accepted completed work. Open tasks live in the [Unified Phase Execution Register](../project/PRODUCT_TRUST_TASKS.md), [Growth Backlog](GROWTH_BACKLOG.md), and [Owner Backlog](OWNER_BACKLOG.md).
 
@@ -11,12 +13,12 @@ This file records release/deployment state and accepted completed work. Open tas
 
 | Workflow on current HEAD | Result | Interpretation |
 |---|---|---|
-| Quality Gate | Expected Pass | PT-0.2 fixed (data:validate script added), should now pass |
-| Deploy | Auto-triggered | Runs after Quality Gate success (PT-0.3 enforced) |
-| Browser Smoke | Auto-triggered | Runs after successful deploy |
-| Lint | Expected Pass | Should pass on latest commits |
+| Quality Gate | Failing on `6400ab9` | Build passes; `npm run build:verify` exits 1 |
+| Deploy | Skipped | Runs only after Quality Gate success (PT-0.3 enforced) |
+| Browser Smoke | Failing on `6400ab9` | Dependency install and build steps pass; `npm run test:e2e` exits 1 |
+| Lint | Passing | Minimal Test passed lint, unit tests and build |
 
-**Release status:** ✅ Critical blockers resolved (PT-0.2, PT-0.3). Quality Gate enforcement active. Next push should trigger Quality Gate → Deploy → Smoke sequence.
+**Release status:** BLOCKED. Quality Gate enforcement is active, but the current Quality Gate and Browser Smoke workflows fail on `6400ab9`. Lockfile-based workflow fixes are applied locally and await commit/push; Deploy remains skipped until a green Quality Gate.
 
 ## Latest commit sequence (2026-12-27)
 

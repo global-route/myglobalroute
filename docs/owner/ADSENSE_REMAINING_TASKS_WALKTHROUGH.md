@@ -3,15 +3,56 @@
 > **SUPERSEDED/OWNER-GUIDANCE ONLY — Do not infer repository completion from this walkthrough.** The canonical status is [ADSENSE_LOW_CONTENT_AND_ELIGIBILITY_TASKS.md](../project/ADSENSE_LOW_CONTENT_AND_ELIGIBILITY_TASKS.md). Instructions that assume a specific `AD_UNIT_MAP`, template, or approval timeline must be verified against the current code before use.
 
 **Created:** 2026-12-29  
-**Status:** Code remediation 100% complete - Owner actions required  
+**Status:** OWNER-GUIDANCE ONLY — repository and owner status are tracked separately
 **Publisher ID:** pub-8077583188666813  
 **Estimated Time:** 45-60 minutes
 
 ---
 
+## Current CI and Release-Readiness Assessment - 2026-12-30
+
+> **AdSense deployment is not currently verified.** Live AdSense/setup work must not be reported as complete until the required CI checks pass and the production origin is independently verified.
+
+### Verified failing run
+
+The latest verified pre-fix `main` run at commit `6400ab9` has two failing release-gate workflows:
+
+- **Quality Gate** (`52797126005`, run 1119): install, dependency audit, data validation, manifest validation, requirement/evidence reports, unit tests and the Eleventy build pass. `npm run build:verify` fails with exit code 1, so the SEO/a11y step is skipped and Deploy remains blocked.
+- **Browser Smoke** (`52797126186`, run 963): dependency installation passes, but `npm run test:e2e` fails with exit code 1.
+- **Minimal Test** (`52797126212`, run 1): lint, unit tests and Eleventy build pass.
+- **Deploy**: skipped because the Quality Gate workflow failed.
+
+The lockfile/workflow fix is now applied locally: Quality Gate and Browser Smoke use `npm ci`, npm caching and explicit Node/npm version reporting. Local validation passes 286/286 unit tests, `npm run test:e2e`, `npm run build:verify` and `npm run seo:a11y:verify`. The workflow fix is not committed or pushed, so GitHub Actions status has not been changed.
+
+### Root-cause approach
+
+1. Use Node 22 and npm 10/11 with a clean, lockfile-based install. Replace `npm install --ignore-scripts` with `npm ci --ignore-scripts --no-audit --no-fund` in the relevant workflows, while preserving `ignore-scripts` only if the dependency manifests and installed packages are confirmed compatible.
+2. Reproduce the quality sequence exactly:
+   ```powershell
+   npm ci --ignore-scripts --no-audit --no-fund
+   npm run data:validate
+   npm run data:country-manifest
+   npm run requirements:readiness
+   npm run evidence:freshness
+   npm test -- --coverage --runInBand
+   npm run build
+   npm run build:verify
+   npm run seo:a11y:verify
+   ```
+3. Keep `npm run build:verify` as a hard, failing gate. Fix the assertion or generated artifact that it identifies; do not relax it or add a success-shaped fallback. Then reproduce `npm run test:e2e` under the same clean Node 22 environment.
+4. Re-run the live GitHub workflows only after the clean local sequence is repeatable. Confirm that Quality Gate passes, then confirm Deploy is triggered and its committed SHA matches `main`, then run Browser Smoke against the deployed origin and production verification.
+
+### Exit criteria
+
+- Quality Gate is green on the same `main` SHA.
+- Browser Smoke is green on that SHA.
+- Deploy is not skipped and the live origin exposes the deployed SHA/artifacts.
+- `build:verify`, `seo:a11y:verify` and `test:e2e` pass in the CI environment.
+- Only after those gates pass should live ad-slot rendering and AdSense resubmission be treated as the next owner step.
+
 ## Overview
 
-All code-side AdSense remediation is complete and pushed to `main` @ `1f9fa3a`. **Three tasks remain that require AdSense dashboard access:**
+The repository has partial remediation and several owner/account tasks remain. Dashboard access alone does not complete the review:
 
 1. **AS-3.3** - Create real AdSense ad units and map unit IDs
 2. **AS-1.3** - Optional: Convert category archives to SSR (blocked by Eleventy errors)
@@ -375,7 +416,7 @@ Navigate to any blog post, for example:
 
 **Timeline:**
 - **Automated checks:** 1-2 hours (crawler verification)
-- **Manual review:** 24-72 hours (human policy review)
+- **Manual review:** Google-controlled; no repository or estimated timeline is guaranteed
 - **Email notification:** Sent to AdSense account email
 
 **During Review Period:**
@@ -389,7 +430,7 @@ Navigate to any blog post, for example:
 
 ## Expected Outcomes
 
-### ✅ Approval Scenario
+### Approval Scenario
 
 **Email Subject:** *"Your AdSense account has been approved"*
 
@@ -407,7 +448,7 @@ Navigate to any blog post, for example:
 
 ---
 
-### ⚠️ Rejection Scenario (Unlikely)
+### Rejection Scenario
 
 **If rejected again, possible reasons:**
 
@@ -509,7 +550,7 @@ Error: expected variable end
 
 1. **AdSense still reviewing site:**
    - **Check:** AdSense dashboard status
-   - **Solution:** Wait for approval email (24-72 hours)
+   - **Solution:** Wait for the account-status result; no approval time is guaranteed
 
 2. **Wrong ad unit IDs:**
    - **Check:** Verify IDs in `admob-loader.js` match dashboard
@@ -578,22 +619,19 @@ Error: expected variable end
 
 ### Developer Handoff Notes
 
-All code-side remediation is complete:
-- ✅ 11/14 tasks fully implemented
-- ✅ 0 thin pages (all > 300 words)
-- ✅ 0 sitemap 404s
-- ✅ Competing ad networks disabled
-- ✅ Consent compliance fixed
-- ✅ Trust signals added
+Do not report repository completion, editorial completion or AdSense approval as complete from this guide alone:
 
-**Remaining work is 100% owner-side dashboard configuration.**
+- Repository work remains for routes, category/content rendering, ad-slot mapping and live verification.
+- Editorial/source work remains for short posts and pathway/country content.
+- Owner work remains for AdSense IDs, account/domain status and dashboard review submission.
+- Google approval remains external and cannot be guaranteed.
 
 ### Questions or Issues?
 
 If you encounter problems during this walkthrough:
 
 1. **Build errors:** Check error message, verify template syntax
-2. **Ad rendering issues:** Wait 24-72 hours after submission
+2. **Ad rendering issues:** Wait only if the dashboard/account status indicates live ads; otherwise investigate the account, unit and CSP configuration
 3. **Rejection:** Read rejection email carefully, identify specific URLs
 4. **Technical questions:** Review Eleventy docs (11ty.dev) or AdSense help center
 
@@ -618,6 +656,6 @@ Before submitting for AdSense review, verify:
 - [ ] Submitted site for AdSense review
 - [ ] Received confirmation email from Google
 
-**Expected approval time:** 24-72 hours
+**Approval time:** Not predictable; Google controls review timing and approval
 
 **Good luck! 🚀**
