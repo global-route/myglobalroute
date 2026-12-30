@@ -1,0 +1,43 @@
+name: Minimal Test
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  minimal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      
+      - name: Node version
+        run: node --version
+      
+      - name: NPM version
+        run: npm --version
+      
+      - name: Install dependencies
+        run: npm install --ignore-scripts --no-audit --no-fund
+      
+      - name: List installed packages
+        run: npm list --depth=0
+      
+      - name: Run lint
+        run: npm run lint
+      
+      - name: Run tests
+        run: npm test
+      
+      - name: Build
+        run: npm run build
