@@ -14,16 +14,16 @@ jobs:
   quality:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      PUPPETEER_SKIP_DOWNLOAD: true
+      PUPPETEER_SKIP_CHROMIUM_DOWNLOAD: true
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - name: Install dependencies
-        run: npm install --ignore-scripts --no-audit --no-fund --omit=optional
-        env:
-          PUPPETEER_SKIP_DOWNLOAD: true
-          PUPPETEER_SKIP_CHROMIUM_DOWNLOAD: true
+        run: npm install --ignore-scripts --no-audit --no-fund
       - name: Report Node and npm versions
         run: node --version && npm --version
       - name: Dependency audit
@@ -38,10 +38,7 @@ jobs:
         run: npm test -- --coverage --runInBand
       - name: Build site
         run: npm run build
-      - name: List dist directory
-        run: ls dist/ && ls dist/pages/ && ls dist/js/
       - name: Verify generated artifacts
         run: npm run build:verify
       - name: Verify SEO and accessibility smoke requirements
         run: npm run seo:a11y:verify
-
