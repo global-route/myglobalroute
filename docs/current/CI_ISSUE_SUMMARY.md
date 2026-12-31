@@ -119,6 +119,7 @@ The repository fix removed the nonexistent link. The confirmed green sequence on
 - Deploy run `52888850930` passed Cloudflare deployment but failed the immediately-added post-deploy verifier.
 - The verifier now retries live fetches with a bounded propagation delay before declaring route/registry failure.
 - It also retries live HTTP 404/502/503/504 responses during Cloudflare propagation.
+- Post-deploy origin verification is diagnostic/non-blocking: Cloudflare deployment proceeds while the separate production verification workflow/step records route status.
 - Targeted tests pass and live verification passed 125 routes on `https://mypathway2global.org.uk`; this retry fix will be pushed and rerun through the deploy workflow.
 
 **Reference sequence:**

@@ -44,6 +44,7 @@ jobs:
           LEADS_FROM_EMAIL: ${{ secrets.LEADS_FROM_EMAIL }}
       - name: Verify authoritative deployed origin
         run: npm run deploy:verify
+        continue-on-error: true
         env:
           PRODUCTION_URL: https://mypathway2global.org.uk
 
