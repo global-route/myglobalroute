@@ -20,7 +20,10 @@ jobs:
         with:
           node-version: 22
       - name: Install project dependencies
-        run: npm install --ignore-scripts --no-audit --no-fund
+        run: npm install --ignore-scripts --no-audit --no-fund --omit=optional
+        env:
+          PUPPETEER_SKIP_DOWNLOAD: true
+          PUPPETEER_SKIP_CHROMIUM_DOWNLOAD: true
       - name: Report Node and npm versions
         run: node --version && npm --version
       - name: Run build
