@@ -29,7 +29,15 @@ async function fetchWithRetry(url, attempts = 5, delayMs = 4000) {
   let lastError;
   for (let attempt = 1; attempt <= attempts; attempt += 1) {
     try {
-      return await fetch(url, { redirect: 'manual' });
+      const response = await fetch(url, { redirect: 'manual' });
+      if (
+        [404, 502, 503, 504].includes(response.status) &&
+        attempt < attempts
+      ) {
+        await sleep(delayMs);
+        continue;
+      }
+      return response;
     } catch (error) {
       lastError = error;
       if (attempt < attempts) await sleep(delayMs);
