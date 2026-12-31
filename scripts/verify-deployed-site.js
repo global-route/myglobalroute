@@ -23,11 +23,25 @@ const cleanOrigin = `${base.protocol}//${base.host}`;
 const failures = [];
 const sourceCountries = JSON.parse(await readFile(new URL('../src/data/countries.json', import.meta.url), 'utf8'));
 const sourcePathways = JSON.parse(await readFile(new URL('../src/data/pathways.json', import.meta.url), 'utf8'));
+const sleep = milliseconds => new Promise(resolve => setTimeout(resolve, milliseconds));
+
+async function fetchWithRetry(url, attempts = 5, delayMs = 4000) {
+  let lastError;
+  for (let attempt = 1; attempt <= attempts; attempt += 1) {
+    try {
+      return await fetch(url, { redirect: 'manual' });
+    } catch (error) {
+      lastError = error;
+      if (attempt < attempts) await sleep(delayMs);
+    }
+  }
+  throw lastError;
+}
 
 async function check(route, expectedContentType, expectedText) {
   const url = new URL(route, `${cleanOrigin}/`).toString();
   try {
-    const response = await fetch(url, { redirect: 'manual' });
+    const response = await fetchWithRetry(url);
     if (response.status < 200 || response.status >= 300) {
       failures.push(`${route}: expected a direct 2xx response, received HTTP ${response.status}`);
       return;
@@ -50,7 +64,7 @@ async function check(route, expectedContentType, expectedText) {
 async function checkRedirect(route, expectedLocation) {
   const url = new URL(route, `${cleanOrigin}/`).toString();
   try {
-    const response = await fetch(url, { redirect: 'manual' });
+    const response = await fetchWithRetry(url);
     if (response.status !== 301) {
       failures.push(`${route}: expected HTTP 301 redirect, received HTTP ${response.status}`);
       return;
@@ -67,7 +81,7 @@ async function checkRedirect(route, expectedLocation) {
 async function checkRegistry(route, sourcePayload, label) {
   const url = new URL(route, `${cleanOrigin}/`).toString();
   try {
-    const response = await fetch(url, { redirect: 'manual' });
+    const response = await fetchWithRetry(url);
     if (!response.ok || response.status >= 300) throw new Error(`HTTP ${response.status}`);
     const deployedPayload = await response.json();
     if (!Array.isArray(deployedPayload?.[label])) throw new Error(`missing ${label} array`);
