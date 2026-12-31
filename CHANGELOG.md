@@ -2,7 +2,7 @@
 
 Dates reflect repository commits; a changelog entry is not release approval.
 
-Generated from CHANGELOG_DATA/*.json files on 2026-12-21.
+Generated from CHANGELOG_DATA/*.json files on 2026-12-31.
 
 ---
 
@@ -71,34 +71,30 @@ Generated from CHANGELOG_DATA/*.json files on 2026-12-21.
 | GitHub Actions CI/CD | live | 2026-11-23 | 4 workflows: deploy, quality gate, browser smoke, lint |
 | Eleventy 3.1.8 | live | 2026-09-15 | Static site generator |
 | Service Worker | live | 2026-10-28 | Cache-first for assets, network-first for HTML |
-| AdSense | live | 2026-11-05 | Publisher configured; Google policy review remains pending |
+| AdSense | configured_pending_live_verification | 2026-12-31 | Publisher and three Article ad units mapped; consent-gated live rendering and Google policy review remain pending |
 | Resend | live | 2026-12-19 | WAA lead email and newsletter segment integration; consent-true newsletter test pending |
 
 ## Content Summary
 
-**Total Posts:** 183
-**Date Range:** 2026-01-10 to 2026-12-19
+**Total Posts:** 203
+**Date Range:** 2026-01-10 to 2026-12-04
 
 ### Categories
 
 - **country_audits** (48): Complete country audits covering all 35 countries
 - **student_playbooks** (10): Scholarship guides, tuition-free study options, country comparisons
-- **professional_playbooks** (28): Express Entry, Chancenkarte, talent passport, Spain Beckham Law, Australia skilled migration deep dives
+- **professional_playbooks** (25): Express Entry, Chancenkarte, talent passport deep dives
 - **business_playbooks** (5): Company setup, GBL licenses, AfCFTA business corridors
-- **case_studies** (5): Budget breakdowns, rejection analysis (success-stories corridor posts removed)
-- **guides** (83): Documentation, financial, work guides (mobility language-strategy posts removed)
+- **case_studies** (12): Success stories, budget breakdowns, rejection analysis
+- **guides** (99): Documentation, financial, mobility, work guides
 - **policy_updates** (4): TSMIT increases, salary threshold changes, program cancellations
 
-## Recent Bug Fixes & Improvements (Last 30 Days)
+## Recent Bug Fixes (Last 30 Days)
 
-- **2026-12-22** (UI): Homepage transformed - 5-card featured intelligence grid replaces 30-slide carousel; 3 lightweight click-to-load video facades replace 9 eager YouTube iframes; hero metric strip enhanced; section reordering prioritizes conversion tools
-- **2026-12-22** (content): 20 redundant blog posts removed (7 success-stories corridor posts, 6 language-strategy guides, 7 temp docs) - reconciled to 183 published articles
-- **2026-12-22** (measurement): Two-tier analytics policy documented - Sabilytics page-view tracking (always-on, 356 source files) vs. custom event contract (consent-gated); browser verification completed
+- **2026-12-31** (monetization): Mapped three owner-created AdSense units to consent-aware Article Top, Article Mid and Article End placements; live rendering and AdSense review remain pending
 - **2026-12-20** (UI): Blog card images now preserve the full 1200x630 artwork instead of cropping poster content
 - **2026-12-20** (UI): Optional article tags now render valid script, restoring back-to-top visibility and smooth scrolling
-- **2026-12-20** (performance): The blog landing page no longer loads Fuse.js eagerly, and listing/category CSS URLs are versioned
-- **2026-11-23** (logic): Missing age input now produces warning, not silent pass; salary period and currency normalization before comparison
-- **2026-11-23** (CI): Broken puppeteer step removed from build script
+- **2026-12-20** (performance): The blog landing page no longer loads Fuse.js eagerly, and listing/category CSS URLs are versioned; existing service-worker clients still need a versioned blog-loader URL.
 
 ## Integrations
 
@@ -107,6 +103,6 @@ Generated from CHANGELOG_DATA/*.json files on 2026-12-21.
 - **YouTube Embeds** (LIVE): Embedded video content and featured video surfaces
 - **GitHub Actions** (LIVE): 4 workflows: deploy, quality gate, browser smoke, lint
 - **Cloudflare Workers** (LIVE): Production deployment and edge hosting
-- **AdSense** (LIVE): Publisher configured; Google policy review pending
+- **AdSense** (CONFIGURED_PENDING_LIVE_VERIFICATION): Publisher configured; Article Top, Article Mid and Article End numeric units mapped; consent-gated rendering and Google policy review pending
 - **Monetag** (LIVE): Consent-gated ad placements
 

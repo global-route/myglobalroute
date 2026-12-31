@@ -297,7 +297,7 @@
    * `npm run sitemap:check` → **PASSED; 299 URLs, zero missing in `dist/`**
    * `npm run verify` → **OPEN; targeted tests and full repository verification still require a clean rerun**
    * Missing cover-image test → **OPEN; `finland-specialist`, `norway-skilled-worker`, and `sweden-standard-work-permit` images are missing**
-   * Live-origin browser audit → **OPEN; verify non-blocking consent, zero active third-party ad networks/push requests, zero CSP violations, valid `ads.txt`, and real numeric AdSense units**
+   * Live-origin browser audit → **OPEN; verify non-blocking consent, zero active third-party ad networks/push requests, zero CSP violations, valid `ads.txt`, consent-gated mounting and live rendering of the mapped numeric units**
 
 ## Re-Review Readiness
 
@@ -308,7 +308,7 @@
 | Repository code | **PARTIAL** | Route/fallback, category archive, ad-slot, workflow-ad, ad-network, and missing-assets work remains. |
 | Editorial/data review | **OPEN** | Short posts and thin pathway/country content require substantive source review and enrichment. |
 | Legal/owner review | **OPEN** | Qualified policy review, agency verification, and factual-source sign-off require human approval. |
-| AdSense account/dashboard | **OPEN** | Real ad units and numeric slot IDs, site/account status, format approval, live rendering, and re-review submission. |
+| AdSense account/dashboard | **PARTIAL** | Three real numeric units are mapped; site/account status, format approval, live rendering, and re-review submission remain open. |
 | Live deployment/Search Console | **OPEN** | Deployed redirects, browser/network/CSP audit, GSC sitemap submission, and 404 recovery. |
 
 ## Remaining Work by Responsibility
@@ -323,7 +323,7 @@ Use this split to prevent repository, editorial, owner, and Google actions from 
 - **AS-1.6** — Restore missing images and add/fix repository-side read-time or template behavior.
 - **AS-1.7** — Remove ad slots/loaders from workflow/form pages and complete static fallback content.
 - **AS-3.2** — Remove dormant competing ad-network references and verify no unwanted scripts execute.
-- **AS-3.3** — Change placeholder/invalid AdSense slot configuration to real numeric IDs once supplied; verify CSP and live rendering.
+- **AS-3.3** — Verify CSP and consent-gated live rendering of mapped IDs `7764467887`, `5666642958`, and `1667688191`.
 - **AS-4.1** — Reconcile final runtime script, consent, storage, and disclosure inventory.
 - **AS-4.2** — Remove or gate unverified agency data in repository/UI.
 
@@ -337,7 +337,7 @@ Use this split to prevent repository, editorial, owner, and Google actions from 
 
 ### Owner/account and live-deployment work
 
-- Create approved AdSense responsive ad units and provide their numeric IDs.
+- Three Article AdSense responsive units are already created and mapped; keep remaining placements unmapped until approved units exist.
 - Confirm account/site/format status and complete the live AdSense review request.
 - Verify live redirects, consent, ad networks, CSP, ads.txt and ad rendering in an incognito browser.
 - Submit the production sitemap in Google Search Console and verify sitemap/discovery errors.

@@ -1,6 +1,12 @@
 {
   "fixes": [
     {
+      "id": "BUG-2026-12-31-01",
+      "date": "2026-12-31",
+      "category": "monetization",
+      "description": "Mapped three owner-created AdSense units to consent-aware Article Top, Article Mid and Article End placements; live rendering and AdSense review remain pending"
+    },
+    {
       "id": "BUG-2026-12-20-01",
       "date": "2026-12-20",
       "category": "UI",

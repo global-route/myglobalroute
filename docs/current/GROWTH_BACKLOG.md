@@ -87,9 +87,10 @@ Do not duplicate PT engineering tasks or OA owner actions here. Update the relev
 - [ ] Request re-fetch and verify discovered URLs/error state.
 **Technical state:** source `public/sitemap.xml` is intentionally published at the site root by Eleventy. Do not create a nested `/public/` URL. Code-side reconciliation complete; GSC dashboard submission is external owner action.
 
-## G-11 — Live-verify Adsterra placements
-**Status: PARTIAL — Consent event wired 2026-12-25; live verification PENDING**
+## G-11 — Live-verify ad placements
+**Status: PARTIAL — Consent event and three AdSense unit mappings wired; live rendering PENDING**
 - [x] **Consent event dispatch (2026-12-25):** Modified `src/js/analytics.js` to dispatch `gr:consent:advertising:granted` event when consent transitions to granted. Closes monetization adapter activation gap. See `docs/project/TRAFFIC_GROWTH_FIXES_2026-12-25.md`.
+- [x] **AdSense unit mapping (2026-12-31):** Article Top `7764467887`, Article Mid `5666642958`, and Article End `1667688191` are mapped to the consent-aware blog adapter.
 - [ ] **PENDING: In fresh/incognito session**, confirm native and SocialBar scripts do NOT load before advertising consent.
 - [ ] **PENDING: Grant advertising consent** and verify approved placements inject and render.
 - [ ] **PENDING: Confirm Smartlink** remains a manual, clearly labelled link (does not auto-redirect).

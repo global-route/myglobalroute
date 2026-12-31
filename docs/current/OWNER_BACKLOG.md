@@ -62,7 +62,7 @@ The cross-phase impact map is in the [Unified Phase Execution Register](../proje
 **Status: OPEN / BLOCKING** · Supports PT-6.5 and AdSense AS-3.3 re-review.
 - [ ] Review the AdSense policy/account status in the publisher dashboard.
 - [ ] Confirm the site/domain and publisher ID belong to the active approved account.
-- [ ] Create the real responsive display units and provide their 10-digit numeric slot IDs for engineering.
+- [x] **Repository mapping delivered 2026-12-31:** Created/mapped Article Top (`7764467887`), Article Mid (`5666642958`) and Article End (`1667688191`) units in `src/js/admob-loader.js`.
 - [ ] Confirm which ad formats and placements are approved for production; keep automatic, popunder, vignette, push, social-bar and other intrusive formats disabled unless explicitly approved.
 - [ ] Complete a live incognito-origin audit for consent, CSP, ads.txt, ad rendering and competing ad-network requests.
 - [ ] Record non-sensitive account status and approval evidence. Never commit credentials or private account identifiers.

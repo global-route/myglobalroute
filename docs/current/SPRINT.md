@@ -4,8 +4,8 @@
 
 **Last reconciled:** 2026-12-30
 **Current branch:** `main`
-**Latest commit:** `6400ab9` (CI minimal-test workflow)
-**Production SHA:** unverified; latest CI run is failing and Deploy is skipped
+**Latest commit:** `1495151` (map Article Top/Mid/End AdSense units)
+**Production SHA:** `1495151` pending post-deploy live ad-render verification
 
 This file records release/deployment state and accepted completed work. Open tasks live in the [Unified Phase Execution Register](../project/PRODUCT_TRUST_TASKS.md), [Growth Backlog](GROWTH_BACKLOG.md), and [Owner Backlog](OWNER_BACKLOG.md).
 
@@ -13,12 +13,12 @@ This file records release/deployment state and accepted completed work. Open tas
 
 | Workflow on current HEAD | Result | Interpretation |
 |---|---|---|
-| Quality Gate | Failing on `6400ab9` | Build passes; `npm run build:verify` exits 1 |
-| Deploy | Skipped | Runs only after Quality Gate success (PT-0.3 enforced) |
-| Browser Smoke | Failing on `6400ab9` | Dependency install and build steps pass; `npm run test:e2e` exits 1 |
-| Lint | Passing | Minimal Test passed lint, unit tests and build |
+| Quality Gate | Passing on `1495151` | Unit tests, build, build integrity and SEO/a11y passed |
+| Deploy | Passing on `1495151` | Cloudflare deployment completed |
+| Browser Smoke | Passing on `1495151` | Build, build integrity and SEO/a11y passed |
+| Lint | Passing | Repository lint passed |
 
-**Release status:** BLOCKED. Quality Gate enforcement is active, but the current Quality Gate and Browser Smoke workflows fail on `6400ab9`. Lockfile-based workflow fixes are applied locally and await commit/push; Deploy remains skipped until a green Quality Gate.
+**Release status:** RELEASE CHECKS GREEN. AdSense unit mapping is deployed, but live consented ad rendering and Google policy/account review remain owner/runtime verification work.
 
 ## Latest commit sequence (2026-12-27)
 
@@ -62,7 +62,7 @@ Recent 10 commits:
 ### Growth Tasks — 2026-12-25 & 2026-12-27 🔧
 - [x] **G-05 (partial):** CTA click tracking wired (partner_clicked events, dashboard verification pending)
 - [x] **G-05 (complete):** Official source click tracking wired (official_source_clicked events)
-- [x] **G-11 (partial):** Advertising consent force-granted for testing (temporary, needs live verification)
+- [x] **G-11 (partial):** Advertising consent event dispatch implemented; three AdSense unit mappings deployed 2026-12-31, live rendering verification pending
 - Evidence: commits `5f76d29` (CTA walkthrough), `4361b50` (force-grant), `e6c1945` (official source tracking)
 
 ### Content Updates — 2026-12-27 ✅
@@ -88,9 +88,9 @@ Recent 10 commits:
 
 ### Advertising — 2026-12-27 🔧
 - [x] Consent-aware adapter source exists (AdSense, Monetag, Adsterra)
-- [x] **NEW:** Advertising consent force-granted (temporary for testing)
-- [x] **NEW:** adsterra-adapter.js loads automatically on page load
-- [ ] Live ad rendering verification pending (G-11)
+- [x] Advertising consent event dispatch implemented
+- [x] Three AdSense article units mapped in `src/js/admob-loader.js` on 2026-12-31: Article Top `7764467887`, Article Mid `5666642958`, Article End `1667688191`
+- [ ] Live consented ad rendering verification pending (G-11)
 - [ ] AdSense policy/account confirmation pending (OA-09)
 
 ### SEO and indexing — 2026-12-25 ✅

@@ -26,9 +26,9 @@
     },
     {
       "component": "AdSense",
-      "deployed": "2026-11-05",
-      "status": "live",
-      "description": "Publisher configured; Google policy review remains pending"
+      "deployed": "2026-12-31",
+      "status": "configured_pending_live_verification",
+      "description": "Publisher and three Article ad units mapped; consent-gated live rendering and Google policy review remain pending"
     },
     {
       "component": "Resend",

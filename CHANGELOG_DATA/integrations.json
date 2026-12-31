@@ -33,8 +33,8 @@
     {
       "name": "AdSense",
       "type": "monetization",
-      "status": "live",
-      "details": "Publisher configured; Google policy review pending"
+      "status": "configured_pending_live_verification",
+      "details": "Publisher configured; Article Top, Article Mid and Article End numeric units mapped; consent-gated rendering and Google policy review pending"
     },
     {
       "name": "Monetag",
