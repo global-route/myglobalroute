@@ -6,6 +6,7 @@ const adEnabledTemplates = [
   'src/index.html',
   'content/blog/index.njk',
   'src/pages/blog.html',
+  'src/templates/blog-post.njk',
   'src/pages/calculator.html',
   'src/pages/student-playbook.html',
   'src/pages/professional-playbook.html',
@@ -15,7 +16,7 @@ const adEnabledTemplates = [
 describe('monetization configuration', () => {
   test('keeps ad inventory configuration-driven', () => {
     expect(Monetization.getAdSlot('ad_article_top')).toEqual(expect.objectContaining({
-      pageTypes: ['blog', 'guide']
+      pageTypes: ['blog', 'blog-post', 'guide']
     }));
   });
 
@@ -49,6 +50,9 @@ describe('monetization configuration', () => {
     );
     expect(source).toContain('const AD_UNIT_MAP');
     expect(source).toContain('ad_article_top:');
+    expect(source).toContain("ad_article_top: '7764467887'");
+    expect(source).toContain("ad_article_mid: '5666642958'");
+    expect(source).toContain("ad_article_end: '1667688191'");
     expect(source).toContain('/^\\d{10,}$/');
     expect(source).toContain('return false');
   });

@@ -64,24 +64,17 @@ Create **4 responsive display ad units** with these names:
 
 Open `myglobalroute/src/js/admob-loader.js` and update line 6-13:
 
-**Current code (placeholder IDs):**
+**Mapped code:**
 ```javascript
-const AD_UNITS = {
-  ad_article_top: 'PLACEHOLDER',
-  ad_article_mid: 'PLACEHOLDER',
-  ad_article_end: 'PLACEHOLDER',
-  ad_sidebar_primary: 'PLACEHOLDER'
-};
-```
-
-**Replace with your real IDs:**
-```javascript
-const AD_UNITS = {
-  ad_article_top: '1234567890',    // Replace with your "Article Top" unit ID
-  ad_article_mid: '0987654321',    // Replace with your "Article Mid" unit ID
-  ad_article_end: '1122334455',    // Replace with your "Article End" unit ID
-  ad_sidebar_primary: '5544332211'  // Replace with your "Sidebar Primary" unit ID
-};
+const AD_UNIT_MAP = Object.freeze({
+  ad_article_top: '7764467887',
+  ad_article_mid: '5666642958',
+  ad_article_end: '1667688191',
+  ad_country_mid: '',
+  ad_pathway_after_core: '',
+  ad_calculator_result: '',
+  ad_homepage_secondary: ''
+});
 ```
 
 ---

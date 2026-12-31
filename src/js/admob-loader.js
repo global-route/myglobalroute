@@ -7,9 +7,9 @@
   // Populate these only from numeric ad-slot IDs created in the AdSense dashboard.
   // Empty values deliberately prevent invalid/non-numeric ad requests.
   const AD_UNIT_MAP = Object.freeze({
-    ad_article_top: '',
-    ad_article_mid: '',
-    ad_article_end: '',
+    ad_article_top: '7764467887',
+    ad_article_mid: '5666642958',
+    ad_article_end: '1667688191',
     ad_country_mid: '',
     ad_pathway_after_core: '',
     ad_calculator_result: '',
