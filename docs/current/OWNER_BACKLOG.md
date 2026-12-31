@@ -59,9 +59,17 @@ The cross-phase impact map is in the [Unified Phase Execution Register](../proje
 - [ ] Confirm the general HTTP error clears and discovered URLs are reported; record date and result.
 
 ## OA-09 — Monetization provider/account confirmation
-**Status: OPEN** · Supports PT-6.5.
+**Status: OPEN / BLOCKING** · Supports PT-6.5 and AdSense AS-3.3 re-review.
 - [ ] Review the AdSense policy/account status in the publisher dashboard.
-- [ ] Confirm AdSense and Monetag publisher/zone identifiers belong to the active approved accounts.
-- [ ] Confirm which ad formats and placements are approved for production; keep intrusive/automatic formats disabled until explicitly approved.
-- [ ] Record non-sensitive account status and approval evidence. Never commit credentials or private account identifiers beyond the existing public integration configuration.
+- [ ] Confirm the site/domain and publisher ID belong to the active approved account.
+- [ ] Create the real responsive display units and provide their 10-digit numeric slot IDs for engineering.
+- [ ] Confirm which ad formats and placements are approved for production; keep automatic, popunder, vignette, push, social-bar and other intrusive formats disabled unless explicitly approved.
+- [ ] Complete a live incognito-origin audit for consent, CSP, ads.txt, ad rendering and competing ad-network requests.
+- [ ] Record non-sensitive account status and approval evidence. Never commit credentials or private account identifiers.
+
+**Repository work that OA-09 unblocks:** map supplied numeric IDs in `src/js/admob-loader.js`, add or remove placement hosts, and verify the generated pages.
+
+**AdSense unit-ID rule:** Ad unit IDs are created and issued only by the AdSense account/dashboard for the verified publisher and site. Site submission/review does not generate the repository mapping by itself. The owner must create/approve the display units, copy the numeric slot IDs, and provide them for `AD_UNIT_MAP`; placeholders must not be committed.
+
+**Not owner-complete until:** Google account/domain status is documented and the live-origin audit is recorded.
 

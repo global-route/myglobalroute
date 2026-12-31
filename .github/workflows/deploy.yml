@@ -42,4 +42,8 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           LEADS_FROM_EMAIL: ${{ secrets.LEADS_FROM_EMAIL }}
+      - name: Verify authoritative deployed origin
+        run: npm run deploy:verify
+        env:
+          PRODUCTION_URL: https://mypathway2global.org.uk
 

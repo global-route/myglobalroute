@@ -42,6 +42,17 @@ describe('monetization configuration', () => {
     expect(Monetization.getPartnerSlot('unknown')).toBeNull();
   });
 
+  test('AdSense adapter requires dashboard-supplied numeric IDs', () => {
+    const source = fs.readFileSync(
+      path.join(__dirname, '..', 'src/js/admob-loader.js'),
+      'utf8'
+    );
+    expect(source).toContain('const AD_UNIT_MAP');
+    expect(source).toContain('ad_article_top:');
+    expect(source).toContain('/^\\d{10,}$/');
+    expect(source).toContain('return false');
+  });
+
   test('uses explicit page-type contracts', () => {
     expect(Monetization.canRenderAd('ad_article_top', 'blog', true)).toBe(true);
     expect(Monetization.canRenderAd('ad_article_top', 'country', true)).toBe(false);

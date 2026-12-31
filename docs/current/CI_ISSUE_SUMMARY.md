@@ -96,6 +96,24 @@ The failure timing is not evidence that CI stops before build/test:
 - Local validation after restoring dependencies: **286/286 unit tests pass**, `npm run test:e2e` passes, `npm run build:verify` passes, and `npm run seo:a11y:verify` passes.
 - These workflow changes are not yet committed or pushed. GitHub Actions cannot pass until the patch is pushed and the exact `main` SHA is rerun.
 
+### Confirmed root cause of the original CI failure
+
+All six blog-category pages contained a broken navigation link to `/pages/blog-category-guides.html`, but that generated page did not exist. `verify-build.js` follows internal links and failed on a clean CI build; a stale local `dist/` directory could hide the error locally.
+
+The repository fix removed the nonexistent link. The confirmed green sequence on commit `5a76deb` is:
+
+- Quality Gate: passed
+- Browser Smoke: passed
+- Deploy: passed
+- Production verifier for route and registry parity: passed after the 301-aware fix
+
+### Repository fix applied 2026-12-31
+
+- The production verifier now checks canonical `/pages/pathways/<id>/` routes directly and verifies legacy `/pathways/<id>/` routes as HTTP 301 redirects.
+- Live verification passed: 125 routes across 35 countries and 75 pathways on `https://mypathway2global.org.uk`.
+- Deploy now runs `npm run deploy:verify` after Cloudflare deployment.
+- The AdSense adapter refuses unmapped slots and refuses any slot value that is not numeric; real IDs remain an owner/dashboard action.
+
 **Reference sequence:**
 
 ```powershell

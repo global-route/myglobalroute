@@ -1,30 +1,31 @@
 # AdSense Dashboard Setup — Owner Actions Required
 
-**Status:** Code remediation 79% complete  
+> **OWNER-GUIDANCE ONLY — Do not infer code completion from this setup guide.** The canonical status is [ADSENSE_LOW_CONTENT_AND_ELIGIBILITY_TASKS.md](../project/ADSENSE_LOW_CONTENT_AND_ELIGIBILITY_TASKS.md). Verify the current loader/template implementation and actual dashboard data before changing the code.
+
+**Status:** OWNER-GUIDANCE ONLY — canonical repository status is in the AdSense task register
 **Blocking:** Real AdSense ad unit IDs needed  
 **Estimated Time:** 2-4 hours (dashboard + verification)
 
 ---
 
-## ✅ Code-Side Remediation Complete
+## Repository Status
 
-All technical fixes have been implemented and pushed to `main`:
+The repository has partial remediation; do not treat this section as proof of completion:
 
 ```
-✅ Competing ad networks disabled (Adsterra, Monetag)
-✅ Push service workers removed
-✅ Consent compliant (non-blocking, Reject option)
-✅ AdSense loader fixed (data-ad-slot attribute)
-✅ Tool pages ad-free (calculator, find-mypathway, visa-wizard)
-✅ Thin content resolved (0 pages <300w)
-✅ Duplicate pathways mitigated (noindex + canonical + redirects)
-✅ Sitemap 100% valid (299 URLs, 0 404s)
-✅ Privacy policy compliant (AdSense disclosures)
-✅ Editorial authorship present (Julius Oghenesuvwe)
-✅ FAQs rendering visibly
+✅ Consent is non-blocking and has a Reject option
+✅ Monetag adapter is disabled and push-ad behavior removed
+✅ Robots and sitemap parity checks pass
+✅ Some duplicate pathway, FAQ and authorship fixes are implemented
+🟡 Adsterra/dormant references and live network behavior still need verification
+🟡 Thin pathway, route-cluster, country and blog content is not fully complete
+🟡 Calculator/tool ad placement still needs final verification
+🔴 Real AdSense unit IDs and live rendering remain open
 ```
 
 **What's missing:** Real AdSense ad unit IDs from your dashboard
+
+**Important:** AdSense/Google generates these numeric IDs in the account dashboard; this repository cannot generate them and the site review does not create placeholder values. Continue deployment and CI while IDs are pending, but keep unmapped slots hidden. Map the IDs only after the owner creates or supplies them.
 
 ---
 
@@ -222,10 +223,10 @@ Before requesting review:
 | Build & deploy | 5 min | Pending |
 | Ad rendering verification | 1-2 hours | Pending |
 | AdSense review request | 5 min | Pending |
-| **AdSense review** | **24-72 hours** | **Waiting** |
+| **AdSense review** | **Google-controlled** | **Waiting** |
 | Approval notification | Instant | Waiting |
 
-**Total time to approval:** 1-4 days after dashboard setup
+**Total time to approval:** No guarantee; approval timing and approval itself are controlled by Google
 
 ---
 

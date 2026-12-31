@@ -1,13 +1,14 @@
 # AdSense Eligibility & Low-Value Content Remediation Tasks
 
 **Created:** 2026-12-28  
-**Updated:** 2026-12-29 EOD (final code remediation complete)  
-**Baseline status:** `main` @ `27e9300` (all code-side fixes pushed)
+**Updated:** 2026-12-29 EOD (canonical status reconciled against repository, content, and owner work)
+
+**Baseline status:** worktree at nested-repository HEAD `944ec38`, with active remediation changes in progress
 
 **Fresh build verified:** `2026-12-29 EOD` | `npm run build` → **400 HTML files** in `dist/` (12s) | `npm run validate:page-quality` → **1 error (404.html), 318 warnings** | `npm run sitemap:check` → **PASSED (299 URLs, 0 404s)**
 
 **Publisher / Author Attribution:** **Julius Oghenesuvwe** on behalf of **MyPathway2Global Org**  
-**Overall status:** `CODE COMPLETE (79%)` — Code-side remediation finished. Owner actions required: Create real AdSense ad units in dashboard, map unit IDs, submit for review. See `docs/owner/ADSENSE_DASHBOARD_SETUP.md` for step-by-step instructions.
+**Overall status:** `PARTIALLY COMPLETE / NOT READY` — Repository code, editorial/source work, owner/account actions, live verification and Google review remain separate gates.
 
 > **Status rule:** `DONE` means the implementation and a reproducible code/build check confirm the task. `PARTIAL` means implementation exists but an acceptance criterion or a factual/runtime prerequisite remains open. `OPEN` means no sufficient implementation or verification evidence exists. Google approval is never inferred from passing local checks.
 >
@@ -17,7 +18,7 @@
 
 | Task | Status | Verified Current Evidence | Remaining Work |
 |---|---|---|---|
-| AS-1.1 — Duplicate `/pathways/<id>/` pages | **PARTIAL** | Legacy duplicate template is `noindex,follow` with a canonical to `/pages/pathways/<id>/`; evidence is filtered by `pathway.id` with `filterByPathway`; sitemap generation derives indexable URLs from built HTML and excludes noindex pages. | The URL pair is consolidated, but HTTP 301 redirect handling for every retired URL must be verified on the deployed origin. |
+| AS-1.1 — Duplicate `/pathways/<id>/` pages | **DONE** | Legacy duplicate template is `noindex,follow` with a canonical to `/pages/pathways/<id>/`; evidence is filtered by `pathway.id` with `filterByPathway`; live production verification passed for all 75 legacy 301 redirects and all canonical `/pages/pathways/<id>/` destinations. | None. |
 | AS-1.2 — Thin canonical pathway pages | **PARTIAL** | Research-required pages emit `noindex,follow`; publishable pages render overview, requirements, filtered evidence, and official-source links. | Verify and enrich every indexed publishable pathway beyond boilerplate. Do not report the task as done based only on word-count scripts or template presence. |
 | AS-1.3 — Category archives and duplicate blog index | **PARTIAL** | Category and `/pages/blog.html` pages are `noindex,follow`; `/blog/` is indexable and shows a dynamic collection count. | Category pages remain JS-rendered shells and have not been converted to server-rendered `.njk` archives. |
 | AS-1.4 — Route-cluster HTML shells | **PARTIAL** | Valid `<head>`/`<body>` structure and canonical metadata now exist for funded-study and regional-skilled pages. | Both pages still start with “Loading pathways…” and depend on `/data/pathways.json`; add meaningful static editorial/route content or intentionally noindex/consolidate them. |
@@ -28,7 +29,7 @@
 | AS-2.2 — Sitemap integrity | **DONE** | Sitemap generator derives entries from `dist/`; validator checks duplicates and every `<loc>` target in `dist/`; current check passes 299 URLs. | Keep sitemap regeneration as a required release step; verify the final deployed origin separately. |
 | AS-3.1 — Consent and page blocking | **DONE** | Advertising/analytics consent both start `unknown`; initial page content is not inert; a Reject option persists denial; page-blocking/force-grant code is absent. | Add a Google-certified CMP before personalized ads in EEA/UK/CH if the final implementation cannot satisfy local requirements. |
 | AS-3.2 — Monetag/Adsterra/push ads | **PARTIAL** | Monetag adapter is now a no-op; root `sw.js` no longer installs push-ad behavior; `ads.txt` contains only the Google entry. | Remove remaining AdSense-unsafe references/loaders from production templates and confirm no Adsterra, push, popunder, vignette, or social-bar scripts execute on the live origin. |
-| AS-3.3 — AdSense loader, units, and CSP | **OPEN** | CSP includes AdSense/Google required hosts and the publisher script loader exists. | Replace `ad-slot-id` with numeric `data-ad-slot` values, map real dashboard unit IDs, remove unconfigured slots, and verify browser loading/CSP and live AdSense rendering. |
+| AS-3.3 — AdSense loader, units, and CSP | **OPEN** | CSP includes AdSense/Google required hosts; the consent-aware loader exists and now refuses unmapped/non-numeric slot IDs. | Create real numeric ad units in the AdSense dashboard, add those owner-supplied IDs to `AD_UNIT_MAP`, remove or keep unconfigured slots hidden, and verify consented browser loading/CSP/live rendering. Numeric IDs cannot be generated or inferred by this repository. |
 | AS-4.1 — Privacy and legal disclosures | **PARTIAL** | Privacy policy now discloses Google AdSense, cookies, Sabilytics, opt-out settings, and privacy controls; terms/disclaimer/about were expanded. | Complete runtime-to-disclosure reconciliation, retention details, and owner/legal review; remove generic “no live advertising should be assumed” language if AdSense is active. |
 | AS-4.2 — Authorship and agency registry | **PARTIAL** | Named Person/Organization authorship is visible in the article template and organization context is added to About/index surfaces. | Remove or reverify the placeholder and “verified” agency registry entries; a sequential licence-looking format does not prove their validity. |
 
@@ -300,57 +301,46 @@
 
 ## Re-Review Readiness
 
-**CODE COMPLETE — OWNER ACTIONS REQUIRED**
+**NOT READY — IMPLEMENTATION, CONTENT, AND OWNER VERIFICATION REMAIN**
 
-### ✅ Code-Side Remediation: COMPLETE (11/14 tasks, 79%)
+| Responsibility | Status | Work remaining |
+|---|---|---|
+| Repository code | **PARTIAL** | Route/fallback, category archive, ad-slot, workflow-ad, ad-network, and missing-assets work remains. |
+| Editorial/data review | **OPEN** | Short posts and thin pathway/country content require substantive source review and enrichment. |
+| Legal/owner review | **OPEN** | Qualified policy review, agency verification, and factual-source sign-off require human approval. |
+| AdSense account/dashboard | **OPEN** | Real ad units and numeric slot IDs, site/account status, format approval, live rendering, and re-review submission. |
+| Live deployment/Search Console | **OPEN** | Deployed redirects, browser/network/CSP audit, GSC sitemap submission, and 404 recovery. |
 
-All technical fixes have been implemented and verified:
-- ✅ Competing ad networks disabled
-- ✅ Thin content resolved (0 pages <300w)
-- ✅ Duplicate content mitigated (noindex + canonical + redirects)
-- ✅ Sitemap 100% valid (299 URLs, 0 404s)
-- ✅ Consent compliant (non-blocking, Reject option)
-- ✅ Privacy policy compliant
-- ✅ Editorial authorship present
-- ✅ FAQs rendering visibly
-- ✅ Tool pages ad-free
-- ✅ Route pages enriched (630-670w)
-- ✅ CSP configured for AdSense
+## Remaining Work by Responsibility
 
-### 🟡 Owner Actions Required (3 tasks)
+Use this split to prevent repository, editorial, owner, and Google actions from being conflated.
 
-**CRITICAL (Blocks AdSense Approval):**
-1. **AS-3.3** — Create real AdSense ad units in dashboard
-   - Log into https://www.google.com/adsense
-   - Create 4 responsive display ad units
-   - Copy 10-digit unit IDs
-   - Map to `src/js/admob-loader.js`
-   - Add ad slots to `src/templates/blog-post.njk`
-   - **See:** `docs/owner/ADSENSE_DASHBOARD_SETUP.md` for step-by-step instructions
+### Engineering work
 
-**OPTIONAL (Quality Improvements):**
-2. **AS-1.3** — Convert category archives to SSR (already noindex, low priority)
-3. **AS-1.6** — Enrich 12 short blog posts to 500-600w (already meet minimum 300w)
+- **AS-1.1** — Verify deployed 301 behavior for legacy `/pathways/*` and duplicate blog URLs.
+- **AS-1.3** — Convert category archives to server-rendered Eleventy pages or keep them intentionally noindex and remove from future index plans.
+- **AS-1.4** — Replace route-cluster loading fallbacks with static substantive content or noindex/consolidate.
+- **AS-1.6** — Restore missing images and add/fix repository-side read-time or template behavior.
+- **AS-1.7** — Remove ad slots/loaders from workflow/form pages and complete static fallback content.
+- **AS-3.2** — Remove dormant competing ad-network references and verify no unwanted scripts execute.
+- **AS-3.3** — Change placeholder/invalid AdSense slot configuration to real numeric IDs once supplied; verify CSP and live rendering.
+- **AS-4.1** — Reconcile final runtime script, consent, storage, and disclosure inventory.
+- **AS-4.2** — Remove or gate unverified agency data in repository/UI.
 
-### 📋 Pre-Submission Checklist
+### Editorial, data, and legal work
 
-Before requesting AdSense review:
+- **AS-1.2** — Enrich or noindex publishable/country pathway content based on real, source-verified guidance.
+- **AS-1.5** — Replace repeated boilerplate with reviewed country-specific facts and primary sources.
+- **AS-1.6** — Expand short posts and recheck all consequential claims, official sources, and dates.
+- **AS-4.1** — Obtain qualified legal review of policy/terms/disclaimer changes.
+- **AS-4.2** — Verify agency registration, licence, references and service scope before publication.
 
-```
-✅ All code-side tasks complete
-✅ Build succeeds (400 files)
-✅ Sitemap valid (299 URLs, 0 404s)
-✅ No competing ad networks
-✅ Consent compliant
-✅ Privacy policy compliant
-✅ 0 thin pages (<300w)
-⏳ Real AdSense ad units created (owner pending)
-⏳ Unit IDs mapped in admob-loader.js (owner pending)
-⏳ Ad slots added to blog-post.njk (owner pending)
-⏳ Ads rendering on live origin (owner pending)
-⏳ AdSense review submitted (owner pending)
-```
+### Owner/account and live-deployment work
 
-**Timeline:** 2-4 hours for owner dashboard setup → 24-72 hours for AdSense review → Approval notification
+- Create approved AdSense responsive ad units and provide their numeric IDs.
+- Confirm account/site/format status and complete the live AdSense review request.
+- Verify live redirects, consent, ad networks, CSP, ads.txt and ad rendering in an incognito browser.
+- Submit the production sitemap in Google Search Console and verify sitemap/discovery errors.
+- Complete production accessibility and source/evidence review actions.
 
-**Next step:** Owner completes Steps 1-8 in `docs/owner/ADSENSE_DASHBOARD_SETUP.md`
+No owner/account approval or Google result should be marked `DONE` from a code commit or passing local test.

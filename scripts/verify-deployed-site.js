@@ -47,6 +47,23 @@ async function check(route, expectedContentType, expectedText) {
   }
 }
 
+async function checkRedirect(route, expectedLocation) {
+  const url = new URL(route, `${cleanOrigin}/`).toString();
+  try {
+    const response = await fetch(url, { redirect: 'manual' });
+    if (response.status !== 301) {
+      failures.push(`${route}: expected HTTP 301 redirect, received HTTP ${response.status}`);
+      return;
+    }
+    const location = response.headers.get('location') || '';
+    if (!location.endsWith(expectedLocation)) {
+      failures.push(`${route}: redirect target was "${location}", expected "${expectedLocation}"`);
+    }
+  } catch (error) {
+    failures.push(`${route}: ${error.message}`);
+  }
+}
+
 async function checkRegistry(route, sourcePayload, label) {
   const url = new URL(route, `${cleanOrigin}/`).toString();
   try {
@@ -90,11 +107,22 @@ for (const country of countries) {
   if (country.id) requiredRoutes.push([`/pages/countries/${country.id}/`, 'text/html']);
 }
 for (const pathway of pathways) {
-  if (pathway.id) requiredRoutes.push([`/pathways/${pathway.id}/`, 'text/html']);
+  if (pathway.id) {
+    requiredRoutes.push([`/pages/pathways/${pathway.id}/`, 'text/html']);
+  }
 }
 
 for (const [route, contentType, expectedText] of requiredRoutes) {
   await check(route, contentType, expectedText);
+}
+
+for (const pathway of pathways) {
+  if (pathway.id) {
+    await checkRedirect(
+      `/pathways/${pathway.id}/`,
+      `/pages/pathways/${pathway.id}/`
+    );
+  }
 }
 
 if (failures.length) {
